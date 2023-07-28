@@ -1,0 +1,29 @@
+﻿using System.ComponentModel.Composition;
+using System.Windows.Controls;
+using SamplePrism.Presentation.Common;
+using SamplePrism.Presentation.Services.Common;
+using SamplePrism.Presentation.ViewModels;
+
+namespace SamplePrism.Modules.ModifierModule
+{
+    /// <summary>
+    /// Interaction logic for SelectedOrdersView.xaml
+    /// </summary>
+    /// 
+    [Export]
+    public partial class OrderTagGroupEditorView : UserControl
+    {
+        [ImportingConstructor]
+        public OrderTagGroupEditorView(OrderTagGroupEditorViewModel viewModel)
+        {
+            DataContext = viewModel;
+            InitializeComponent();
+        }
+
+        private void TextBox_Loaded(object sender, System.Windows.RoutedEventArgs e)
+        {
+            var t = sender as TextBox;
+            if (t != null) t.BackgroundFocus();
+        }
+    }
+}
