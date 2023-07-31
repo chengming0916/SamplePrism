@@ -61,7 +61,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account 的本地化字符串。
+        ///   查找类似 账户 的本地化字符串。
         /// </summary>
         public static string Account {
             get {
@@ -70,7 +70,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account: {0} 的本地化字符串。
+        ///   查找类似 账户：{0} 的本地化字符串。
         /// </summary>
         public static string Account_f {
             get {
@@ -79,7 +79,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Balance 的本地化字符串。
+        ///   查找类似 账户结余 的本地化字符串。
         /// </summary>
         public static string AccountBalance {
             get {
@@ -97,7 +97,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Details 的本地化字符串。
+        ///   查找类似 账户明细 的本地化字符串。
         /// </summary>
         public static string AccountDetails {
             get {
@@ -115,7 +115,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Name Template 的本地化字符串。
+        ///   查找类似 账户名称模板 的本地化字符串。
         /// </summary>
         public static string AccountNameTemplate {
             get {
@@ -124,7 +124,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Permissions 的本地化字符串。
+        ///   查找类似 账户权限 的本地化字符串。
         /// </summary>
         public static string AccountPermissions {
             get {
@@ -133,7 +133,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Accounts 的本地化字符串。
+        ///   查找类似 账户 的本地化字符串。
         /// </summary>
         public static string Accounts {
             get {
@@ -142,7 +142,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Accounts 的本地化字符串。
+        ///   查找类似 {0}账户 的本地化字符串。
         /// </summary>
         public static string Accounts_f {
             get {
@@ -151,7 +151,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Screen 的本地化字符串。
+        ///   查找类似 账户界面 的本地化字符串。
         /// </summary>
         public static string AccountScreen {
             get {
@@ -178,7 +178,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Transaction 的本地化字符串。
+        ///   查找类似 账户交易 的本地化字符串。
         /// </summary>
         public static string AccountTransaction {
             get {
@@ -196,7 +196,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Transaction Document 的本地化字符串。
+        ///   查找类似 账户交易文档 的本地化字符串。
         /// </summary>
         public static string AccountTransactionDocument {
             get {
@@ -223,7 +223,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Transaction Type 的本地化字符串。
+        ///   查找类似 账户交易类型 的本地化字符串。
         /// </summary>
         public static string AccountTransactionType {
             get {
@@ -232,7 +232,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Account Type 的本地化字符串。
+        ///   查找类似 账户类型 的本地化字符串。
         /// </summary>
         public static string AccountType {
             get {
@@ -241,7 +241,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Action 的本地化字符串。
+        ///   查找类似 动作 的本地化字符串。
         /// </summary>
         public static string Action {
             get {
@@ -250,7 +250,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Action Name 的本地化字符串。
+        ///   查找类似 动作名称 的本地化字符串。
         /// </summary>
         public static string ActionName {
             get {
@@ -259,7 +259,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Actions 的本地化字符串。
+        ///   查找类似 动作 的本地化字符串。
         /// </summary>
         public static string Actions {
             get {
@@ -268,7 +268,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Action Type 的本地化字符串。
+        ///   查找类似 动作类型 的本地化字符串。
         /// </summary>
         public static string ActionType {
             get {
@@ -277,7 +277,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Active 的本地化字符串。
+        ///   查找类似 激活 的本地化字符串。
         /// </summary>
         public static string Active {
             get {
@@ -286,7 +286,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Add 的本地化字符串。
+        ///   查找类似 增加 的本地化字符串。
         /// </summary>
         public static string Add {
             get {
@@ -295,7 +295,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Add {0} 的本地化字符串。
+        ///   查找类似 新增{0} 的本地化字符串。
         /// </summary>
         public static string Add_f {
             get {
@@ -304,7 +304,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Enter Categories you want to add 的本地化字符串。
+        ///   查找类似 输入您要加入的类别 的本地化字符串。
         /// </summary>
         public static string AddCategoryHint {
             get {
@@ -322,7 +322,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Adding New {0} 的本地化字符串。
+        ///   查找类似 新增 {0}  的本地化字符串。
         /// </summary>
         public static string AddModel_f {
             get {
@@ -331,7 +331,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Add Order 的本地化字符串。
+        ///   查找类似 添加订单 的本地化字符串。
         /// </summary>
         public static string AddOrder {
             get {
@@ -340,7 +340,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select Products for {0} category 的本地化字符串。
+        ///   查找类似 为类别{0}选择产品 的本地化字符串。
         /// </summary>
         public static string AddProductsToCategoryHint_f {
             get {
@@ -349,7 +349,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Address 的本地化字符串。
+        ///   查找类似 地址 的本地化字符串。
         /// </summary>
         public static string Address {
             get {
@@ -358,7 +358,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Add Tag 的本地化字符串。
+        ///   查找类似 添加标签 的本地化字符串。
         /// </summary>
         public static string AddTag {
             get {
@@ -367,7 +367,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Add Tag Price To Order Price 的本地化字符串。
+        ///   查找类似 将标签价格加入订单价格 的本地化字符串。
         /// </summary>
         public static string AddTagPriceToOrderPrice {
             get {
@@ -376,7 +376,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Add Ticket Discount 的本地化字符串。
+        ///   查找类似 添加票据折扣 的本地化字符串。
         /// </summary>
         public static string AddTicketDiscount {
             get {
@@ -394,7 +394,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Admin 的本地化字符串。
+        ///   查找类似 管理员 的本地化字符串。
         /// </summary>
         public static string Admin {
             get {
@@ -403,8 +403,8 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Admin PIN: 1234
-        ///Changing PIN will hide this hint 的本地化字符串。
+        ///   查找类似 管理员PIN: 1234
+        ///修改PIN后将会隐藏此提示 的本地化字符串。
         /// </summary>
         public static string AdminPasswordHint {
             get {
@@ -413,7 +413,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Admin Role 的本地化字符串。
+        ///   查找类似 管理员角色 的本地化字符串。
         /// </summary>
         public static string AdminRole {
             get {
@@ -431,7 +431,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 All 的本地化字符串。
+        ///   查找类似 全部 的本地化字符串。
         /// </summary>
         public static string All {
             get {
@@ -440,7 +440,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 All Tables 的本地化字符串。
+        ///   查找类似 所有餐桌 的本地化字符串。
         /// </summary>
         public static string All_Tables {
             get {
@@ -449,7 +449,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 All Categories 的本地化字符串。
+        ///   查找类似 全部类别 的本地化字符串。
         /// </summary>
         public static string AllCategories {
             get {
@@ -458,7 +458,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 All discounts removed because calculated total discount amount is greater than ticket amount. 的本地化字符串。
+        ///   查找类似 删除所有折扣，因为折扣总额大于票据总额。 的本地化字符串。
         /// </summary>
         public static string AllDiscountsRemoved {
             get {
@@ -467,7 +467,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 All Lines 的本地化字符串。
+        ///   查找类似 所有行 的本地化字符串。
         /// </summary>
         public static string AllLines {
             get {
@@ -476,7 +476,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 All Tickets 的本地化字符串。
+        ///   查找类似 全部票据 的本地化字符串。
         /// </summary>
         public static string AllTickets {
             get {
@@ -512,7 +512,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Always Exclude Tax 的本地化字符串。
+        ///   查找类似 总是不含税 的本地化字符串。
         /// </summary>
         public static string AlwaysExcludeTax {
             get {
@@ -521,7 +521,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 a.m. 的本地化字符串。
+        ///   查找类似 上午 的本地化字符串。
         /// </summary>
         public static string AM {
             get {
@@ -530,7 +530,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Amount 的本地化字符串。
+        ///   查找类似 金额 的本地化字符串。
         /// </summary>
         public static string Amount {
             get {
@@ -548,7 +548,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Angle 的本地化字符串。
+        ///   查找类似 角度 的本地化字符串。
         /// </summary>
         public static string Angle {
             get {
@@ -557,7 +557,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 A portion should selected 的本地化字符串。
+        ///   查找类似 必须选择一个份量 的本地化字符串。
         /// </summary>
         public static string APortionShouldSelected {
             get {
@@ -575,7 +575,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Application Screen Changed 的本地化字符串。
+        ///   查找类似 程序界面已改变 的本地化字符串。
         /// </summary>
         public static string ApplicationScreenChanged {
             get {
@@ -584,7 +584,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Application Started 的本地化字符串。
+        ///   查找类似 程序已运行 的本地化字符串。
         /// </summary>
         public static string ApplicationStarted {
             get {
@@ -602,7 +602,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ask Before Creating Ticket 的本地化字符串。
+        ///   查找类似 在创建票据前要求 的本地化字符串。
         /// </summary>
         public static string AskBeforeCreatingTicket {
             get {
@@ -620,7 +620,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Auto Logout 的本地化字符串。
+        ///   查找类似 自动登出 的本地化字符串。
         /// </summary>
         public static string AutoLogout {
             get {
@@ -629,7 +629,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Automatic 的本地化字符串。
+        ///   查找类似 自动化 的本地化字符串。
         /// </summary>
         public static string Automatic {
             get {
@@ -638,7 +638,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Automation 的本地化字符串。
+        ///   查找类似 自动化 的本地化字符串。
         /// </summary>
         public static string Automation {
             get {
@@ -647,7 +647,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Automation Command 的本地化字符串。
+        ///   查找类似 自动化命令 的本地化字符串。
         /// </summary>
         public static string AutomationCommand {
             get {
@@ -656,7 +656,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Automation Command Exeucted 的本地化字符串。
+        ///   查找类似 自动化命令已执行 的本地化字符串。
         /// </summary>
         public static string AutomationCommandExecuted {
             get {
@@ -665,7 +665,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Auto Refresh 的本地化字符串。
+        ///   查找类似 自动刷新 的本地化字符串。
         /// </summary>
         public static string AutoRefresh {
             get {
@@ -674,7 +674,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Auto Refresh Interval 的本地化字符串。
+        ///   查找类似 自动刷新间隔 的本地化字符串。
         /// </summary>
         public static string AutoRefreshInterval {
             get {
@@ -683,7 +683,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Auto Rounding 的本地化字符串。
+        ///   查找类似 自动取整 的本地化字符串。
         /// </summary>
         public static string AutoRounding {
             get {
@@ -692,7 +692,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Auto Select 的本地化字符串。
+        ///   查找类似 自动选择 的本地化字符串。
         /// </summary>
         public static string AutoSelect {
             get {
@@ -701,7 +701,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Auto select products for new categories? 的本地化字符串。
+        ///   查找类似 新建类别自动选择产品？ 的本地化字符串。
         /// </summary>
         public static string AutoSelectProductsQuestion {
             get {
@@ -710,7 +710,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Auto Start Message Client 的本地化字符串。
+        ///   查找类似 自动启动消息客户端 的本地化字符串。
         /// </summary>
         public static string AutoStartMessageClient {
             get {
@@ -728,7 +728,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Average Cost 的本地化字符串。
+        ///   查找类似 平均成本 的本地化字符串。
         /// </summary>
         public static string AverageCost {
             get {
@@ -737,7 +737,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Avg.Price 的本地化字符串。
+        ///   查找类似 平均价格 的本地化字符串。
         /// </summary>
         public static string AveragePrice_ab {
             get {
@@ -746,7 +746,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Back 的本地化字符串。
+        ///   查找类似 返回 的本地化字符串。
         /// </summary>
         public static string Back {
             get {
@@ -755,7 +755,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Background Color 的本地化字符串。
+        ///   查找类似 背景颜色 的本地化字符串。
         /// </summary>
         public static string BackgroundColor {
             get {
@@ -764,7 +764,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Background Image 的本地化字符串。
+        ///   查找类似 背景图像 的本地化字符串。
         /// </summary>
         public static string BackgroundImage {
             get {
@@ -773,7 +773,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Balance 的本地化字符串。
+        ///   查找类似 结余 的本地化字符串。
         /// </summary>
         public static string Balance {
             get {
@@ -809,7 +809,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Barcode 的本地化字符串。
+        ///   查找类似 条码 的本地化字符串。
         /// </summary>
         public static string Barcode {
             get {
@@ -818,7 +818,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Base Unit 的本地化字符串。
+        ///   查找类似 基本单位 的本地化字符串。
         /// </summary>
         public static string BaseUnit {
             get {
@@ -836,7 +836,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Batch Create {0} 的本地化字符串。
+        ///   查找类似 批量创建{0} 的本地化字符串。
         /// </summary>
         public static string BatchCreate_f {
             get {
@@ -854,7 +854,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 We&apos;ll create {0} for each line you entered here. 的本地化字符串。
+        ///   查找类似 将使用下面的输入内容按行创建{0} 的本地化字符串。
         /// </summary>
         public static string BatchCreateInfo_f {
             get {
@@ -863,7 +863,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Create a line for each product with [Product Name] [Price] format. Start Category Names with # char. 的本地化字符串。
+        ///   查找类似 每个产品一行，格式：[产品名称][价格]。类别名称以字符#开头 的本地化字符串。
         /// </summary>
         public static string BatchCreateProductsDialogHint {
             get {
@@ -872,7 +872,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Batch Create Products 的本地化字符串。
+        ///   查找类似 批量创建产品 的本地化字符串。
         /// </summary>
         public static string BatchCreteProducts {
             get {
@@ -890,7 +890,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price List Editor 的本地化字符串。
+        ///   查找类似 价格列表编辑器 的本地化字符串。
         /// </summary>
         public static string BatchPriceList {
             get {
@@ -926,7 +926,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Beginning 的本地化字符串。
+        ///   查找类似 开始 的本地化字符串。
         /// </summary>
         public static string Beginning {
             get {
@@ -935,7 +935,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Billion 的本地化字符串。
+        ///   查找类似 十亿 的本地化字符串。
         /// </summary>
         public static string Billion {
             get {
@@ -953,7 +953,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Broadcast Message 的本地化字符串。
+        ///   查找类似 广播消息 的本地化字符串。
         /// </summary>
         public static string BroadcastMessage {
             get {
@@ -962,7 +962,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Button Color 的本地化字符串。
+        ///   查找类似 按钮颜色 的本地化字符串。
         /// </summary>
         public static string ButtonColor {
             get {
@@ -971,7 +971,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Button Header 的本地化字符串。
+        ///   查找类似 按钮标题 的本地化字符串。
         /// </summary>
         public static string ButtonHeader {
             get {
@@ -980,7 +980,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Button Height 的本地化字符串。
+        ///   查找类似 按钮高度 的本地化字符串。
         /// </summary>
         public static string ButtonHeight {
             get {
@@ -989,7 +989,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Calculate Cost 的本地化字符串。
+        ///   查找类似 计算成本 的本地化字符串。
         /// </summary>
         public static string CalculateCost {
             get {
@@ -998,7 +998,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Calculate Price 的本地化字符串。
+        ///   查找类似 计算价格 的本地化字符串。
         /// </summary>
         public static string CalculatePrice {
             get {
@@ -1016,7 +1016,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Calculation Method 的本地化字符串。
+        ///   查找类似 计算方法 的本地化字符串。
         /// </summary>
         public static string CalculationMethod {
             get {
@@ -1025,7 +1025,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Calculation Selector 的本地化字符串。
+        ///   查找类似 计算选择器 的本地化字符串。
         /// </summary>
         public static string CalculationSelector {
             get {
@@ -1034,7 +1034,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Calculation Type 的本地化字符串。
+        ///   查找类似 计算类型 的本地化字符串。
         /// </summary>
         public static string CalculationType {
             get {
@@ -1052,7 +1052,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 To be able to display Caller-ID you should install hardware driver. 的本地化字符串。
+        ///   查找类似 要显示来电号码必须安装硬件驱动。 的本地化字符串。
         /// </summary>
         public static string CallerIdDriverError {
             get {
@@ -1070,7 +1070,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cancel 的本地化字符串。
+        ///   查找类似 取消 的本地化字符串。
         /// </summary>
         public static string Cancel {
             get {
@@ -1079,7 +1079,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cancel {0} 的本地化字符串。
+        ///   查找类似 取消{0} 的本地化字符串。
         /// </summary>
         public static string Cancel_f {
             get {
@@ -1088,7 +1088,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Change Department 的本地化字符串。
+        ///   查找类似 可以更改部门 的本地化字符串。
         /// </summary>
         public static string CanChangeDepartment {
             get {
@@ -1097,7 +1097,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Change Report Date Filter 的本地化字符串。
+        ///   查找类似 能修改报表日期过滤器 的本地化字符串。
         /// </summary>
         public static string CanChangeReportFilter {
             get {
@@ -1106,7 +1106,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Create Account 的本地化字符串。
+        ///   查找类似 能创建账户 的本地化字符串。
         /// </summary>
         public static string CanCreateAccount {
             get {
@@ -1115,7 +1115,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Display Old Tickets 的本地化字符串。
+        ///   查找类似 能查看以前票据 的本地化字符串。
         /// </summary>
         public static string CanDisplayOldTickets {
             get {
@@ -1133,7 +1133,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Display Reports 的本地化字符串。
+        ///   查找类似 能查看报表 的本地化字符串。
         /// </summary>
         public static string CanDisplayReports {
             get {
@@ -1142,7 +1142,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Execute 的本地化字符串。
+        ///   查找类似 能执行 的本地化字符串。
         /// </summary>
         public static string CanExecute {
             get {
@@ -1151,7 +1151,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Merge Tickets 的本地化字符串。
+        ///   查找类似 能合并票据 的本地化字符串。
         /// </summary>
         public static string CanMergeTickets {
             get {
@@ -1160,7 +1160,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Move Items 的本地化字符串。
+        ///   查找类似 能移动项目 的本地化字符串。
         /// </summary>
         public static string CanMoveTicketLines {
             get {
@@ -1169,7 +1169,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Move Unlocked Ticket Lines 的本地化字符串。
+        ///   查找类似 能移动未锁定的票据行 的本地化字符串。
         /// </summary>
         public static string CanMoveUnlockedTicketLines {
             get {
@@ -1187,7 +1187,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Enter Cash Screen 的本地化字符串。
+        ///   查找类似 能进入收银界面 的本地化字符串。
         /// </summary>
         public static string CanNavigateCash {
             get {
@@ -1205,7 +1205,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Enter Navigation Screen 的本地化字符串。
+        ///   查找类似 能进入导航界面 的本地化字符串。
         /// </summary>
         public static string CanOpenNavigation {
             get {
@@ -1214,7 +1214,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Remove Ticket Lock 的本地化字符串。
+        ///   查找类似 能删除票据锁 的本地化字符串。
         /// </summary>
         public static string CanReleaseTicketLock {
             get {
@@ -1223,7 +1223,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Remove Ticket Tag 的本地化字符串。
+        ///   查找类似 能删除票据标签 的本地化字符串。
         /// </summary>
         public static string CanRemoveTicketTag {
             get {
@@ -1250,7 +1250,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t complete this operation while zero priced orders exists. 的本地化字符串。
+        ///   查找类似 由于存在零价格订单，无法完成此操作。 的本地化字符串。
         /// </summary>
         public static string CantCompleteOperationWhenThereIsZeroPricedProduct {
             get {
@@ -1259,7 +1259,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t delete {0} 的本地化字符串。
+        ///   查找类似 无法删除{0} 的本地化字符串。
         /// </summary>
         public static string CantDelete_f {
             get {
@@ -1277,7 +1277,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t Save 的本地化字符串。
+        ///   查找类似 无法保存 的本地化字符串。
         /// </summary>
         public static string CantSave {
             get {
@@ -1286,7 +1286,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can Update Extra Modifiers 的本地化字符串。
+        ///   查找类似 能更新附加修改器 的本地化字符串。
         /// </summary>
         public static string CanUpdateExtraModifiers {
             get {
@@ -1295,7 +1295,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cash 的本地化字符串。
+        ///   查找类似 现金 的本地化字符串。
         /// </summary>
         public static string Cash {
             get {
@@ -1313,7 +1313,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cash Payment 的本地化字符串。
+        ///   查找类似 现金付款 的本地化字符串。
         /// </summary>
         public static string CashPayment {
             get {
@@ -1322,7 +1322,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cash Permissions 的本地化字符串。
+        ///   查找类似 现金权限 的本地化字符串。
         /// </summary>
         public static string CashPermissions {
             get {
@@ -1331,7 +1331,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cash Transactions Report 的本地化字符串。
+        ///   查找类似 现金交易报表 的本地化字符串。
         /// </summary>
         public static string CashReport {
             get {
@@ -1340,7 +1340,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cash Status 的本地化字符串。
+        ///   查找类似 现金状态 的本地化字符串。
         /// </summary>
         public static string CashStatus {
             get {
@@ -1349,7 +1349,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cash Transactions 的本地化字符串。
+        ///   查找类似 现金交易 的本地化字符串。
         /// </summary>
         public static string CashTransactions {
             get {
@@ -1358,7 +1358,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Categories 的本地化字符串。
+        ///   查找类似 类别 的本地化字符串。
         /// </summary>
         public static string Categories {
             get {
@@ -1367,7 +1367,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Category 的本地化字符串。
+        ///   查找类似 类别 的本地化字符串。
         /// </summary>
         public static string Category {
             get {
@@ -1376,7 +1376,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Category Name 的本地化字符串。
+        ///   查找类似 类别名称 的本地化字符串。
         /// </summary>
         public static string CategoryName {
             get {
@@ -1385,7 +1385,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Category Products 的本地化字符串。
+        ///   查找类似 类别产品 的本地化字符串。
         /// </summary>
         public static string CategoryProducts {
             get {
@@ -1394,7 +1394,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Category Properties 的本地化字符串。
+        ///   查找类似 类别属性 的本地化字符串。
         /// </summary>
         public static string CategoryProperties {
             get {
@@ -1403,7 +1403,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cent 的本地化字符串。
+        ///   查找类似 分 的本地化字符串。
         /// </summary>
         public static string Cent {
             get {
@@ -1412,7 +1412,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Change {0} 的本地化字符串。
+        ///   查找类似 更改{0} 的本地化字符串。
         /// </summary>
         public static string Change_f {
             get {
@@ -1421,7 +1421,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Change Due: {0} 的本地化字符串。
+        ///   查找类似 找赎:{0} 的本地化字符串。
         /// </summary>
         public static string ChangeAmount_f {
             get {
@@ -1448,7 +1448,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Change Payment Type 的本地化字符串。
+        ///   查找类似 更改付款方式 的本地化字符串。
         /// </summary>
         public static string ChangePaymentType {
             get {
@@ -1457,7 +1457,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Change Price 的本地化字符串。
+        ///   查找类似 更改价格 的本地化字符串。
         /// </summary>
         public static string ChangePrice {
             get {
@@ -1475,7 +1475,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Change sort order by dragging items 的本地化字符串。
+        ///   查找类似 拖动项目以改变顺序 的本地化字符串。
         /// </summary>
         public static string ChangeSortOrderHint {
             get {
@@ -1484,7 +1484,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Change Ticket Entity 的本地化字符串。
+        ///   查找类似 修改票据实体 的本地化字符串。
         /// </summary>
         public static string ChangeTicketEntity {
             get {
@@ -1502,7 +1502,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Character Set 的本地化字符串。
+        ///   查找类似 字集 的本地化字符串。
         /// </summary>
         public static string CharacterSet {
             get {
@@ -1511,7 +1511,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Charged 的本地化字符串。
+        ///   查找类似 收取 的本地化字符串。
         /// </summary>
         public static string ChargedAmount {
             get {
@@ -1520,7 +1520,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Check Database Version 的本地化字符串。
+        ///   查找类似 检查数据库版本 的本地化字符串。
         /// </summary>
         public static string CheckDBVersion {
             get {
@@ -1529,7 +1529,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select Payment Types for using at {0} template. 的本地化字符串。
+        ///   查找类似 为模板{0}选择付款类型 的本地化字符串。
         /// </summary>
         public static string ChoosePaymentsForTicketTemplate_f {
             get {
@@ -1538,7 +1538,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 CID Settings 的本地化字符串。
+        ///   查找类似 CID设置 的本地化字符串。
         /// </summary>
         public static string CIDSettings {
             get {
@@ -1547,7 +1547,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Clear 的本地化字符串。
+        ///   查找类似 清除 的本地化字符串。
         /// </summary>
         public static string Clear {
             get {
@@ -1556,7 +1556,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Clear filter 的本地化字符串。
+        ///   查找类似 清除过滤器 的本地化字符串。
         /// </summary>
         public static string ClearFilter {
             get {
@@ -1565,7 +1565,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select date range, refresh report and click related link to export data. 的本地化字符串。
+        ///   查找类似 选择日期范围，刷新报表，点击相关链接进行导出数据。 的本地化字符串。
         /// </summary>
         public static string ClickLinksToExportData {
             get {
@@ -1583,7 +1583,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Clone {0} 的本地化字符串。
+        ///   查找类似 复制{0} 的本地化字符串。
         /// </summary>
         public static string Clone_f {
             get {
@@ -1592,7 +1592,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Close 的本地化字符串。
+        ///   查找类似 关闭 的本地化字符串。
         /// </summary>
         public static string Close {
             get {
@@ -1601,7 +1601,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Close Ticket 的本地化字符串。
+        ///   查找类似 关闭票据 的本地化字符串。
         /// </summary>
         public static string CloseTicket {
             get {
@@ -1610,8 +1610,8 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Close
-        ///Ticket 的本地化字符串。
+        ///   查找类似 关闭
+        ///票据 的本地化字符串。
         /// </summary>
         public static string CloseTicket_r {
             get {
@@ -1620,7 +1620,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Color 的本地化字符串。
+        ///   查找类似 颜色 的本地化字符串。
         /// </summary>
         public static string Color {
             get {
@@ -1629,7 +1629,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Column Count 的本地化字符串。
+        ///   查找类似 列数 的本地化字符串。
         /// </summary>
         public static string ColumnCount {
             get {
@@ -1638,7 +1638,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Command 的本地化字符串。
+        ///   查找类似 命令 的本地化字符串。
         /// </summary>
         public static string Command {
             get {
@@ -1656,7 +1656,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Command Type 的本地化字符串。
+        ///   查找类似 命令类型 的本地化字符串。
         /// </summary>
         public static string CommandType {
             get {
@@ -1665,7 +1665,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Common 的本地化字符串。
+        ///   查找类似 普通 的本地化字符串。
         /// </summary>
         public static string Common {
             get {
@@ -1674,7 +1674,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Common Settings 的本地化字符串。
+        ///   查找类似 普通设置 的本地化字符串。
         /// </summary>
         public static string CommonSettings {
             get {
@@ -1683,7 +1683,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Confirmation 的本地化字符串。
+        ///   查找类似 确认 的本地化字符串。
         /// </summary>
         public static string Confirmation {
             get {
@@ -1692,7 +1692,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Consumption 的本地化字符串。
+        ///   查找类似 消费 的本地化字符串。
         /// </summary>
         public static string Consumption {
             get {
@@ -1710,7 +1710,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Copy 的本地化字符串。
+        ///   查找类似 复制 的本地化字符串。
         /// </summary>
         public static string Copy {
             get {
@@ -1719,7 +1719,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Corner Radius 的本地化字符串。
+        ///   查找类似 圆角半径 的本地化字符串。
         /// </summary>
         public static string CornerRadius {
             get {
@@ -1728,7 +1728,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cost 的本地化字符串。
+        ///   查找类似 成本 的本地化字符串。
         /// </summary>
         public static string Cost {
             get {
@@ -1737,7 +1737,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cost Prediction 的本地化字符串。
+        ///   查找类似 成本预测 的本地化字符串。
         /// </summary>
         public static string CostPrediction {
             get {
@@ -1746,7 +1746,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cost Report 的本地化字符串。
+        ///   查找类似 成本报表 的本地化字符串。
         /// </summary>
         public static string CostReport {
             get {
@@ -1755,7 +1755,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Costs 的本地化字符串。
+        ///   查找类似 成本 的本地化字符串。
         /// </summary>
         public static string Costs {
             get {
@@ -1764,7 +1764,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Create {0} 的本地化字符串。
+        ///   查找类似 创建{0} 的本地化字符串。
         /// </summary>
         public static string Create_f {
             get {
@@ -1773,7 +1773,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Create Account 的本地化字符串。
+        ///   查找类似 创建账户 的本地化字符串。
         /// </summary>
         public static string CreateAccount {
             get {
@@ -1782,7 +1782,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Credit 的本地化字符串。
+        ///   查找类似 贷记 的本地化字符串。
         /// </summary>
         public static string Credit {
             get {
@@ -1791,7 +1791,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Credit Card 的本地化字符串。
+        ///   查找类似 信用卡 的本地化字符串。
         /// </summary>
         public static string CreditCard {
             get {
@@ -1800,7 +1800,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Credit Card Payment 的本地化字符串。
+        ///   查找类似 信用卡付款 的本地化字符串。
         /// </summary>
         public static string CreditCardPayment {
             get {
@@ -1809,7 +1809,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Credit Limit 的本地化字符串。
+        ///   查找类似 信用限制 的本地化字符串。
         /// </summary>
         public static string CreditLimit {
             get {
@@ -1818,7 +1818,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 CSV Builder 的本地化字符串。
+        ///   查找类似 CSV生成器 的本地化字符串。
         /// </summary>
         public static string CsvBuilder {
             get {
@@ -1827,7 +1827,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Currency 的本地化字符串。
+        ///   查找类似 货币 的本地化字符串。
         /// </summary>
         public static string Currency {
             get {
@@ -1836,7 +1836,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Currency Symbol 的本地化字符串。
+        ///   查找类似 货币符号 的本地化字符串。
         /// </summary>
         public static string CurrencySymbol {
             get {
@@ -1845,7 +1845,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Current Cost 的本地化字符串。
+        ///   查找类似 当前成本 的本地化字符串。
         /// </summary>
         public static string CurrentCost {
             get {
@@ -1854,7 +1854,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Current Inventory 的本地化字符串。
+        ///   查找类似 当前库存 的本地化字符串。
         /// </summary>
         public static string CurrentInventory {
             get {
@@ -1863,7 +1863,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Custom 的本地化字符串。
+        ///   查找类似 个性化 的本地化字符串。
         /// </summary>
         public static string Custom {
             get {
@@ -1872,7 +1872,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 CustomCommand 的本地化字符串。
+        ///   查找类似 自定义命令 的本地化字符串。
         /// </summary>
         public static string CustomCommand {
             get {
@@ -1881,7 +1881,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Custom Constraint 的本地化字符串。
+        ///   查找类似 自定义约束 的本地化字符串。
         /// </summary>
         public static string CustomConstraint {
             get {
@@ -1890,7 +1890,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Customer 的本地化字符串。
+        ///   查找类似 客户 的本地化字符串。
         /// </summary>
         public static string Customer {
             get {
@@ -1899,7 +1899,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Customer {0} 的本地化字符串。
+        ///   查找类似 客户{0} 的本地化字符串。
         /// </summary>
         public static string Customer_f {
             get {
@@ -1908,7 +1908,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Customer Account 的本地化字符串。
+        ///   查找类似 客户账户 的本地化字符串。
         /// </summary>
         public static string CustomerAccount {
             get {
@@ -1926,7 +1926,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Customers 的本地化字符串。
+        ///   查找类似 客户 的本地化字符串。
         /// </summary>
         public static string Customers {
             get {
@@ -1935,7 +1935,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Customer Tickets 的本地化字符串。
+        ///   查找类似 客户票据 的本地化字符串。
         /// </summary>
         public static string CustomerTickets {
             get {
@@ -1944,7 +1944,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Custom Field 的本地化字符串。
+        ///   查找类似 自定义字段 的本地化字符串。
         /// </summary>
         public static string CustomField {
             get {
@@ -1953,7 +1953,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Custom Field Name 的本地化字符串。
+        ///   查找类似 自定义字段名称 的本地化字符串。
         /// </summary>
         public static string CustomFieldName {
             get {
@@ -1962,7 +1962,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Custom Fields 的本地化字符串。
+        ///   查找类似 自定义字段 的本地化字符串。
         /// </summary>
         public static string CustomFields {
             get {
@@ -1980,7 +1980,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Dashboard 的本地化字符串。
+        ///   查找类似 控制面板 的本地化字符串。
         /// </summary>
         public static string Dashboard {
             get {
@@ -1998,7 +1998,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Date 的本地化字符串。
+        ///   查找类似 日期 的本地化字符串。
         /// </summary>
         public static string Date {
             get {
@@ -2016,7 +2016,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Date range is not in active work period 的本地化字符串。
+        ///   查找类似 日期未在当前工作期间内 的本地化字符串。
         /// </summary>
         public static string DateRangeIsNotActiveWorkPeriod {
             get {
@@ -2034,7 +2034,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Day 的本地化字符串。
+        ///   查找类似 天 的本地化字符串。
         /// </summary>
         public static string Day {
             get {
@@ -2052,7 +2052,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Work Periods 的本地化字符串。
+        ///   查找类似 工作期间 的本地化字符串。
         /// </summary>
         public static string DayOperations {
             get {
@@ -2070,7 +2070,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Debit 的本地化字符串。
+        ///   查找类似 借记 的本地化字符串。
         /// </summary>
         public static string Debit {
             get {
@@ -2079,7 +2079,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Decrease 的本地化字符串。
+        ///   查找类似 减少 的本地化字符串。
         /// </summary>
         public static string Decrease {
             get {
@@ -2088,7 +2088,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Decrease Amount 的本地化字符串。
+        ///   查找类似 减少金额 的本地化字符串。
         /// </summary>
         public static string DecreaseAmount {
             get {
@@ -2097,7 +2097,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Decrease Inventory 的本地化字符串。
+        ///   查找类似 减少库存 的本地化字符串。
         /// </summary>
         public static string DecreaseInventory {
             get {
@@ -2106,7 +2106,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Default 的本地化字符串。
+        ///   查找类似 默认 的本地化字符串。
         /// </summary>
         public static string Default {
             get {
@@ -2115,7 +2115,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Default {0} 的本地化字符串。
+        ///   查找类似 默认{0} 的本地化字符串。
         /// </summary>
         public static string Default_f {
             get {
@@ -2124,7 +2124,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Default Amount 的本地化字符串。
+        ///   查找类似 默认金额 的本地化字符串。
         /// </summary>
         public static string DefaultAmount {
             get {
@@ -2133,7 +2133,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Default Order Tag 的本地化字符串。
+        ///   查找类似 默认订单标签 的本地化字符串。
         /// </summary>
         public static string DefaultOrderTag {
             get {
@@ -2142,7 +2142,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Default Properties 的本地化字符串。
+        ///   查找类似 默认属性 的本地化字符串。
         /// </summary>
         public static string DefaultProperties {
             get {
@@ -2169,7 +2169,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Default Terminal 的本地化字符串。
+        ///   查找类似 默认终端 的本地化字符串。
         /// </summary>
         public static string DefaultTerminal {
             get {
@@ -2178,7 +2178,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Delete 的本地化字符串。
+        ///   查找类似 删除 的本地化字符串。
         /// </summary>
         public static string Delete {
             get {
@@ -2187,7 +2187,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Delete {0} 的本地化字符串。
+        ///   查找类似 删除{0} 的本地化字符串。
         /// </summary>
         public static string Delete_f {
             get {
@@ -2196,7 +2196,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t delete because this template assigned to accounts 的本地化字符串。
+        ///   查找类似 无法删除，此模板已被账户使用 的本地化字符串。
         /// </summary>
         public static string DeleteErrorAccountTypeAssignedtoAccounts {
             get {
@@ -2205,7 +2205,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t delete admin user. 的本地化字符串。
+        ///   查找类似 无法删除管理员。 的本地化字符串。
         /// </summary>
         public static string DeleteErrorAdminUser {
             get {
@@ -2214,7 +2214,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t delete last User Account 的本地化字符串。
+        ///   查找类似 不能删除最后一个用户账户 的本地化字符串。
         /// </summary>
         public static string DeleteErrorLastUser {
             get {
@@ -2223,7 +2223,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t delete because there should be at least one terminal. 的本地化字符串。
+        ///   查找类似 无法删除，至少要有一个终端。 的本地化字符串。
         /// </summary>
         public static string DeleteErrorShouldHaveAtLeastOneTerminal {
             get {
@@ -2232,7 +2232,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t delete because this {0} used by a {1} 的本地化字符串。
+        ///   查找类似 无法删除，由于{0}已被{1}使用 的本地化字符串。
         /// </summary>
         public static string DeleteErrorUsedBy_f {
             get {
@@ -2241,7 +2241,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Delete {0} [{1}] ? 的本地化字符串。
+        ///   查找类似 删除{0} [{1}] ? 的本地化字符串。
         /// </summary>
         public static string DeleteItemConfirmation_f {
             get {
@@ -2250,7 +2250,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Delete Selected Category? 的本地化字符串。
+        ///   查找类似 删除所选类别 的本地化字符串。
         /// </summary>
         public static string DeleteSelectedCategoryQuestion {
             get {
@@ -2259,7 +2259,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Delete Selected Items 的本地化字符串。
+        ///   查找类似 删除所选项目 的本地化字符串。
         /// </summary>
         public static string DeleteSelectedItems {
             get {
@@ -2268,7 +2268,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Delete Selected Mapping? 的本地化字符串。
+        ///   查找类似 删除所选映射 的本地化字符串。
         /// </summary>
         public static string DeleteSelectedMappingQuestion {
             get {
@@ -2277,7 +2277,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Demo Printer (notepad) 的本地化字符串。
+        ///   查找类似 演示打印机（notepad） 的本地化字符串。
         /// </summary>
         public static string DemoPrinter {
             get {
@@ -2286,7 +2286,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Department 的本地化字符串。
+        ///   查找类似 部门 的本地化字符串。
         /// </summary>
         public static string Department {
             get {
@@ -2295,7 +2295,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Department Name 的本地化字符串。
+        ///   查找类似 部门名称 的本地化字符串。
         /// </summary>
         public static string DepartmentName {
             get {
@@ -2304,7 +2304,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Department Permissions 的本地化字符串。
+        ///   查找类似 部门权限 的本地化字符串。
         /// </summary>
         public static string DepartmentPermissions {
             get {
@@ -2313,7 +2313,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Departments 的本地化字符串。
+        ///   查找类似 部门 的本地化字符串。
         /// </summary>
         public static string Departments {
             get {
@@ -2322,7 +2322,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Department Type 的本地化字符串。
+        ///   查找类似 部门类型 的本地化字符串。
         /// </summary>
         public static string DepartmentType {
             get {
@@ -2331,7 +2331,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Description 的本地化字符串。
+        ///   查找类似 描述 的本地化字符串。
         /// </summary>
         public static string Description {
             get {
@@ -2340,7 +2340,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Description Template 的本地化字符串。
+        ///   查找类似 描述模板 的本地化字符串。
         /// </summary>
         public static string DescriptionTemplate {
             get {
@@ -2349,7 +2349,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Detailed Report 的本地化字符串。
+        ///   查找类似 明细报表 的本地化字符串。
         /// </summary>
         public static string DetailedReport {
             get {
@@ -2358,7 +2358,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Details 的本地化字符串。
+        ///   查找类似 明细 的本地化字符串。
         /// </summary>
         public static string Details {
             get {
@@ -2385,7 +2385,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Discount 的本地化字符串。
+        ///   查找类似 折扣 的本地化字符串。
         /// </summary>
         public static string Discount {
             get {
@@ -2394,7 +2394,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Discount Percentage 的本地化字符串。
+        ///   查找类似 折扣百分比 的本地化字符串。
         /// </summary>
         public static string DiscountPercentage {
             get {
@@ -2403,7 +2403,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Discount % 的本地化字符串。
+        ///   查找类似 打折% 的本地化字符串。
         /// </summary>
         public static string DiscountPercentSign {
             get {
@@ -2412,7 +2412,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Discounts Total 的本地化字符串。
+        ///   查找类似 折扣总计 的本地化字符串。
         /// </summary>
         public static string DiscountsTotal {
             get {
@@ -2421,7 +2421,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Discount Total 的本地化字符串。
+        ///   查找类似 折扣总计 的本地化字符串。
         /// </summary>
         public static string DiscountTotal {
             get {
@@ -2439,7 +2439,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display All Values 的本地化字符串。
+        ///   查找类似 显示所有值 的本地化字符串。
         /// </summary>
         public static string DisplayAllValues {
             get {
@@ -2448,7 +2448,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display App Path 的本地化字符串。
+        ///   查找类似 显示程序路径 的本地化字符串。
         /// </summary>
         public static string DisplayAppPath {
             get {
@@ -2466,7 +2466,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display at payment screen 的本地化字符串。
+        ///   查找类似 在付款界面显示 的本地化字符串。
         /// </summary>
         public static string DisplayAtPaymentScreen {
             get {
@@ -2484,7 +2484,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display Format 的本地化字符串。
+        ///   查找类似 显示格式 的本地化字符串。
         /// </summary>
         public static string DisplayFormat {
             get {
@@ -2502,7 +2502,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display Open Tickets 的本地化字符串。
+        ///   查找类似 显示打开的单据 的本地化字符串。
         /// </summary>
         public static string DisplayOpenTickets {
             get {
@@ -2511,7 +2511,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display Payment Screen 的本地化字符串。
+        ///   查找类似 显示付款界面 的本地化字符串。
         /// </summary>
         public static string DisplayPaymentScreen {
             get {
@@ -2520,7 +2520,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display Popup 的本地化字符串。
+        ///   查找类似 弹出提示 的本地化字符串。
         /// </summary>
         public static string DisplayPopup {
             get {
@@ -2529,7 +2529,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display Settings 的本地化字符串。
+        ///   查找类似 显示设置 的本地化字符串。
         /// </summary>
         public static string DisplaySettings {
             get {
@@ -2538,7 +2538,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display State 的本地化字符串。
+        ///   查找类似 显示状态 的本地化字符串。
         /// </summary>
         public static string DisplayState {
             get {
@@ -2547,7 +2547,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display Ticket 的本地化字符串。
+        ///   查找类似 显示单据 的本地化字符串。
         /// </summary>
         public static string DisplayTicket {
             get {
@@ -2556,7 +2556,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display Ticket List 的本地化字符串。
+        ///   查找类似 显示单据列表 的本地化字符串。
         /// </summary>
         public static string DisplayTicketList {
             get {
@@ -2574,7 +2574,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display under ticket 的本地化字符串。
+        ///   查找类似 在票据下方显示 的本地化字符串。
         /// </summary>
         public static string DisplayUnderTicket {
             get {
@@ -2592,7 +2592,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Display User Path 的本地化字符串。
+        ///   查找类似 显示用户路径 的本地化字符串。
         /// </summary>
         public static string DisplayUserPath {
             get {
@@ -2619,7 +2619,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Document No 的本地化字符串。
+        ///   查找类似 交易编号 的本地化字符串。
         /// </summary>
         public static string DocumentNo {
             get {
@@ -2628,7 +2628,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Document Type 的本地化字符串。
+        ///   查找类似 文档类型 的本地化字符串。
         /// </summary>
         public static string DocumentType {
             get {
@@ -2637,7 +2637,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Dollar 的本地化字符串。
+        ///   查找类似 美元 的本地化字符串。
         /// </summary>
         public static string Dollar {
             get {
@@ -2646,7 +2646,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 DON&apos;T FORGET ENDING WORK PERIOD! 的本地化字符串。
+        ///   查找类似 请勿忘记结束工作期间！ 的本地化字符串。
         /// </summary>
         public static string DontForgetEndingWorkPeriod {
             get {
@@ -2655,7 +2655,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Cash Drawer 的本地化字符串。
+        ///   查找类似 钱箱 的本地化字符串。
         /// </summary>
         public static string Drawer {
             get {
@@ -2664,7 +2664,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Duration 的本地化字符串。
+        ///   查找类似 持续 的本地化字符串。
         /// </summary>
         public static string Duration {
             get {
@@ -2673,7 +2673,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Edit {0} 的本地化字符串。
+        ///   查找类似 编辑{0} 的本地化字符串。
         /// </summary>
         public static string Edit_f {
             get {
@@ -2682,7 +2682,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Editing Format 的本地化字符串。
+        ///   查找类似 编辑格式 的本地化字符串。
         /// </summary>
         public static string EditingFormat {
             get {
@@ -2691,7 +2691,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Design Mode 的本地化字符串。
+        ///   查找类似 设计模式 的本地化字符串。
         /// </summary>
         public static string EditMode {
             get {
@@ -2700,7 +2700,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Editing {0} ({1}) 的本地化字符串。
+        ///   查找类似 编辑 {0} ({1}) 的本地化字符串。
         /// </summary>
         public static string EditModel_f {
             get {
@@ -2709,7 +2709,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Eight 的本地化字符串。
+        ///   查找类似 八 的本地化字符串。
         /// </summary>
         public static string Eight {
             get {
@@ -2718,7 +2718,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Eighteen 的本地化字符串。
+        ///   查找类似 十八 的本地化字符串。
         /// </summary>
         public static string Eighteen {
             get {
@@ -2727,7 +2727,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Eighty 的本地化字符串。
+        ///   查找类似 八十 的本地化字符串。
         /// </summary>
         public static string Eighty {
             get {
@@ -2736,7 +2736,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Eleven 的本地化字符串。
+        ///   查找类似 十一 的本地化字符串。
         /// </summary>
         public static string Eleven {
             get {
@@ -2745,7 +2745,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Empty 的本地化字符串。
+        ///   查找类似 空 的本地化字符串。
         /// </summary>
         public static string Empty {
             get {
@@ -2754,7 +2754,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 To add discounts, type a rate and click discount button. To remove discount click discount button without typing a value. 的本地化字符串。
+        ///   查找类似 添加折扣请输入百分比并按折扣按钮。删除折扣请直接按折扣按钮（不输入任何值）。 的本地化字符串。
         /// </summary>
         public static string EmptyDiscountRateFeedback {
             get {
@@ -2763,7 +2763,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Don&apos;t leave {0} name empty. 的本地化字符串。
+        ///   查找类似  {0}名称不能留空。 的本地化字符串。
         /// </summary>
         public static string EmptyNameError {
             get {
@@ -2772,7 +2772,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ending 的本地化字符串。
+        ///   查找类似 结束 的本地化字符串。
         /// </summary>
         public static string Ending {
             get {
@@ -2808,7 +2808,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 End Work Period 的本地化字符串。
+        ///   查找类似 结束工作期间 的本地化字符串。
         /// </summary>
         public static string EndWorkPeriod {
             get {
@@ -2817,7 +2817,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 ENTER PIN 的本地化字符串。
+        ///   查找类似 输入PIN 的本地化字符串。
         /// </summary>
         public static string EnterPin {
             get {
@@ -2826,7 +2826,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entities 的本地化字符串。
+        ///   查找类似 实体 的本地化字符串。
         /// </summary>
         public static string Entities {
             get {
@@ -2835,7 +2835,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity 的本地化字符串。
+        ///   查找类似 实体 的本地化字符串。
         /// </summary>
         public static string Entity {
             get {
@@ -2844,7 +2844,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Button 的本地化字符串。
+        ///   查找类似 实体按钮 的本地化字符串。
         /// </summary>
         public static string EntityButton {
             get {
@@ -2853,7 +2853,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Name 的本地化字符串。
+        ///   查找类似 实体名称 的本地化字符串。
         /// </summary>
         public static string EntityName {
             get {
@@ -2862,7 +2862,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Screen 的本地化字符串。
+        ///   查找类似 实体界面 的本地化字符串。
         /// </summary>
         public static string EntityScreen {
             get {
@@ -2871,7 +2871,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Screen Item 的本地化字符串。
+        ///   查找类似 实体界面项目 的本地化字符串。
         /// </summary>
         public static string EntityScreenItem {
             get {
@@ -2880,7 +2880,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Screens 的本地化字符串。
+        ///   查找类似 实体界面 的本地化字符串。
         /// </summary>
         public static string EntityScreens {
             get {
@@ -2898,7 +2898,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity State Updated 的本地化字符串。
+        ///   查找类似 实体状态已更新 的本地化字符串。
         /// </summary>
         public static string EntityStateUpdated {
             get {
@@ -2907,7 +2907,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Type 的本地化字符串。
+        ///   查找类似 实体类型 的本地化字符串。
         /// </summary>
         public static string EntityType {
             get {
@@ -2916,7 +2916,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Types 的本地化字符串。
+        ///   查找类似 实体类型 的本地化字符串。
         /// </summary>
         public static string EntityTypes {
             get {
@@ -2925,7 +2925,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Entity Updated 的本地化字符串。
+        ///   查找类似 实体已更新 的本地化字符串。
         /// </summary>
         public static string EntityUpdated {
             get {
@@ -2943,7 +2943,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Error in Expression 的本地化字符串。
+        ///   查找类似 表达式有错误 的本地化字符串。
         /// </summary>
         public static string ErrorInExpression {
             get {
@@ -2952,9 +2952,9 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There is a problem.
+        ///   查找类似 出现了一个问题。
         ///
-        ///Message:
+        ///消息:
         /// 的本地化字符串。
         /// </summary>
         public static string ErrorLogMessage {
@@ -2964,7 +2964,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Error Message 的本地化字符串。
+        ///   查找类似 错误信息 的本地化字符串。
         /// </summary>
         public static string ErrorMessage {
             get {
@@ -2985,7 +2985,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Event Name 的本地化字符串。
+        ///   查找类似 事件名称 的本地化字符串。
         /// </summary>
         public static string EventName {
             get {
@@ -2994,7 +2994,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 10 Minutes 的本地化字符串。
+        ///   查找类似 每隔10分钟 的本地化字符串。
         /// </summary>
         public static string Every10Minutes {
             get {
@@ -3003,7 +3003,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 12 hours 的本地化字符串。
+        ///   查找类似 每隔12小时 的本地化字符串。
         /// </summary>
         public static string Every12Hours {
             get {
@@ -3012,7 +3012,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 15 Minutes 的本地化字符串。
+        ///   查找类似 每隔15分钟 的本地化字符串。
         /// </summary>
         public static string Every15Minutes {
             get {
@@ -3021,7 +3021,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 30 Minutes 的本地化字符串。
+        ///   查找类似 每隔30分钟 的本地化字符串。
         /// </summary>
         public static string Every30Minutes {
             get {
@@ -3030,7 +3030,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 3 hours 的本地化字符串。
+        ///   查找类似 每隔3小时 的本地化字符串。
         /// </summary>
         public static string Every3Hours {
             get {
@@ -3039,7 +3039,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 3 months 的本地化字符串。
+        ///   查找类似 每隔3个月 的本地化字符串。
         /// </summary>
         public static string Every3Months {
             get {
@@ -3048,7 +3048,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 4 hours 的本地化字符串。
+        ///   查找类似 每隔4小时 的本地化字符串。
         /// </summary>
         public static string Every4Hours {
             get {
@@ -3057,7 +3057,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 5 minutes 的本地化字符串。
+        ///   查找类似 每5分钟 的本地化字符串。
         /// </summary>
         public static string Every5Minutes {
             get {
@@ -3066,7 +3066,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 6 hours 的本地化字符串。
+        ///   查找类似 每隔6小时 的本地化字符串。
         /// </summary>
         public static string Every6Hours {
             get {
@@ -3075,7 +3075,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every 6 months 的本地化字符串。
+        ///   查找类似 每隔6个月 的本地化字符串。
         /// </summary>
         public static string Every6Months {
             get {
@@ -3084,7 +3084,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every day 的本地化字符串。
+        ///   查找类似 每天 的本地化字符串。
         /// </summary>
         public static string EveryDay {
             get {
@@ -3093,7 +3093,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every hour 的本地化字符串。
+        ///   查找类似 每小时 的本地化字符串。
         /// </summary>
         public static string EveryHour {
             get {
@@ -3102,7 +3102,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every minute 的本地化字符串。
+        ///   查找类似 每分钟 的本地化字符串。
         /// </summary>
         public static string EveryMinute {
             get {
@@ -3111,7 +3111,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every month 的本地化字符串。
+        ///   查找类似 每个月 的本地化字符串。
         /// </summary>
         public static string EveryMonth {
             get {
@@ -3120,7 +3120,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every other day 的本地化字符串。
+        ///   查找类似 每隔一天 的本地化字符串。
         /// </summary>
         public static string EveryOtherDay {
             get {
@@ -3129,7 +3129,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every other hour 的本地化字符串。
+        ///   查找类似 每隔一小时 的本地化字符串。
         /// </summary>
         public static string EveryOtherHour {
             get {
@@ -3138,7 +3138,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every Other Minute 的本地化字符串。
+        ///   查找类似 每隔一分钟 的本地化字符串。
         /// </summary>
         public static string EveryOtherMinute {
             get {
@@ -3147,7 +3147,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every other month 的本地化字符串。
+        ///   查找类似 每隔一个月 的本地化字符串。
         /// </summary>
         public static string EveryOtherMonth {
             get {
@@ -3156,7 +3156,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Every weekday 的本地化字符串。
+        ///   查找类似 每个工作日 的本地化字符串。
         /// </summary>
         public static string EveryWeekday {
             get {
@@ -3165,7 +3165,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Exchange Rate 的本地化字符串。
+        ///   查找类似 汇率 的本地化字符串。
         /// </summary>
         public static string ExchangeRate {
             get {
@@ -3174,7 +3174,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Excluded 的本地化字符串。
+        ///   查找类似 不包含 的本地化字符串。
         /// </summary>
         public static string Excluded {
             get {
@@ -3183,7 +3183,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Conditions 的本地化字符串。
+        ///   查找类似 条件 的本地化字符串。
         /// </summary>
         public static string ExecuteActionsIf {
             get {
@@ -3201,7 +3201,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Execute Powershell Script 的本地化字符串。
+        ///   查找类似 执行Powershell脚本 的本地化字符串。
         /// </summary>
         public static string ExecutePowershellScript {
             get {
@@ -3219,7 +3219,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Execute Print Job 的本地化字符串。
+        ///   查找类似 执行打印作业 的本地化字符串。
         /// </summary>
         public static string ExecutePrintJob {
             get {
@@ -3237,7 +3237,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Execute Script 的本地化字符串。
+        ///   查找类似 执行脚本 的本地化字符串。
         /// </summary>
         public static string ExecuteScript {
             get {
@@ -3246,7 +3246,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Exit 的本地化字符串。
+        ///   查找类似 退出 的本地化字符串。
         /// </summary>
         public static string Exit {
             get {
@@ -3255,7 +3255,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Expenses 的本地化字符串。
+        ///   查找类似 支出 的本地化字符串。
         /// </summary>
         public static string Expenses {
             get {
@@ -3264,7 +3264,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Expense Transactions 的本地化字符串。
+        ///   查找类似 支出交易 的本地化字符串。
         /// </summary>
         public static string ExpenseTransactions {
             get {
@@ -3273,7 +3273,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Export Sales Data 的本地化字符串。
+        ///   查找类似 导出销售数据 的本地化字符串。
         /// </summary>
         public static string ExportSalesData {
             get {
@@ -3282,7 +3282,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Expression 的本地化字符串。
+        ///   查找类似 表达式 的本地化字符串。
         /// </summary>
         public static string Expression {
             get {
@@ -3291,7 +3291,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Expression Builder 的本地化字符串。
+        ///   查找类似 表达式生成器 的本地化字符串。
         /// </summary>
         public static string ExpressionBuilder {
             get {
@@ -3300,7 +3300,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Expression Valid 的本地化字符串。
+        ///   查找类似 有效的表达式 的本地化字符串。
         /// </summary>
         public static string ExpressionValid {
             get {
@@ -3309,7 +3309,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Extra Modifiers 的本地化字符串。
+        ///   查找类似 附加修改器 的本地化字符串。
         /// </summary>
         public static string ExtraModifiers {
             get {
@@ -3327,7 +3327,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Field Type 的本地化字符串。
+        ///   查找类似 字段类型 的本地化字符串。
         /// </summary>
         public static string FieldType {
             get {
@@ -3336,7 +3336,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Fifteen 的本地化字符串。
+        ///   查找类似 十五 的本地化字符串。
         /// </summary>
         public static string Fifteen {
             get {
@@ -3345,7 +3345,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Fifty 的本地化字符串。
+        ///   查找类似 五十 的本地化字符串。
         /// </summary>
         public static string Fifty {
             get {
@@ -3354,7 +3354,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 File Name 的本地化字符串。
+        ///   查找类似 文件名称 的本地化字符串。
         /// </summary>
         public static string FileName {
             get {
@@ -3363,7 +3363,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Filter 的本地化字符串。
+        ///   查找类似 过滤器 的本地化字符串。
         /// </summary>
         public static string Filter {
             get {
@@ -3372,7 +3372,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Filter Type 的本地化字符串。
+        ///   查找类似 过滤器类型 的本地化字符串。
         /// </summary>
         public static string FilterType {
             get {
@@ -3390,7 +3390,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Find Product 的本地化字符串。
+        ///   查找类似 查找产品 的本地化字符串。
         /// </summary>
         public static string FindProduct {
             get {
@@ -3399,7 +3399,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Find Ticket 的本地化字符串。
+        ///   查找类似 查找票据 的本地化字符串。
         /// </summary>
         public static string FindTicket {
             get {
@@ -3408,7 +3408,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 1st and 15th 的本地化字符串。
+        ///   查找类似 1号跟15号 的本地化字符串。
         /// </summary>
         public static string FirstAndFifteenth {
             get {
@@ -3417,7 +3417,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Five 的本地化字符串。
+        ///   查找类似 五 的本地化字符串。
         /// </summary>
         public static string Five {
             get {
@@ -3426,7 +3426,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Fixed amount 的本地化字符串。
+        ///   查找类似 固定金额 的本地化字符串。
         /// </summary>
         public static string FixedAmount {
             get {
@@ -3444,7 +3444,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Fixed Cost 的本地化字符串。
+        ///   查找类似 固定费用 的本地化字符串。
         /// </summary>
         public static string FixedCost {
             get {
@@ -3453,7 +3453,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Font Size 的本地化字符串。
+        ///   查找类似 字体大小 的本地化字符串。
         /// </summary>
         public static string FontSize {
             get {
@@ -3462,7 +3462,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Footer Template 的本地化字符串。
+        ///   查找类似 页脚模板 的本地化字符串。
         /// </summary>
         public static string FooterTemplate {
             get {
@@ -3471,7 +3471,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 For changing price first type a price from numerator 的本地化字符串。
+        ///   查找类似 修改价格前，请先用数字键盘输入新价格 的本地化字符串。
         /// </summary>
         public static string ForChangingPriceTypeAPrice {
             get {
@@ -3480,7 +3480,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Foreign Currency 的本地化字符串。
+        ///   查找类似 外币 的本地化字符串。
         /// </summary>
         public static string ForeignCurrency {
             get {
@@ -3489,7 +3489,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Forty 的本地化字符串。
+        ///   查找类似 四十 的本地化字符串。
         /// </summary>
         public static string Forty {
             get {
@@ -3507,7 +3507,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Four 的本地化字符串。
+        ///   查找类似 四 的本地化字符串。
         /// </summary>
         public static string Four {
             get {
@@ -3516,7 +3516,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Fourteen 的本地化字符串。
+        ///   查找类似 十四 的本地化字符串。
         /// </summary>
         public static string Fourteen {
             get {
@@ -3525,7 +3525,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Free Tagging 的本地化字符串。
+        ///   查找类似 自由标签 的本地化字符串。
         /// </summary>
         public static string FreeTagging {
             get {
@@ -3543,7 +3543,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 General 的本地化字符串。
+        ///   查找类似 常规 的本地化字符串。
         /// </summary>
         public static string General {
             get {
@@ -3552,7 +3552,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 General Information 的本地化字符串。
+        ///   查找类似 常规信息 的本地化字符串。
         /// </summary>
         public static string GeneralInformation {
             get {
@@ -3561,7 +3561,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There is a problem while printing: Print Map is null 的本地化字符串。
+        ///   查找类似 打印时出现一个问题：打印映射为空 的本地化字符串。
         /// </summary>
         public static string GeneralPrintErrorMessage {
             get {
@@ -3570,7 +3570,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 General Settings 的本地化字符串。
+        ///   查找类似 常规设置 的本地化字符串。
         /// </summary>
         public static string GeneralSettings {
             get {
@@ -3579,7 +3579,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Settle 的本地化字符串。
+        ///   查找类似 结账 的本地化字符串。
         /// </summary>
         public static string GetPayment {
             get {
@@ -3588,7 +3588,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Gift 的本地化字符串。
+        ///   查找类似 赠送 的本地化字符串。
         /// </summary>
         public static string Gift {
             get {
@@ -3597,7 +3597,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Gift Total 的本地化字符串。
+        ///   查找类似 赠送总计 的本地化字符串。
         /// </summary>
         public static string GiftTotal {
             get {
@@ -3606,7 +3606,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Grand Total 的本地化字符串。
+        ///   查找类似 合计 的本地化字符串。
         /// </summary>
         public static string GrandTotal {
             get {
@@ -3624,7 +3624,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Group Code 的本地化字符串。
+        ///   查找类似 组代码 的本地化字符串。
         /// </summary>
         public static string GroupCode {
             get {
@@ -3651,7 +3651,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Group Tag 的本地化字符串。
+        ///   查找类似 组标签 的本地化字符串。
         /// </summary>
         public static string GroupTag {
             get {
@@ -3687,7 +3687,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Header 的本地化字符串。
+        ///   查找类似 头部 的本地化字符串。
         /// </summary>
         public static string Header {
             get {
@@ -3696,7 +3696,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Height 的本地化字符串。
+        ///   查找类似 高度 的本地化字符串。
         /// </summary>
         public static string Height {
             get {
@@ -3705,7 +3705,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Hidden 的本地化字符串。
+        ///   查找类似 隐藏 的本地化字符串。
         /// </summary>
         public static string Hidden {
             get {
@@ -3723,7 +3723,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Hour 的本地化字符串。
+        ///   查找类似 小时 的本地化字符串。
         /// </summary>
         public static string Hour {
             get {
@@ -3741,7 +3741,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Hundred 的本地化字符串。
+        ///   查找类似 百 的本地化字符串。
         /// </summary>
         public static string Hundred {
             get {
@@ -3759,7 +3759,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Image Path 的本地化字符串。
+        ///   查找类似 图像路径 的本地化字符串。
         /// </summary>
         public static string ImagePath {
             get {
@@ -3768,7 +3768,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Included 的本地化字符串。
+        ///   查找类似 包含 的本地化字符串。
         /// </summary>
         public static string Included {
             get {
@@ -3777,7 +3777,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Include Tax 的本地化字符串。
+        ///   查找类似 包含税收 的本地化字符串。
         /// </summary>
         public static string IncludeTax {
             get {
@@ -3786,7 +3786,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Income 的本地化字符串。
+        ///   查找类似 收入 的本地化字符串。
         /// </summary>
         public static string Income {
             get {
@@ -3795,7 +3795,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Incomes 的本地化字符串。
+        ///   查找类似 收入 的本地化字符串。
         /// </summary>
         public static string Incomes {
             get {
@@ -3804,7 +3804,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Incomes 的本地化字符串。
+        ///   查找类似 {0}收入 的本地化字符串。
         /// </summary>
         public static string Incomes_f {
             get {
@@ -3813,7 +3813,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Income Transactions 的本地化字符串。
+        ///   查找类似 收入交易 的本地化字符串。
         /// </summary>
         public static string IncomeTransactions {
             get {
@@ -3822,7 +3822,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Increase 的本地化字符串。
+        ///   查找类似 增加 的本地化字符串。
         /// </summary>
         public static string Increase {
             get {
@@ -3831,7 +3831,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Increase Inventory 的本地化字符串。
+        ///   查找类似 增加库存 的本地化字符串。
         /// </summary>
         public static string IncreaseInventory {
             get {
@@ -3849,7 +3849,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Information 的本地化字符串。
+        ///   查找类似 信息 的本地化字符串。
         /// </summary>
         public static string Information {
             get {
@@ -3858,7 +3858,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 In Stock 的本地化字符串。
+        ///   查找类似 库存 的本地化字符串。
         /// </summary>
         public static string InStock {
             get {
@@ -3867,7 +3867,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Internal Accounts 的本地化字符串。
+        ///   查找类似 内部账户 的本地化字符串。
         /// </summary>
         public static string InternalAccounts {
             get {
@@ -3876,7 +3876,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Internet Browser 的本地化字符串。
+        ///   查找类似 浏览器 的本地化字符串。
         /// </summary>
         public static string InternetBrowser {
             get {
@@ -3885,7 +3885,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory 的本地化字符串。
+        ///   查找类似 库存 的本地化字符串。
         /// </summary>
         public static string Inventory {
             get {
@@ -3903,7 +3903,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Consumption 的本地化字符串。
+        ///   查找类似 库存消费 的本地化字符串。
         /// </summary>
         public static string InventoryConsumption {
             get {
@@ -3912,7 +3912,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Group 的本地化字符串。
+        ///   查找类似 库存组别 的本地化字符串。
         /// </summary>
         public static string InventoryGroup {
             get {
@@ -3921,7 +3921,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Item 的本地化字符串。
+        ///   查找类似 库存项目 的本地化字符串。
         /// </summary>
         public static string InventoryItem {
             get {
@@ -3930,7 +3930,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Item Name 的本地化字符串。
+        ///   查找类似 库存项目名称 的本地化字符串。
         /// </summary>
         public static string InventoryItemName {
             get {
@@ -3939,7 +3939,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Items 的本地化字符串。
+        ///   查找类似 库存项目 的本地化字符串。
         /// </summary>
         public static string InventoryItems {
             get {
@@ -3948,7 +3948,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Purchase Report 的本地化字符串。
+        ///   查找类似 库存购买报表 的本地化字符串。
         /// </summary>
         public static string InventoryPurchaseReport {
             get {
@@ -3957,7 +3957,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Report 的本地化字符串。
+        ///   查找类似 库存报表 的本地化字符串。
         /// </summary>
         public static string InventoryReport {
             get {
@@ -3966,7 +3966,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Transaction Type 的本地化字符串。
+        ///   查找类似 库存交易类型 的本地化字符串。
         /// </summary>
         public static string InventoryTransactionType {
             get {
@@ -3975,7 +3975,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Invoice Printer 的本地化字符串。
+        ///   查找类似 发票打印机 的本地化字符串。
         /// </summary>
         public static string InvoicePrinter {
             get {
@@ -3993,7 +3993,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Extra Item Properties 的本地化字符串。
+        ///   查找类似 项目附加属性 的本地化字符串。
         /// </summary>
         public static string ItemProperties {
             get {
@@ -4002,7 +4002,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Item Sales 的本地化字符串。
+        ///   查找类似 项目销售 的本地化字符串。
         /// </summary>
         public static string ItemSales {
             get {
@@ -4011,7 +4011,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Item Sales Report 的本地化字符串。
+        ///   查找类似 项目销售报表 的本地化字符串。
         /// </summary>
         public static string ItemSalesReport {
             get {
@@ -4020,7 +4020,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Keyboard 的本地化字符串。
+        ///   查找类似 键盘 的本地化字符串。
         /// </summary>
         public static string Keyboard {
             get {
@@ -4029,7 +4029,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Kitchen Orders Template 的本地化字符串。
+        ///   查找类似 厨房订单模板 的本地化字符串。
         /// </summary>
         public static string KitchenOrderTemplate {
             get {
@@ -4038,7 +4038,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Kitchen Printer 的本地化字符串。
+        ///   查找类似 厨房打印机 的本地化字符串。
         /// </summary>
         public static string KitchenPrinter {
             get {
@@ -4089,7 +4089,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Last Order 的本地化字符串。
+        ///   查找类似 最后订单 的本地化字符串。
         /// </summary>
         public static string LastOrder {
             get {
@@ -4098,7 +4098,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Last Order Date 的本地化字符串。
+        ///   查找类似 最后订单日期 的本地化字符串。
         /// </summary>
         public static string LastOrderDate {
             get {
@@ -4116,7 +4116,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Last Oder Status 的本地化字符串。
+        ///   查找类似 最后订单状态 的本地化字符串。
         /// </summary>
         public static string LastOrderStatus {
             get {
@@ -4125,7 +4125,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Last Paid Orders 的本地化字符串。
+        ///   查找类似 最后已付的订单 的本地化字符串。
         /// </summary>
         public static string LastPaidOrders {
             get {
@@ -4134,7 +4134,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Last Payment 的本地化字符串。
+        ///   查找类似 最后支付 的本地化字符串。
         /// </summary>
         public static string LastPaymentTime {
             get {
@@ -4170,7 +4170,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Line 的本地化字符串。
+        ///   查找类似 行 的本地化字符串。
         /// </summary>
         public static string Line {
             get {
@@ -4179,7 +4179,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Line Character Count 的本地化字符串。
+        ///   查找类似 行字符数 的本地化字符串。
         /// </summary>
         public static string LineCharacterCount {
             get {
@@ -4188,7 +4188,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Line Count 的本地化字符串。
+        ///   查找类似 行数 的本地化字符串。
         /// </summary>
         public static string LineCount {
             get {
@@ -4278,7 +4278,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Lines Grouped by Barcode 的本地化字符串。
+        ///   查找类似 用条码分组的行 的本地化字符串。
         /// </summary>
         public static string LinesGroupedByBarcode {
             get {
@@ -4287,7 +4287,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Lines Grouped by Group Code 的本地化字符串。
+        ///   查找类似 用组代码分组的行 的本地化字符串。
         /// </summary>
         public static string LinesGroupedByGroupCode {
             get {
@@ -4296,7 +4296,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Lines Grouped by Tag 的本地化字符串。
+        ///   查找类似 用标签分组的行 的本地化字符串。
         /// </summary>
         public static string LinesGroupedByTag {
             get {
@@ -4305,7 +4305,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 List 的本地化字符串。
+        ///   查找类似 列表 的本地化字符串。
         /// </summary>
         public static string List {
             get {
@@ -4314,7 +4314,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} List 的本地化字符串。
+        ///   查找类似 {0}列表 的本地化字符串。
         /// </summary>
         public static string List_f {
             get {
@@ -4350,7 +4350,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Local Settings 的本地化字符串。
+        ///   查找类似 本地设置 的本地化字符串。
         /// </summary>
         public static string LocalSettings {
             get {
@@ -4359,7 +4359,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Local Warehouse 的本地化字符串。
+        ///   查找类似 本地仓库 的本地化字符串。
         /// </summary>
         public static string LocalWarehouse {
             get {
@@ -4368,7 +4368,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Local Warehouses 的本地化字符串。
+        ///   查找类似 本地仓库 的本地化字符串。
         /// </summary>
         public static string LocalWarehouses {
             get {
@@ -4377,7 +4377,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Locked 的本地化字符串。
+        ///   查找类似 锁定 的本地化字符串。
         /// </summary>
         public static string Locked {
             get {
@@ -4386,7 +4386,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Lock Ticket 的本地化字符串。
+        ///   查找类似 锁定票据 的本地化字符串。
         /// </summary>
         public static string LockTicket {
             get {
@@ -4395,7 +4395,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Login 的本地化字符串。
+        ///   查找类似 登录 的本地化字符串。
         /// </summary>
         public static string Login {
             get {
@@ -4422,7 +4422,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Main Menu 的本地化字符串。
+        ///   查找类似 主菜单 的本地化字符串。
         /// </summary>
         public static string MainMenu {
             get {
@@ -4431,7 +4431,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Manage 的本地化字符串。
+        ///   查找类似 管理 的本地化字符串。
         /// </summary>
         public static string Management {
             get {
@@ -4440,7 +4440,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Manual 的本地化字符串。
+        ///   查找类似 手册 的本地化字符串。
         /// </summary>
         public static string Manual {
             get {
@@ -4467,7 +4467,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Mapping 的本地化字符串。
+        ///   查找类似 {0}映射 的本地化字符串。
         /// </summary>
         public static string Mapping_f {
             get {
@@ -4476,7 +4476,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Mappings 的本地化字符串。
+        ///   查找类似 映射 的本地化字符串。
         /// </summary>
         public static string Mappings {
             get {
@@ -4539,7 +4539,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Max Items 的本地化字符串。
+        ///   查找类似 最大项目 的本地化字符串。
         /// </summary>
         public static string MaxItems {
             get {
@@ -4548,7 +4548,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Max Quantity 的本地化字符串。
+        ///   查找类似 最大数量 的本地化字符串。
         /// </summary>
         public static string MaxQuantity {
             get {
@@ -4557,7 +4557,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Max Selected Items 的本地化字符串。
+        ///   查找类似 最多选择项目 的本地化字符串。
         /// </summary>
         public static string MaxSelectedItems {
             get {
@@ -4566,7 +4566,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Menu 的本地化字符串。
+        ///   查找类似 菜单 的本地化字符串。
         /// </summary>
         public static string Menu {
             get {
@@ -4575,7 +4575,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Menu Categories 的本地化字符串。
+        ///   查找类似 菜单类别 的本地化字符串。
         /// </summary>
         public static string MenuCategories {
             get {
@@ -4584,7 +4584,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Product 的本地化字符串。
+        ///   查找类似 产品 的本地化字符串。
         /// </summary>
         public static string MenuItem {
             get {
@@ -4593,7 +4593,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Product Group 的本地化字符串。
+        ///   查找类似 产品组 的本地化字符串。
         /// </summary>
         public static string MenuItemGroup {
             get {
@@ -4611,7 +4611,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Menu Item Name 的本地化字符串。
+        ///   查找类似 菜单项目名称 的本地化字符串。
         /// </summary>
         public static string MenuItemName {
             get {
@@ -4620,7 +4620,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Menu List 的本地化字符串。
+        ///   查找类似 菜单列表 的本地化字符串。
         /// </summary>
         public static string MenuList {
             get {
@@ -4629,7 +4629,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Menu Name 的本地化字符串。
+        ///   查找类似 菜单名称 的本地化字符串。
         /// </summary>
         public static string MenuName {
             get {
@@ -4638,7 +4638,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Menu Properties 的本地化字符串。
+        ///   查找类似 菜单属性 的本地化字符串。
         /// </summary>
         public static string MenuProperties {
             get {
@@ -4647,7 +4647,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Merge Lines 的本地化字符串。
+        ///   查找类似 合并行 的本地化字符串。
         /// </summary>
         public static string MergeLines {
             get {
@@ -4656,7 +4656,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Merge Tickets 的本地化字符串。
+        ///   查找类似 合并票据 的本地化字符串。
         /// </summary>
         public static string MergeTickets {
             get {
@@ -4665,7 +4665,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Message 的本地化字符串。
+        ///   查找类似 消息 的本地化字符串。
         /// </summary>
         public static string Message {
             get {
@@ -4674,7 +4674,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Message Received 的本地化字符串。
+        ///   查找类似 收到消息 的本地化字符串。
         /// </summary>
         public static string MessageReceived {
             get {
@@ -4683,7 +4683,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Message Server Name 的本地化字符串。
+        ///   查找类似 消息服务器名 的本地化字符串。
         /// </summary>
         public static string MessageServerName {
             get {
@@ -4692,7 +4692,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Message Server Port 的本地化字符串。
+        ///   查找类似 消息服务器端口 的本地化字符串。
         /// </summary>
         public static string MessageServerPort {
             get {
@@ -4701,7 +4701,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Million 的本地化字符串。
+        ///   查找类似 百万 的本地化字符串。
         /// </summary>
         public static string Million {
             get {
@@ -4710,7 +4710,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Min Selected Items 的本地化字符串。
+        ///   查找类似 最少选择项目 的本地化字符串。
         /// </summary>
         public static string MinSelectedItems {
             get {
@@ -4719,7 +4719,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Min Time 的本地化字符串。
+        ///   查找类似 最少时间 的本地化字符串。
         /// </summary>
         public static string MinTime {
             get {
@@ -4728,7 +4728,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Minute 的本地化字符串。
+        ///   查找类似 分钟 的本地化字符串。
         /// </summary>
         public static string Minute {
             get {
@@ -4764,7 +4764,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Month 的本地化字符串。
+        ///   查找类似 月 的本地化字符串。
         /// </summary>
         public static string Month {
             get {
@@ -4773,7 +4773,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Mon thru Fri 的本地化字符串。
+        ///   查找类似 周一至周五 的本地化字符串。
         /// </summary>
         public static string MonThruFri {
             get {
@@ -4782,7 +4782,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Mon, Wed, Fri 的本地化字符串。
+        ///   查找类似 周一，周三，周五 的本地化字符串。
         /// </summary>
         public static string MonWedFri {
             get {
@@ -4791,7 +4791,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Move 的本地化字符串。
+        ///   查找类似 移动 的本地化字符串。
         /// </summary>
         public static string Move {
             get {
@@ -4800,7 +4800,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Move Tagged Orders 的本地化字符串。
+        ///   查找类似 移动有标签的订单 的本地化字符串。
         /// </summary>
         public static string MoveTaggedOrders {
             get {
@@ -4809,7 +4809,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Move 的本地化字符串。
+        ///   查找类似 移动 的本地化字符串。
         /// </summary>
         public static string MoveTicketLine {
             get {
@@ -4827,7 +4827,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Multiple Selection 的本地化字符串。
+        ///   查找类似 多选 的本地化字符串。
         /// </summary>
         public static string MultipleSelection {
             get {
@@ -4836,7 +4836,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Multiplier 的本地化字符串。
+        ///   查找类似 换算率 的本地化字符串。
         /// </summary>
         public static string Multiplier {
             get {
@@ -4845,7 +4845,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Name 的本地化字符串。
+        ///   查找类似 名称 的本地化字符串。
         /// </summary>
         public static string Name {
             get {
@@ -4854,7 +4854,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Name 的本地化字符串。
+        ///   查找类似 {0}名称 的本地化字符串。
         /// </summary>
         public static string Name_f {
             get {
@@ -4863,7 +4863,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Navigation Permissions 的本地化字符串。
+        ///   查找类似 导航权限 的本地化字符串。
         /// </summary>
         public static string NavigationPermissions {
             get {
@@ -4872,7 +4872,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Negative 的本地化字符串。
+        ///   查找类似 负 的本地化字符串。
         /// </summary>
         public static string Negative {
             get {
@@ -4890,7 +4890,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 New {0} 的本地化字符串。
+        ///   查找类似 新{0} 的本地化字符串。
         /// </summary>
         public static string New_f {
             get {
@@ -4899,7 +4899,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 New Order 的本地化字符串。
+        ///   查找类似 新订单 的本地化字符串。
         /// </summary>
         public static string NewOrder {
             get {
@@ -4917,7 +4917,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 New Orders 的本地化字符串。
+        ///   查找类似 新订单 的本地化字符串。
         /// </summary>
         public static string NewOrders {
             get {
@@ -4926,7 +4926,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 New Property 的本地化字符串。
+        ///   查找类似 新属性 的本地化字符串。
         /// </summary>
         public static string NewProperty {
             get {
@@ -4935,7 +4935,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 New Tag 的本地化字符串。
+        ///   查找类似 新标签 的本地化字符串。
         /// </summary>
         public static string NewTag {
             get {
@@ -4944,7 +4944,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 New Ticket 的本地化字符串。
+        ///   查找类似 新开票据 的本地化字符串。
         /// </summary>
         public static string NewTicket {
             get {
@@ -4962,7 +4962,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Next 的本地化字符串。
+        ///   查找类似 下一个 的本地化字符串。
         /// </summary>
         public static string Next {
             get {
@@ -4971,7 +4971,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Next Page 的本地化字符串。
+        ///   查找类似 下一页 的本地化字符串。
         /// </summary>
         public static string NextPage {
             get {
@@ -4980,7 +4980,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Nine 的本地化字符串。
+        ///   查找类似 九 的本地化字符串。
         /// </summary>
         public static string Nine {
             get {
@@ -4989,7 +4989,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Nineteen 的本地化字符串。
+        ///   查找类似 十九 的本地化字符串。
         /// </summary>
         public static string Nineteen {
             get {
@@ -4998,7 +4998,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ninety 的本地化字符串。
+        ///   查找类似 九十 的本地化字符串。
         /// </summary>
         public static string Ninety {
             get {
@@ -5007,7 +5007,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 No 的本地化字符串。
+        ///   查找类似 否 的本地化字符串。
         /// </summary>
         public static string No {
             get {
@@ -5016,7 +5016,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 No {0} 的本地化字符串。
+        ///   查找类似 无{0} 的本地化字符串。
         /// </summary>
         public static string No_f {
             get {
@@ -5025,7 +5025,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 No Action 的本地化字符串。
+        ///   查找类似 无动作 的本地化字符串。
         /// </summary>
         public static string NoAction {
             get {
@@ -5043,7 +5043,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There are no purchase transactions in date range. 的本地化字符串。
+        ///   查找类似 日期内无购买交易。 的本地化字符串。
         /// </summary>
         public static string NoPurchaseTransactionInCurrentDateRange {
             get {
@@ -5052,7 +5052,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Note 的本地化字符串。
+        ///   查找类似 笔记 的本地化字符串。
         /// </summary>
         public static string Note {
             get {
@@ -5097,7 +5097,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 No transactions for {0} 的本地化字符串。
+        ///   查找类似 无{0}相关交易 的本地化字符串。
         /// </summary>
         public static string NoTransactionsFoundFor_f {
             get {
@@ -5106,7 +5106,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Number 的本地化字符串。
+        ///   查找类似 数字 的本地化字符串。
         /// </summary>
         public static string Number {
             get {
@@ -5124,7 +5124,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Number Generator 的本地化字符串。
+        ///   查找类似 数字生成器 的本地化字符串。
         /// </summary>
         public static string Numerator {
             get {
@@ -5133,7 +5133,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Number Format 的本地化字符串。
+        ///   查找类似 数字格式 的本地化字符串。
         /// </summary>
         public static string NumeratorFormat {
             get {
@@ -5142,7 +5142,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Numberpad Height 的本地化字符串。
+        ///   查找类似 数字键盘高度 的本地化字符串。
         /// </summary>
         public static string NumeratorHeight {
             get {
@@ -5151,7 +5151,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Numberpad Properties 的本地化字符串。
+        ///   查找类似 数字键盘属性 的本地化字符串。
         /// </summary>
         public static string NumeratorProperties {
             get {
@@ -5160,7 +5160,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Number Generators 的本地化字符串。
+        ///   查找类似 数字生成器 的本地化字符串。
         /// </summary>
         public static string Numerators {
             get {
@@ -5169,7 +5169,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Numberpad Type 的本地化字符串。
+        ///   查找类似 数字键盘类型 的本地化字符串。
         /// </summary>
         public static string NumeratorType {
             get {
@@ -5178,7 +5178,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Numberpad Value 的本地化字符串。
+        ///   查找类似 数字键盘的值 的本地化字符串。
         /// </summary>
         public static string NumeratorValue {
             get {
@@ -5187,7 +5187,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Numeric 的本地化字符串。
+        ///   查找类似 数字 的本地化字符串。
         /// </summary>
         public static string Numeric {
             get {
@@ -5196,7 +5196,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Numeric Tags 的本地化字符串。
+        ///   查找类似 数字标签 的本地化字符串。
         /// </summary>
         public static string NumericTags {
             get {
@@ -5205,7 +5205,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 When &quot;Numeric Tagging&quot; selected all tags should contain numerical values. 的本地化字符串。
+        ///   查找类似 当选中“数字标签”时，所有的标签内容必须为数字 的本地化字符串。
         /// </summary>
         public static string NumericTagsShouldBeNumbersErrorMessage {
             get {
@@ -5223,7 +5223,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Once a day 的本地化字符串。
+        ///   查找类似 一天一次 的本地化字符串。
         /// </summary>
         public static string OnceADay {
             get {
@@ -5232,7 +5232,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Once a month 的本地化字符串。
+        ///   查找类似 一月一次 的本地化字符串。
         /// </summary>
         public static string OnceAMonth {
             get {
@@ -5241,7 +5241,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Once an hour 的本地化字符串。
+        ///   查找类似 一小时一次 的本地化字符串。
         /// </summary>
         public static string OnceAnHour {
             get {
@@ -5250,7 +5250,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Once a week 的本地化字符串。
+        ///   查找类似 一周一次 的本地化字符串。
         /// </summary>
         public static string OnceAWeek {
             get {
@@ -5259,7 +5259,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Once a year 的本地化字符串。
+        ///   查找类似 一年一次 的本地化字符串。
         /// </summary>
         public static string OnceAYear {
             get {
@@ -5268,7 +5268,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 One 的本地化字符串。
+        ///   查找类似 一 的本地化字符串。
         /// </summary>
         public static string One {
             get {
@@ -5277,7 +5277,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 One Hundred 的本地化字符串。
+        ///   查找类似 一百 的本地化字符串。
         /// </summary>
         public static string OneHundred {
             get {
@@ -5286,7 +5286,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 One Thousand 的本地化字符串。
+        ///   查找类似 一千 的本地化字符串。
         /// </summary>
         public static string OneThousand {
             get {
@@ -5295,7 +5295,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Only New Lines 的本地化字符串。
+        ///   查找类似 仅适用于新行 的本地化字符串。
         /// </summary>
         public static string OnlyNewLines {
             get {
@@ -5304,7 +5304,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Open Tickets Only 的本地化字符串。
+        ///   查找类似 仅打开票据 的本地化字符串。
         /// </summary>
         public static string OnlyOpenTickets {
             get {
@@ -5313,7 +5313,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Open 的本地化字符串。
+        ///   查找类似 打开 的本地化字符串。
         /// </summary>
         public static string Open {
             get {
@@ -5331,7 +5331,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} min 的本地化字符串。
+        ///   查找类似 {0}分钟 的本地化字符串。
         /// </summary>
         public static string OpenTicketButtonDuration {
             get {
@@ -5340,7 +5340,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Optional Ticket Tag 的本地化字符串。
+        ///   查找类似 可选票据标签 的本地化字符串。
         /// </summary>
         public static string OptionalTicketTag {
             get {
@@ -5349,7 +5349,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order 的本地化字符串。
+        ///   查找类似 订单 的本地化字符串。
         /// </summary>
         public static string Order {
             get {
@@ -5403,7 +5403,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Moved 的本地化字符串。
+        ///   查找类似 订单已移动 的本地化字符串。
         /// </summary>
         public static string OrderMoved {
             get {
@@ -5421,7 +5421,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ord.No: {0:0} - {1} 的本地化字符串。
+        ///   查找类似 订单编号:{0:0} - {1} 的本地化字符串。
         /// </summary>
         public static string OrderNumber_f {
             get {
@@ -5430,7 +5430,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Number Generator 的本地化字符串。
+        ///   查找类似 订单数字生成器 的本地化字符串。
         /// </summary>
         public static string OrderNumerator {
             get {
@@ -5439,7 +5439,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Orders 的本地化字符串。
+        ///   查找类似 订单 的本地化字符串。
         /// </summary>
         public static string Orders {
             get {
@@ -5448,7 +5448,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order State 的本地化字符串。
+        ///   查找类似 订单状态 的本地化字符串。
         /// </summary>
         public static string OrderState {
             get {
@@ -5457,7 +5457,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order State Group 的本地化字符串。
+        ///   查找类似 订单状态组 的本地化字符串。
         /// </summary>
         public static string OrderStateGroup {
             get {
@@ -5466,7 +5466,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order State Updated 的本地化字符串。
+        ///   查找类似 订单状态已更新 的本地化字符串。
         /// </summary>
         public static string OrderStateUpdated {
             get {
@@ -5493,7 +5493,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Tag 的本地化字符串。
+        ///   查找类似 订单标签 的本地化字符串。
         /// </summary>
         public static string OrderTag {
             get {
@@ -5511,7 +5511,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Tag Group 的本地化字符串。
+        ///   查找类似 订单标签组 的本地化字符串。
         /// </summary>
         public static string OrderTagGroup {
             get {
@@ -5520,7 +5520,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Tag Groups 的本地化字符串。
+        ///   查找类似 订单标签组 的本地化字符串。
         /// </summary>
         public static string OrderTagGroups {
             get {
@@ -5529,7 +5529,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Tag Name 的本地化字符串。
+        ///   查找类似 订单标签名称 的本地化字符串。
         /// </summary>
         public static string OrderTagName {
             get {
@@ -5538,7 +5538,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Tag Price 的本地化字符串。
+        ///   查找类似 订单标签价格 的本地化字符串。
         /// </summary>
         public static string OrderTagPrice {
             get {
@@ -5547,7 +5547,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Order Tag Quantity 的本地化字符串。
+        ///   查找类似 订单标签数量 的本地化字符串。
         /// </summary>
         public static string OrderTagQuantity {
             get {
@@ -5574,7 +5574,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Override Windows Regional Settings 的本地化字符串。
+        ///   查找类似 覆盖Windows区域设置 的本地化字符串。
         /// </summary>
         public static string OverrideWindowsRegionalSettings {
             get {
@@ -5583,7 +5583,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Page Count 的本地化字符串。
+        ///   查找类似 页次 的本地化字符串。
         /// </summary>
         public static string PageCount {
             get {
@@ -5592,7 +5592,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Paid 的本地化字符串。
+        ///   查找类似 已付 的本地化字符串。
         /// </summary>
         public static string Paid {
             get {
@@ -5610,7 +5610,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Parameters 的本地化字符串。
+        ///   查找类似 参数 的本地化字符串。
         /// </summary>
         public static string Parameters {
             get {
@@ -5619,7 +5619,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Past Month 的本地化字符串。
+        ///   查找类似 上月 的本地化字符串。
         /// </summary>
         public static string PastMonth {
             get {
@@ -5628,7 +5628,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Past Transactions 的本地化字符串。
+        ///   查找类似 以往交易 的本地化字符串。
         /// </summary>
         public static string PastTransactions {
             get {
@@ -5637,7 +5637,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Past Week 的本地化字符串。
+        ///   查找类似 上周 的本地化字符串。
         /// </summary>
         public static string PastWeek {
             get {
@@ -5646,7 +5646,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Payment 的本地化字符串。
+        ///   查找类似 付款 的本地化字符串。
         /// </summary>
         public static string Payment {
             get {
@@ -5655,7 +5655,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Payment 的本地化字符串。
+        ///   查找类似 {0}付款 的本地化字符串。
         /// </summary>
         public static string Payment_f {
             get {
@@ -5664,7 +5664,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Payment Processed 的本地化字符串。
+        ///   查找类似 付款已完成 的本地化字符串。
         /// </summary>
         public static string PaymentProcessed {
             get {
@@ -5673,7 +5673,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Payment Screen Settings 的本地化字符串。
+        ///   查找类似 付款界面设置 的本地化字符串。
         /// </summary>
         public static string PaymentScreenSettings {
             get {
@@ -5691,7 +5691,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Payment Total 的本地化字符串。
+        ///   查找类似 付款总计 的本地化字符串。
         /// </summary>
         public static string PaymentTotal {
             get {
@@ -5700,7 +5700,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Payment Type 的本地化字符串。
+        ///   查找类似 付款方式 的本地化字符串。
         /// </summary>
         public static string PaymentType {
             get {
@@ -5727,7 +5727,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Permissions 的本地化字符串。
+        ///   查找类似 权限 的本地化字符串。
         /// </summary>
         public static string Permissions {
             get {
@@ -5736,7 +5736,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Phone 的本地化字符串。
+        ///   查找类似 电话 的本地化字符串。
         /// </summary>
         public static string Phone {
             get {
@@ -5745,7 +5745,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Phone 的本地化字符串。
+        ///   查找类似 电话 的本地化字符串。
         /// </summary>
         public static string PhoneNumber {
             get {
@@ -5754,7 +5754,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Pin Code 的本地化字符串。
+        ///   查找类似 PIN码 的本地化字符串。
         /// </summary>
         public static string PinCode {
             get {
@@ -5781,7 +5781,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 p.m. 的本地化字符串。
+        ///   查找类似 下午 的本地化字符串。
         /// </summary>
         public static string PM {
             get {
@@ -5790,7 +5790,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Portion 的本地化字符串。
+        ///   查找类似 份量 的本地化字符串。
         /// </summary>
         public static string Portion {
             get {
@@ -5799,7 +5799,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Portion Name 的本地化字符串。
+        ///   查找类似 份量名称 的本地化字符串。
         /// </summary>
         public static string PortionName {
             get {
@@ -5808,7 +5808,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Portion Prices 的本地化字符串。
+        ///   查找类似 份量价格 的本地化字符串。
         /// </summary>
         public static string PortionPrices {
             get {
@@ -5817,7 +5817,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Portions 的本地化字符串。
+        ///   查找类似 份量 的本地化字符串。
         /// </summary>
         public static string Portions {
             get {
@@ -5826,7 +5826,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Port Printer 的本地化字符串。
+        ///   查找类似 端口打印机 的本地化字符串。
         /// </summary>
         public static string PortPrinter {
             get {
@@ -5844,7 +5844,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 POS Menu 的本地化字符串。
+        ///   查找类似 POS菜单 的本地化字符串。
         /// </summary>
         public static string POSMenu {
             get {
@@ -5853,7 +5853,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 POS View 的本地化字符串。
+        ///   查找类似 POS视图 的本地化字符串。
         /// </summary>
         public static string POSView {
             get {
@@ -5862,7 +5862,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Inventory Prediction 的本地化字符串。
+        ///   查找类似 库存预测 的本地化字符串。
         /// </summary>
         public static string PredictedInventory {
             get {
@@ -5871,7 +5871,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Previous 的本地化字符串。
+        ///   查找类似 前一个 的本地化字符串。
         /// </summary>
         public static string Previous {
             get {
@@ -5880,7 +5880,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Previous Page 的本地化字符串。
+        ///   查找类似 上一页 的本地化字符串。
         /// </summary>
         public static string PreviousPage {
             get {
@@ -5889,7 +5889,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price 的本地化字符串。
+        ///   查找类似 价格 的本地化字符串。
         /// </summary>
         public static string Price {
             get {
@@ -5898,7 +5898,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price Definition 的本地化字符串。
+        ///   查找类似 价格定义 的本地化字符串。
         /// </summary>
         public static string PriceDefinition {
             get {
@@ -5907,7 +5907,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price Definitions 的本地化字符串。
+        ///   查找类似 价格定义 的本地化字符串。
         /// </summary>
         public static string PriceDefinitions {
             get {
@@ -5916,7 +5916,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price Definiton Name 的本地化字符串。
+        ///   查找类似 价格定义的名称 的本地化字符串。
         /// </summary>
         public static string PriceDefinitonName {
             get {
@@ -5925,7 +5925,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price Duration 的本地化字符串。
+        ///   查找类似 价格持续 的本地化字符串。
         /// </summary>
         public static string PriceDuration {
             get {
@@ -5934,7 +5934,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price Duration Type 的本地化字符串。
+        ///   查找类似 价格持续类型 的本地化字符串。
         /// </summary>
         public static string PriceDurationType {
             get {
@@ -5943,7 +5943,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Price Tag 的本地化字符串。
+        ///   查找类似 价格标签 的本地化字符串。
         /// </summary>
         public static string PriceTag {
             get {
@@ -5970,7 +5970,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Print 的本地化字符串。
+        ///   查找类似 打印 的本地化字符串。
         /// </summary>
         public static string Print {
             get {
@@ -6015,7 +6015,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Print Bill 的本地化字符串。
+        ///   查找类似 打印账单 的本地化字符串。
         /// </summary>
         public static string PrintBill {
             get {
@@ -6024,7 +6024,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Printing Content 的本地化字符串。
+        ///   查找类似 打印内容 的本地化字符串。
         /// </summary>
         public static string PrintContent {
             get {
@@ -6033,7 +6033,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Printer 的本地化字符串。
+        ///   查找类似 打印机 的本地化字符串。
         /// </summary>
         public static string Printer {
             get {
@@ -6042,7 +6042,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Printer Name 的本地化字符串。
+        ///   查找类似 打印机名称 的本地化字符串。
         /// </summary>
         public static string PrinterName {
             get {
@@ -6051,7 +6051,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Printer Settings 的本地化字符串。
+        ///   查找类似 打印机设置 的本地化字符串。
         /// </summary>
         public static string PrinterOptions {
             get {
@@ -6060,9 +6060,9 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There is a problem while printing. Check printer and printer template settings.
+        ///   查找类似 打印时出现一个问题。检查打印机设置和模板设置。
         ///
-        ///Error Message:
+        ///错误信息:
         /// 的本地化字符串。
         /// </summary>
         public static string PrintErrorMessage {
@@ -6072,7 +6072,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Printer Template 的本地化字符串。
+        ///   查找类似 打印模板 的本地化字符串。
         /// </summary>
         public static string PrinterTemplate {
             get {
@@ -6081,7 +6081,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Printer Type 的本地化字符串。
+        ///   查找类似 打印机类型 的本地化字符串。
         /// </summary>
         public static string PrinterType {
             get {
@@ -6090,7 +6090,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Print Job 的本地化字符串。
+        ///   查找类似 打印作业 的本地化字符串。
         /// </summary>
         public static string PrintJob {
             get {
@@ -6099,7 +6099,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Print Job List 的本地化字符串。
+        ///   查找类似 打印作业列表 的本地化字符串。
         /// </summary>
         public static string PrintJobList {
             get {
@@ -6108,7 +6108,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Print Mapping 的本地化字符串。
+        ///   查找类似 打印映射 的本地化字符串。
         /// </summary>
         public static string PrintMapping {
             get {
@@ -6117,7 +6117,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Print Orders to Kitchen Printer 的本地化字符串。
+        ///   查找类似 打印订单到厨房打印机 的本地化字符串。
         /// </summary>
         public static string PrintOrdersToKitchenPrinter {
             get {
@@ -6135,7 +6135,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Product 的本地化字符串。
+        ///   查找类似 产品 的本地化字符串。
         /// </summary>
         public static string Product {
             get {
@@ -6144,7 +6144,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Product List 的本地化字符串。
+        ///   查找类似 产品列表 的本地化字符串。
         /// </summary>
         public static string ProductList {
             get {
@@ -6153,7 +6153,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Product Name 的本地化字符串。
+        ///   查找类似 产品名称 的本地化字符串。
         /// </summary>
         public static string ProductName {
             get {
@@ -6162,7 +6162,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Product Properties 的本地化字符串。
+        ///   查找类似 产品属性 的本地化字符串。
         /// </summary>
         public static string ProductProperties {
             get {
@@ -6171,7 +6171,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Products 的本地化字符串。
+        ///   查找类似 产品 的本地化字符串。
         /// </summary>
         public static string Products {
             get {
@@ -6189,7 +6189,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Product Timer 的本地化字符串。
+        ///   查找类似 产品计时器 的本地化字符串。
         /// </summary>
         public static string ProductTimer {
             get {
@@ -6198,7 +6198,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Program Language 的本地化字符串。
+        ///   查找类似 程序语言 的本地化字符串。
         /// </summary>
         public static string ProgramLanguage {
             get {
@@ -6207,7 +6207,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Program Settings 的本地化字符串。
+        ///   查找类似 程序设置 的本地化字符串。
         /// </summary>
         public static string ProgramSettings {
             get {
@@ -6216,7 +6216,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Properties 的本地化字符串。
+        ///   查找类似 属性 的本地化字符串。
         /// </summary>
         public static string Properties {
             get {
@@ -6225,7 +6225,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Property 的本地化字符串。
+        ///   查找类似 属性 的本地化字符串。
         /// </summary>
         public static string Property {
             get {
@@ -6234,7 +6234,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Property Editor 的本地化字符串。
+        ///   查找类似 属性编辑器 的本地化字符串。
         /// </summary>
         public static string PropertyEditor {
             get {
@@ -6243,7 +6243,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Property Group 的本地化字符串。
+        ///   查找类似 属性组 的本地化字符串。
         /// </summary>
         public static string PropertyGroup {
             get {
@@ -6252,7 +6252,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Property Group Name 的本地化字符串。
+        ///   查找类似 属性组名称 的本地化字符串。
         /// </summary>
         public static string PropertyGroupName {
             get {
@@ -6261,7 +6261,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Purchase 的本地化字符串。
+        ///   查找类似 采购 的本地化字符串。
         /// </summary>
         public static string Purchase {
             get {
@@ -6270,7 +6270,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Purchase Transaction 的本地化字符串。
+        ///   查找类似 购买交易 的本地化字符串。
         /// </summary>
         public static string PurchaseTransaction {
             get {
@@ -6279,7 +6279,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Purchase Transaction Type 的本地化字符串。
+        ///   查找类似 付款交易类型 的本地化字符串。
         /// </summary>
         public static string PurchaseTransactionType {
             get {
@@ -6288,7 +6288,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Quantities by Item Group 的本地化字符串。
+        ///   查找类似 项目组的数量 的本地化字符串。
         /// </summary>
         public static string QuantitiesByItemGroup {
             get {
@@ -6297,7 +6297,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Quantity 的本地化字符串。
+        ///   查找类似 数量 的本地化字符串。
         /// </summary>
         public static string Quantity {
             get {
@@ -6351,7 +6351,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Rate 的本地化字符串。
+        ///   查找类似 费率 的本地化字符串。
         /// </summary>
         public static string Rate {
             get {
@@ -6387,7 +6387,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Rate or Amount 的本地化字符串。
+        ///   查找类似 比率或金额 的本地化字符串。
         /// </summary>
         public static string RateOrAmount {
             get {
@@ -6414,7 +6414,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Receivables 的本地化字符串。
+        ///   查找类似 未收 的本地化字符串。
         /// </summary>
         public static string Receivables {
             get {
@@ -6423,7 +6423,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Receiveable 的本地化字符串。
+        ///   查找类似 应收 的本地化字符串。
         /// </summary>
         public static string Receiveable {
             get {
@@ -6432,7 +6432,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Recipe 的本地化字符串。
+        ///   查找类似 食谱 的本地化字符串。
         /// </summary>
         public static string Recipe {
             get {
@@ -6441,7 +6441,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Recipes 的本地化字符串。
+        ///   查找类似 食谱 的本地化字符串。
         /// </summary>
         public static string Recipes {
             get {
@@ -6450,7 +6450,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Refresh 的本地化字符串。
+        ///   查找类似 刷新 的本地化字符串。
         /// </summary>
         public static string Refresh {
             get {
@@ -6459,7 +6459,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Refresh Cache 的本地化字符串。
+        ///   查找类似 刷新缓存 的本地化字符串。
         /// </summary>
         public static string RefreshCache {
             get {
@@ -6468,7 +6468,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Release Lock 的本地化字符串。
+        ///   查找类似 释放锁定 的本地化字符串。
         /// </summary>
         public static string ReleaseLock {
             get {
@@ -6486,7 +6486,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Remove 的本地化字符串。
+        ///   查找类似 移除 的本地化字符串。
         /// </summary>
         public static string Remove {
             get {
@@ -6495,7 +6495,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Remove Limit 的本地化字符串。
+        ///   查找类似 移除限制 的本地化字符串。
         /// </summary>
         public static string RemoveLimit {
             get {
@@ -6504,7 +6504,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Remove OrderTag 的本地化字符串。
+        ///   查找类似 去除订单标签 的本地化字符串。
         /// </summary>
         public static string RemoveOrderTag {
             get {
@@ -6513,7 +6513,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Report does not contain Start Amounts 的本地化字符串。
+        ///   查找类似 报表不包含起始金额 的本地化字符串。
         /// </summary>
         public static string ReportDoesNotContainsCashState {
             get {
@@ -6522,7 +6522,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Report Name 的本地化字符串。
+        ///   查找类似 报表名称 的本地化字符串。
         /// </summary>
         public static string ReportName {
             get {
@@ -6531,7 +6531,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Reporting Permissions 的本地化字符串。
+        ///   查找类似 报表权限 的本地化字符串。
         /// </summary>
         public static string ReportPermissions {
             get {
@@ -6540,7 +6540,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Report Printer 的本地化字符串。
+        ///   查找类似 报表打印机 的本地化字符串。
         /// </summary>
         public static string ReportPrinter {
             get {
@@ -6549,7 +6549,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Reports 的本地化字符串。
+        ///   查找类似 报表 的本地化字符串。
         /// </summary>
         public static string Reports {
             get {
@@ -6558,7 +6558,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Required 的本地化字符串。
+        ///   查找类似 必须 的本地化字符串。
         /// </summary>
         public static string Required {
             get {
@@ -6576,7 +6576,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Reset Account 的本地化字符串。
+        ///   查找类似 重置账户 的本地化字符串。
         /// </summary>
         public static string ResetAccount {
             get {
@@ -6585,7 +6585,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Restaurant 的本地化字符串。
+        ///   查找类似 餐厅 的本地化字符串。
         /// </summary>
         public static string Restaurant {
             get {
@@ -6594,7 +6594,8 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Role Name 的本地化字符串。
+        ///   查找类似 
+        ///劫色名称 的本地化字符串。
         /// </summary>
         public static string RoleName {
             get {
@@ -6603,7 +6604,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Round 的本地化字符串。
+        ///   查找类似 取整 的本地化字符串。
         /// </summary>
         public static string Round {
             get {
@@ -6612,7 +6613,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Rounding 的本地化字符串。
+        ///   查找类似 取整 的本地化字符串。
         /// </summary>
         public static string Rounding {
             get {
@@ -6621,7 +6622,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Rounding Total 的本地化字符串。
+        ///   查找类似 取整总计 的本地化字符串。
         /// </summary>
         public static string RoundingTotal {
             get {
@@ -6639,7 +6640,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Row Count 的本地化字符串。
+        ///   查找类似 行计数 的本地化字符串。
         /// </summary>
         public static string RowCount {
             get {
@@ -6648,7 +6649,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Rule 的本地化字符串。
+        ///   查找类似 规则 的本地化字符串。
         /// </summary>
         public static string Rule {
             get {
@@ -6657,7 +6658,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Rule 的本地化字符串。
+        ///   查找类似 {0}规则 的本地化字符串。
         /// </summary>
         public static string Rule_f {
             get {
@@ -6666,7 +6667,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Action 的本地化字符串。
+        ///   查找类似 动作 的本地化字符串。
         /// </summary>
         public static string RuleAction {
             get {
@@ -6675,7 +6676,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Actions 的本地化字符串。
+        ///   查找类似 动作 的本地化字符串。
         /// </summary>
         public static string RuleActions {
             get {
@@ -6684,7 +6685,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Rule Name 的本地化字符串。
+        ///   查找类似 规则名称 的本地化字符串。
         /// </summary>
         public static string RuleName {
             get {
@@ -6693,7 +6694,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Rules 的本地化字符串。
+        ///   查找类似 规则 的本地化字符串。
         /// </summary>
         public static string Rules {
             get {
@@ -6702,7 +6703,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sale 的本地化字符串。
+        ///   查找类似 销售 的本地化字符串。
         /// </summary>
         public static string Sale {
             get {
@@ -6711,7 +6712,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sales 的本地化字符串。
+        ///   查找类似 销售 的本地化字符串。
         /// </summary>
         public static string Sales {
             get {
@@ -6720,7 +6721,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sales by Item Group 的本地化字符串。
+        ///   查找类似 项目组的销售 的本地化字符串。
         /// </summary>
         public static string SalesByItemGroup {
             get {
@@ -6729,7 +6730,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sales Total / Ticket 的本地化字符串。
+        ///   查找类似 销售总计/票据 的本地化字符串。
         /// </summary>
         public static string SalesDivTicket {
             get {
@@ -6738,7 +6739,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sales Income 的本地化字符串。
+        ///   查找类似 销售收入 的本地化字符串。
         /// </summary>
         public static string SalesIncome {
             get {
@@ -6747,25 +6748,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似  的本地化字符串。
-        /// </summary>
-        public static string SambaNetwork {
-            get {
-                return ResourceManager.GetString("SambaNetwork", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   查找类似  的本地化字符串。
-        /// </summary>
-        public static string SambaPosWebsite {
-            get {
-                return ResourceManager.GetString("SambaPosWebsite", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   查找类似 Sat and Sun 的本地化字符串。
+        ///   查找类似 周六周日 的本地化字符串。
         /// </summary>
         public static string SatAndSun {
             get {
@@ -6774,7 +6757,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Save 的本地化字符串。
+        ///   查找类似 保存 的本地化字符串。
         /// </summary>
         public static string Save {
             get {
@@ -6792,7 +6775,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There is already a {0} with that name. 的本地化字符串。
+        ///   查找类似 已存在此名称的{0}。 的本地化字符串。
         /// </summary>
         public static string SaveErrorDuplicateItemName_f {
             get {
@@ -6801,7 +6784,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Don&apos;t create more than one default terminal 的本地化字符串。
+        ///   查找类似 不能创建多个默认终端 的本地化字符串。
         /// </summary>
         public static string SaveErrorMultipleDefaultTerminals {
             get {
@@ -6810,7 +6793,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 This Pin Code used by another user account. 的本地化字符串。
+        ///   查找类似 此Pin Code已被使用。 的本地化字符串。
         /// </summary>
         public static string SaveErrorThisPinCodeInUse {
             get {
@@ -6819,7 +6802,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t save because there are lines with empty inventory items or zero quantity 的本地化字符串。
+        ///   查找类似 无法保存，存在库存项目为空或数量为零的行 的本地化字符串。
         /// </summary>
         public static string SaveErrorZeroOrNullInventoryLines {
             get {
@@ -6828,7 +6811,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Save Free Tags 的本地化字符串。
+        ///   查找类似 保存自由标签 的本地化字符串。
         /// </summary>
         public static string SaveFreeTags {
             get {
@@ -6837,7 +6820,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Save Report to File 的本地化字符串。
+        ///   查找类似 保存报表到文件 的本地化字符串。
         /// </summary>
         public static string SaveReportToFile {
             get {
@@ -6846,7 +6829,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Screen Item 的本地化字符串。
+        ///   查找类似 界面项目 的本地化字符串。
         /// </summary>
         public static string ScreenItem {
             get {
@@ -6855,7 +6838,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Script 的本地化字符串。
+        ///   查找类似 脚本 的本地化字符串。
         /// </summary>
         public static string Script {
             get {
@@ -6864,7 +6847,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Script 的本地化字符串。
+        ///   查找类似 {0}脚本 的本地化字符串。
         /// </summary>
         public static string Script_f {
             get {
@@ -6873,7 +6856,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Search 的本地化字符串。
+        ///   查找类似 搜索 的本地化字符串。
         /// </summary>
         public static string Search {
             get {
@@ -6891,7 +6874,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Search String 的本地化字符串。
+        ///   查找类似 搜索字符串 的本地化字符串。
         /// </summary>
         public static string SearchString {
             get {
@@ -6909,7 +6892,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select 的本地化字符串。
+        ///   查找类似 选择 的本地化字符串。
         /// </summary>
         public static string Select {
             get {
@@ -6918,7 +6901,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select {0} 的本地化字符串。
+        ///   查找类似 选择{0} 的本地化字符串。
         /// </summary>
         public static string Select_f {
             get {
@@ -6927,7 +6910,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select Actions 的本地化字符串。
+        ///   查找类似 选择动作 的本地化字符串。
         /// </summary>
         public static string SelectActions {
             get {
@@ -6945,7 +6928,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Selected 的本地化字符串。
+        ///   查找类似 已选 的本地化字符串。
         /// </summary>
         public static string Selected {
             get {
@@ -6954,7 +6937,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Selected {0} 的本地化字符串。
+        ///   查找类似 已选{0} 的本地化字符串。
         /// </summary>
         public static string Selected_f {
             get {
@@ -6963,7 +6946,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Selection 的本地化字符串。
+        ///   查找类似 {0}选择 的本地化字符串。
         /// </summary>
         public static string Selection_f {
             get {
@@ -6972,7 +6955,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Selection Required 的本地化字符串。
+        ///   查找类似 必选 的本地化字符串。
         /// </summary>
         public static string SelectionRequired {
             get {
@@ -6990,7 +6973,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select Print Job 的本地化字符串。
+        ///   查找类似 选择打印作业 的本地化字符串。
         /// </summary>
         public static string SelectPrintJob {
             get {
@@ -6999,7 +6982,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Select printing jobs that you want to add {0} terminal 的本地化字符串。
+        ///   查找类似 选择要加到{0}终端的打印作业 的本地化字符串。
         /// </summary>
         public static string SelectPrintJobsForTerminalHint_f {
             get {
@@ -7008,7 +6991,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sold Amount 的本地化字符串。
+        ///   查找类似 销售金额 的本地化字符串。
         /// </summary>
         public static string SellAmount {
             get {
@@ -7035,7 +7018,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Send 的本地化字符串。
+        ///   查找类似 发送 的本地化字符串。
         /// </summary>
         public static string Send {
             get {
@@ -7044,7 +7027,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Send Email 的本地化字符串。
+        ///   查找类似 发送Email 的本地化字符串。
         /// </summary>
         public static string SendEmail {
             get {
@@ -7062,7 +7045,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Server 的本地化字符串。
+        ///   查找类似 服务器 的本地化字符串。
         /// </summary>
         public static string Server {
             get {
@@ -7098,7 +7081,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Setting Name 的本地化字符串。
+        ///   查找类似 设置名称 的本地化字符串。
         /// </summary>
         public static string SettingName {
             get {
@@ -7107,7 +7090,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Settings 的本地化字符串。
+        ///   查找类似 设置 的本地化字符串。
         /// </summary>
         public static string Settings {
             get {
@@ -7116,7 +7099,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Setting Value 的本地化字符串。
+        ///   查找类似 设置值 的本地化字符串。
         /// </summary>
         public static string SettingValue {
             get {
@@ -7125,7 +7108,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Settle 的本地化字符串。
+        ///   查找类似 结账 的本地化字符串。
         /// </summary>
         public static string Settle {
             get {
@@ -7143,7 +7126,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Payment Permissions 的本地化字符串。
+        ///   查找类似 付款权限 的本地化字符串。
         /// </summary>
         public static string SettlePermissions {
             get {
@@ -7161,7 +7144,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Seven 的本地化字符串。
+        ///   查找类似 七 的本地化字符串。
         /// </summary>
         public static string Seven {
             get {
@@ -7170,7 +7153,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Seventeen 的本地化字符串。
+        ///   查找类似 十七 的本地化字符串。
         /// </summary>
         public static string Seventeen {
             get {
@@ -7179,7 +7162,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Seventy 的本地化字符串。
+        ///   查找类似 七十 的本地化字符串。
         /// </summary>
         public static string Seventy {
             get {
@@ -7188,7 +7171,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Printer Share Name / Port Name 的本地化字符串。
+        ///   查找类似 打印机共享名称/端口名称 的本地化字符串。
         /// </summary>
         public static string ShareNameAndPortName {
             get {
@@ -7197,7 +7180,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Show Message 的本地化字符串。
+        ///   查找类似 显示消息 的本地化字符串。
         /// </summary>
         public static string ShowMessage {
             get {
@@ -7233,7 +7216,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Single 的本地化字符串。
+        ///   查找类似 单独 的本地化字符串。
         /// </summary>
         public static string Single {
             get {
@@ -7242,7 +7225,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Single Selection 的本地化字符串。
+        ///   查找类似 单选 的本地化字符串。
         /// </summary>
         public static string SingleSelection {
             get {
@@ -7251,7 +7234,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Six 的本地化字符串。
+        ///   查找类似 六 的本地化字符串。
         /// </summary>
         public static string Six {
             get {
@@ -7260,7 +7243,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sixteen 的本地化字符串。
+        ///   查找类似 十六 的本地化字符串。
         /// </summary>
         public static string Sixteen {
             get {
@@ -7269,7 +7252,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sixty 的本地化字符串。
+        ///   查找类似 六十 的本地化字符串。
         /// </summary>
         public static string Sixty {
             get {
@@ -7287,7 +7270,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sort {0} 的本地化字符串。
+        ///   查找类似 排序{0} 的本地化字符串。
         /// </summary>
         public static string Sort_f {
             get {
@@ -7296,7 +7279,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sort Categories 的本地化字符串。
+        ///   查找类似 类别排序 的本地化字符串。
         /// </summary>
         public static string SortCategories {
             get {
@@ -7305,7 +7288,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Drag {0} menu categories to change order. 的本地化字符串。
+        ///   查找类似 拖动{0}菜单类别进行改变顺序 的本地化字符串。
         /// </summary>
         public static string SortCategoriesDialogHint_f {
             get {
@@ -7314,7 +7297,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sort Category Products 的本地化字符串。
+        ///   查找类似 类别产品排序 的本地化字符串。
         /// </summary>
         public static string SortCategoryProducts {
             get {
@@ -7323,7 +7306,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Drag {0} category products to change order. 的本地化字符串。
+        ///   查找类似 拖动{0}类别产品进行改变顺序 的本地化字符串。
         /// </summary>
         public static string SortCategoryProductsDialogHint_f {
             get {
@@ -7332,7 +7315,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sort Order 的本地化字符串。
+        ///   查找类似 排列顺序 的本地化字符串。
         /// </summary>
         public static string SortOrder {
             get {
@@ -7341,7 +7324,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sort Type 的本地化字符串。
+        ///   查找类似 排序类型 的本地化字符串。
         /// </summary>
         public static string SortType {
             get {
@@ -7350,7 +7333,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Source 的本地化字符串。
+        ///   查找类似 源 的本地化字符串。
         /// </summary>
         public static string Source {
             get {
@@ -7359,7 +7342,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Source {0} 的本地化字符串。
+        ///   查找类似 源{0} 的本地化字符串。
         /// </summary>
         public static string Source_f {
             get {
@@ -7377,7 +7360,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Click here for information about working with SQL Databases 的本地化字符串。
+        ///   查找类似 点击这里了解与SQL数据库相关信息 的本地化字符串。
         /// </summary>
         public static string SqlHint {
             get {
@@ -7386,7 +7369,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Start Amounts 的本地化字符串。
+        ///   查找类似 起始金额 的本地化字符串。
         /// </summary>
         public static string StartAmount {
             get {
@@ -7395,7 +7378,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Start Client Now 的本地化字符串。
+        ///   查找类似 现在启动客户端 的本地化字符串。
         /// </summary>
         public static string StartClientNow {
             get {
@@ -7404,7 +7387,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Work Period Started. 的本地化字符串。
+        ///   查找类似 工作期间开始. 的本地化字符串。
         /// </summary>
         public static string StartingWorkPeriodCompleted {
             get {
@@ -7413,7 +7396,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Begining of Work Period 的本地化字符串。
+        ///   查找类似 工作期间之期初 的本地化字符串。
         /// </summary>
         public static string StartOfDay {
             get {
@@ -7449,7 +7432,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Start Work Period 的本地化字符串。
+        ///   查找类似 开始工作期间 的本地化字符串。
         /// </summary>
         public static string StartWorkPeriod {
             get {
@@ -7458,7 +7441,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Start Work Period to enable POS 的本地化字符串。
+        ///   查找类似 开始工作期间才能使用POS 的本地化字符串。
         /// </summary>
         public static string StartWorkPeriodToEnablePos {
             get {
@@ -7467,7 +7450,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 State 的本地化字符串。
+        ///   查找类似 状态 的本地化字符串。
         /// </summary>
         public static string State {
             get {
@@ -7476,7 +7459,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} State 的本地化字符串。
+        ///   查找类似 {0}状态 的本地化字符串。
         /// </summary>
         public static string State_f {
             get {
@@ -7485,7 +7468,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 State Controller 的本地化字符串。
+        ///   查找类似 状态控制器 的本地化字符串。
         /// </summary>
         public static string StateController {
             get {
@@ -7494,7 +7477,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 State Definition 的本地化字符串。
+        ///   查找类似 状态定义 的本地化字符串。
         /// </summary>
         public static string StateDefinition {
             get {
@@ -7503,7 +7486,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 State Filter 的本地化字符串。
+        ///   查找类似 状态过滤器 的本地化字符串。
         /// </summary>
         public static string StateFilter {
             get {
@@ -7512,7 +7495,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 State Type 的本地化字符串。
+        ///   查找类似 状态类型 的本地化字符串。
         /// </summary>
         public static string StateType {
             get {
@@ -7521,7 +7504,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Status 的本地化字符串。
+        ///   查找类似 状态 的本地化字符串。
         /// </summary>
         public static string Status {
             get {
@@ -7539,7 +7522,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Stop Timer 的本地化字符串。
+        ///   查找类似 停止计时器 的本地化字符串。
         /// </summary>
         public static string StopTimer {
             get {
@@ -7557,7 +7540,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sub Button Height 的本地化字符串。
+        ///   查找类似 子按钮高度 的本地化字符串。
         /// </summary>
         public static string SubButtonHeight {
             get {
@@ -7575,7 +7558,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sub Menu Tags 的本地化字符串。
+        ///   查找类似 子菜单标签 的本地化字符串。
         /// </summary>
         public static string SubMenuTags {
             get {
@@ -7584,7 +7567,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Submitted 的本地化字符串。
+        ///   查找类似 已提交 的本地化字符串。
         /// </summary>
         public static string Submitted {
             get {
@@ -7593,7 +7576,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sub Tags 的本地化字符串。
+        ///   查找类似 子标签 的本地化字符串。
         /// </summary>
         public static string SubTags {
             get {
@@ -7602,7 +7585,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Sub Total 的本地化字符串。
+        ///   查找类似 小计 的本地化字符串。
         /// </summary>
         public static string SubTotal {
             get {
@@ -7611,7 +7594,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Table 的本地化字符串。
+        ///   查找类似 餐桌 的本地化字符串。
         /// </summary>
         public static string Table {
             get {
@@ -7620,7 +7603,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tables 的本地化字符串。
+        ///   查找类似 餐桌 的本地化字符串。
         /// </summary>
         public static string Tables {
             get {
@@ -7629,7 +7612,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tag 的本地化字符串。
+        ///   查找类似 标签 的本地化字符串。
         /// </summary>
         public static string Tag {
             get {
@@ -7638,7 +7621,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Can&apos;t leave {0} empty 的本地化字符串。
+        ///   查找类似 {0}不能留空 的本地化字符串。
         /// </summary>
         public static string TagCantBeEmpty_f {
             get {
@@ -7647,7 +7630,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tagging Type 的本地化字符串。
+        ///   查找类似 标签类型 的本地化字符串。
         /// </summary>
         public static string TaggingType {
             get {
@@ -7656,7 +7639,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tag Name 的本地化字符串。
+        ///   查找类似 标签名称 的本地化字符串。
         /// </summary>
         public static string TagName {
             get {
@@ -7674,7 +7657,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tags 的本地化字符串。
+        ///   查找类似 标签 的本地化字符串。
         /// </summary>
         public static string Tags {
             get {
@@ -7683,7 +7666,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket tag names should be unique 的本地化字符串。
+        ///   查找类似 票据标签名称必须唯一 的本地化字符串。
         /// </summary>
         public static string TagsShouldBeUniqueErrorMessage {
             get {
@@ -7692,7 +7675,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tag Value 的本地化字符串。
+        ///   查找类似 标签值 的本地化字符串。
         /// </summary>
         public static string TagValue {
             get {
@@ -7701,7 +7684,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Target 的本地化字符串。
+        ///   查找类似 目标 的本地化字符串。
         /// </summary>
         public static string Target {
             get {
@@ -7710,7 +7693,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Target {0} 的本地化字符串。
+        ///   查找类似 目标{0} 的本地化字符串。
         /// </summary>
         public static string Target_f {
             get {
@@ -7728,7 +7711,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Task 的本地化字符串。
+        ///   查找类似 任务 的本地化字符串。
         /// </summary>
         public static string Task {
             get {
@@ -7737,7 +7720,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Task Type 的本地化字符串。
+        ///   查找类似 任务类型 的本地化字符串。
         /// </summary>
         public static string TaskType {
             get {
@@ -7746,7 +7729,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tax 的本地化字符串。
+        ///   查找类似 税收 的本地化字符串。
         /// </summary>
         public static string Tax {
             get {
@@ -7782,7 +7765,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tax Included 的本地化字符串。
+        ///   查找类似 含税 的本地化字符串。
         /// </summary>
         public static string TaxIncluded {
             get {
@@ -7800,7 +7783,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tax Template 的本地化字符串。
+        ///   查找类似 税收模板 的本地化字符串。
         /// </summary>
         public static string TaxTemplate {
             get {
@@ -7809,7 +7792,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tax Total 的本地化字符串。
+        ///   查找类似 税收总计 的本地化字符串。
         /// </summary>
         public static string TaxTotal {
             get {
@@ -7818,7 +7801,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Template 的本地化字符串。
+        ///   查找类似 模板 的本地化字符串。
         /// </summary>
         public static string Template {
             get {
@@ -7827,7 +7810,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Template Name 的本地化字符串。
+        ///   查找类似 模板名称 的本地化字符串。
         /// </summary>
         public static string TemplateName {
             get {
@@ -7836,7 +7819,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ten 的本地化字符串。
+        ///   查找类似 十 的本地化字符串。
         /// </summary>
         public static string Ten {
             get {
@@ -7845,7 +7828,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Terminal 的本地化字符串。
+        ///   查找类似 终端 的本地化字符串。
         /// </summary>
         public static string Terminal {
             get {
@@ -7854,7 +7837,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Terminals 的本地化字符串。
+        ///   查找类似 终端 的本地化字符串。
         /// </summary>
         public static string Terminals {
             get {
@@ -7863,7 +7846,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Terminal View 的本地化字符串。
+        ///   查找类似 终端视图 的本地化字符串。
         /// </summary>
         public static string TerminalView {
             get {
@@ -7872,7 +7855,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Text 的本地化字符串。
+        ///   查找类似 文本 的本地化字符串。
         /// </summary>
         public static string Text {
             get {
@@ -7890,7 +7873,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There are no cost transactions in this work period. 的本地化字符串。
+        ///   查找类似 在此工作期间无成本交易。 的本地化字符串。
         /// </summary>
         public static string ThereAreNoCostTransactionsInThisPeriod {
             get {
@@ -7899,8 +7882,8 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There are {0} open tickets.
-        ///Can&apos;t end Work Period while tickets open 的本地化字符串。
+        ///   查找类似 有{0}张打开的票据。
+        ///存在打开的票据时，无法关闭工作期间。 的本地化字符串。
         /// </summary>
         public static string ThereAreOpenTicketsWarning_f {
             get {
@@ -7909,7 +7892,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There is another Price Definition with {0} tag 的本地化字符串。
+        ///   查找类似 标签{0}已有另一个价格定义 的本地化字符串。
         /// </summary>
         public static string ThereIsAnotherPriceDefinition_f {
             get {
@@ -7918,7 +7901,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 There is another recipe for {0} 的本地化字符串。
+        ///   查找类似 {0}已存在另一个食谱 的本地化字符串。
         /// </summary>
         public static string ThereIsAnotherRecipeFor_f {
             get {
@@ -7927,7 +7910,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Thirteen 的本地化字符串。
+        ///   查找类似 十三 的本地化字符串。
         /// </summary>
         public static string Thirteen {
             get {
@@ -7936,7 +7919,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Thirty 的本地化字符串。
+        ///   查找类似 三十 的本地化字符串。
         /// </summary>
         public static string Thirty {
             get {
@@ -7954,7 +7937,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 This Month 的本地化字符串。
+        ///   查找类似 本月 的本地化字符串。
         /// </summary>
         public static string ThisMonth {
             get {
@@ -7963,7 +7946,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 This Week 的本地化字符串。
+        ///   查找类似 本周 的本地化字符串。
         /// </summary>
         public static string ThisWeek {
             get {
@@ -7972,7 +7955,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Thousand 的本地化字符串。
+        ///   查找类似 千 的本地化字符串。
         /// </summary>
         public static string Thousand {
             get {
@@ -7981,7 +7964,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Three 的本地化字符串。
+        ///   查找类似 三 的本地化字符串。
         /// </summary>
         public static string Three {
             get {
@@ -7990,7 +7973,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket 的本地化字符串。
+        ///   查找类似 票据 的本地化字符串。
         /// </summary>
         public static string Ticket {
             get {
@@ -7999,7 +7982,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Moving 的本地化字符串。
+        ///   查找类似 票据移动中 的本地化字符串。
         /// </summary>
         public static string Ticket_Moving {
             get {
@@ -8008,7 +7991,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket changed. Your latest changes not saved. 的本地化字符串。
+        ///   查找类似 票据已被改动。您最后的修改未保存。 的本地化字符串。
         /// </summary>
         public static string TicketChangedRetryLastOperation {
             get {
@@ -8017,7 +8000,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Closing 的本地化字符串。
+        ///   查找类似 票据关闭 的本地化字符串。
         /// </summary>
         public static string TicketClosing {
             get {
@@ -8026,7 +8009,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Command 的本地化字符串。
+        ///   查找类似 票据命令 的本地化字符串。
         /// </summary>
         public static string TicketCommand {
             get {
@@ -8035,7 +8018,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Count 的本地化字符串。
+        ///   查找类似 票据数量 的本地化字符串。
         /// </summary>
         public static string TicketCount {
             get {
@@ -8044,7 +8027,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Created 的本地化字符串。
+        ///   查找类似 票据已创建 的本地化字符串。
         /// </summary>
         public static string TicketCreated {
             get {
@@ -8053,7 +8036,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Creation Method 的本地化字符串。
+        ///   查找类似 票据创建模式 的本地化字符串。
         /// </summary>
         public static string TicketCreationMethod {
             get {
@@ -8071,7 +8054,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Entity Changed 的本地化字符串。
+        ///   查找类似 票据实体已改变 的本地化字符串。
         /// </summary>
         public static string TicketEntityChanged {
             get {
@@ -8089,7 +8072,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Moved 的本地化字符串。
+        ///   查找类似 票据已移动 的本地化字符串。
         /// </summary>
         public static string TicketMoved {
             get {
@@ -8098,7 +8081,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket moved to {0}. Your latest changes not saved. 的本地化字符串。
+        ///   查找类似 票据已移至{0}。您最后的修改未保存。 的本地化字符串。
         /// </summary>
         public static string TicketMovedRetryLastOperation_f {
             get {
@@ -8107,7 +8090,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Moved Rule 的本地化字符串。
+        ///   查找类似 票据移动规则 的本地化字符串。
         /// </summary>
         public static string TicketMovedRule {
             get {
@@ -8116,7 +8099,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Note 的本地化字符串。
+        ///   查找类似 票据备注 的本地化字符串。
         /// </summary>
         public static string TicketNote {
             get {
@@ -8134,7 +8117,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Number: {0} 的本地化字符串。
+        ///   查找类似 票据号码: {0} 的本地化字符串。
         /// </summary>
         public static string TicketNumber_f {
             get {
@@ -8143,7 +8126,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Number Generator 的本地化字符串。
+        ///   查找类似 票据数字生成器 的本地化字符串。
         /// </summary>
         public static string TicketNumerator {
             get {
@@ -8152,7 +8135,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Opened 的本地化字符串。
+        ///   查找类似 票据已开 的本地化字符串。
         /// </summary>
         public static string TicketOpened {
             get {
@@ -8161,7 +8144,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Opening 的本地化字符串。
+        ///   查找类似 票据开启 的本地化字符串。
         /// </summary>
         public static string TicketOpeningTime {
             get {
@@ -8170,7 +8153,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Settings 的本地化字符串。
+        ///   查找类似 票据设置 的本地化字符串。
         /// </summary>
         public static string TicketOptions {
             get {
@@ -8179,7 +8162,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Paid. Your latest changes not saved. 的本地化字符串。
+        ///   查找类似 票据已经付款。您最后的修改未保存。 的本地化字符串。
         /// </summary>
         public static string TicketPaidChangesNotSaved {
             get {
@@ -8188,7 +8171,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket paid. Your latest changes not saved. 的本地化字符串。
+        ///   查找类似 票据已付款。您最后的修改未保存。 的本地化字符串。
         /// </summary>
         public static string TicketPaidLastChangesNotSaved {
             get {
@@ -8197,7 +8180,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Paid Ticket Amount 的本地化字符串。
+        ///   查找类似 已付金额 的本地化字符串。
         /// </summary>
         public static string TicketPaidTotal {
             get {
@@ -8215,7 +8198,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Permissions 的本地化字符串。
+        ///   查找类似 票据权限 的本地化字符串。
         /// </summary>
         public static string TicketPermissions {
             get {
@@ -8224,7 +8207,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Printer 的本地化字符串。
+        ///   查找类似 票据打印机 的本地化字符串。
         /// </summary>
         public static string TicketPrinter {
             get {
@@ -8233,7 +8216,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Remaining Ticket Amount 的本地化字符串。
+        ///   查找类似 未付金额 的本地化字符串。
         /// </summary>
         public static string TicketRemainingAmount {
             get {
@@ -8242,7 +8225,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tickets 的本地化字符串。
+        ///   查找类似 票据 的本地化字符串。
         /// </summary>
         public static string Tickets {
             get {
@@ -8251,7 +8234,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tickets Merged 的本地化字符串。
+        ///   查找类似 票据已合并 的本地化字符串。
         /// </summary>
         public static string TicketsMerged {
             get {
@@ -8269,7 +8252,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket State Updated 的本地化字符串。
+        ///   查找类似 票据状态已更新 的本地化字符串。
         /// </summary>
         public static string TicketStateUpdated {
             get {
@@ -8287,7 +8270,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Tag 的本地化字符串。
+        ///   查找类似 票据标签 的本地化字符串。
         /// </summary>
         public static string TicketTag {
             get {
@@ -8296,7 +8279,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tag Group 的本地化字符串。
+        ///   查找类似 标签组 的本地化字符串。
         /// </summary>
         public static string TicketTagGroup {
             get {
@@ -8305,7 +8288,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Tag Selected 的本地化字符串。
+        ///   查找类似 票据标签选中 的本地化字符串。
         /// </summary>
         public static string TicketTagSelected {
             get {
@@ -8314,7 +8297,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Template 的本地化字符串。
+        ///   查找类似 票据模板 的本地化字符串。
         /// </summary>
         public static string TicketTemplate {
             get {
@@ -8353,7 +8336,8 @@ namespace SamplePrism.Localization.Properties {
         ///&lt;J00&gt;- {QUANTITY} {NAME}|{PRICE}
         ///{ORDER TAGS}
         /// 
-        ///[ [字符串的其余部分被截断]&quot;; 的本地化字符串。
+        ///[ORDERS:Gift]
+        ///-- Format for gif [字符串的其余部分被截断]&quot;; 的本地化字符串。
         /// </summary>
         public static string TicketTemplateValue {
             get {
@@ -8362,7 +8346,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} ({1} min.) 的本地化字符串。
+        ///   查找类似 {0}({1}分钟) 的本地化字符串。
         /// </summary>
         public static string TicketTimeDisplay_f {
             get {
@@ -8389,7 +8373,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Total 的本地化字符串。
+        ///   查找类似 票据总计 的本地化字符串。
         /// </summary>
         public static string TicketTotal {
             get {
@@ -8398,7 +8382,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total {0}: 的本地化字符串。
+        ///   查找类似 总数{0}: 的本地化字符串。
         /// </summary>
         public static string TicketTotal_f {
             get {
@@ -8416,7 +8400,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Ticket Type 的本地化字符串。
+        ///   查找类似 票据类型 的本地化字符串。
         /// </summary>
         public static string TicketType {
             get {
@@ -8425,7 +8409,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 [Ticket] 的本地化字符串。
+        ///   查找类似 [票据] 的本地化字符串。
         /// </summary>
         public static string TicketWithBrackets {
             get {
@@ -8434,7 +8418,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Time 的本地化字符串。
+        ///   查找类似 时间 的本地化字符串。
         /// </summary>
         public static string Time {
             get {
@@ -8452,7 +8436,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Time Rounding 的本地化字符串。
+        ///   查找类似 时间取整 的本地化字符串。
         /// </summary>
         public static string TimeRounding {
             get {
@@ -8470,7 +8454,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Title 的本地化字符串。
+        ///   查找类似 标题 的本地化字符串。
         /// </summary>
         public static string Title {
             get {
@@ -8488,7 +8472,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Today 的本地化字符串。
+        ///   查找类似 今天 的本地化字符串。
         /// </summary>
         public static string Today {
             get {
@@ -8533,7 +8517,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total 的本地化字符串。
+        ///   查找类似 总计 的本地化字符串。
         /// </summary>
         public static string Total {
             get {
@@ -8542,7 +8526,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Total 的本地化字符串。
+        ///   查找类似 总数{0} 的本地化字符串。
         /// </summary>
         public static string Total_f {
             get {
@@ -8551,7 +8535,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Total Amount: 的本地化字符串。
+        ///   查找类似 {0}总计: 的本地化字符串。
         /// </summary>
         public static string TotalAmount_f {
             get {
@@ -8560,7 +8544,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total Amount / {0}: 的本地化字符串。
+        ///   查找类似 总数/{0}: 的本地化字符串。
         /// </summary>
         public static string TotalAmountDivTag_f {
             get {
@@ -8569,7 +8553,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total Expense 的本地化字符串。
+        ///   查找类似 总支出 的本地化字符串。
         /// </summary>
         public static string TotalExpense {
             get {
@@ -8578,7 +8562,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total Income 的本地化字符串。
+        ///   查找类似 总收入 的本地化字符串。
         /// </summary>
         public static string TotalIncome {
             get {
@@ -8587,7 +8571,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Totals 的本地化字符串。
+        ///   查找类似 总数 的本地化字符串。
         /// </summary>
         public static string Totals {
             get {
@@ -8596,7 +8580,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total Sales 的本地化字符串。
+        ///   查找类似 总销售 的本地化字符串。
         /// </summary>
         public static string TotalSales {
             get {
@@ -8605,7 +8589,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Totals grouped by Calculation Type 的本地化字符串。
+        ///   查找类似 用计算类型分组的总计 的本地化字符串。
         /// </summary>
         public static string TotalsGroupedByCalculationType {
             get {
@@ -8614,7 +8598,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Totals grouped by Tax template 的本地化字符串。
+        ///   查找类似 用税收模板分组的总计 的本地化字符串。
         /// </summary>
         public static string TotalsGroupedByTaxTemplate {
             get {
@@ -8632,8 +8616,8 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total Work Time:
-        ///{0:0} days {1:0} hours {2:0} minutes 的本地化字符串。
+        ///   查找类似 总工作时间:
+        ///{0:0}天{1:0}小时{2:0}分钟 的本地化字符串。
         /// </summary>
         public static string TotalWorkTimeDays_f {
             get {
@@ -8642,7 +8626,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total Work Time: {0:0} hours {1:0} minutes 的本地化字符串。
+        ///   查找类似 总工作时间:{0:0}小时{1:0}分钟 的本地化字符串。
         /// </summary>
         public static string TotalWorkTimeHours_f {
             get {
@@ -8651,7 +8635,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Total Work Time: {0:0} minutes 的本地化字符串。
+        ///   查找类似 总工作时间:{0:0}分钟 的本地化字符串。
         /// </summary>
         public static string TotalWorkTimeMinutes_f {
             get {
@@ -8660,7 +8644,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transactions contains zero quantity items 的本地化字符串。
+        ///   查找类似 交易包含了零数量的项目 的本地化字符串。
         /// </summary>
         public static string TranactionsZeroQuantityError {
             get {
@@ -8669,7 +8653,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transaction Unit Multiplier 的本地化字符串。
+        ///   查找类似 交易单位换算率 的本地化字符串。
         /// </summary>
         public static string TransacitonUnitMultiplier {
             get {
@@ -8678,7 +8662,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transaction 的本地化字符串。
+        ///   查找类似 交易 的本地化字符串。
         /// </summary>
         public static string Transaction {
             get {
@@ -8687,7 +8671,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 {0} Transaction 的本地化字符串。
+        ///   查找类似 {0}交易 的本地化字符串。
         /// </summary>
         public static string Transaction_f {
             get {
@@ -8696,7 +8680,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transaction Document 的本地化字符串。
+        ///   查找类似 交易单据 的本地化字符串。
         /// </summary>
         public static string TransactionDocument {
             get {
@@ -8705,7 +8689,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transaction multiplier should not be zero 的本地化字符串。
+        ///   查找类似 交易换算率不能为零 的本地化字符串。
         /// </summary>
         public static string TransactionMultiplierError {
             get {
@@ -8723,7 +8707,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transactions should not be empty 的本地化字符串。
+        ///   查找类似 交易不应为空 的本地化字符串。
         /// </summary>
         public static string TransactionsEmptyError {
             get {
@@ -8741,7 +8725,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transaction Type 的本地化字符串。
+        ///   查找类似 交易类型 的本地化字符串。
         /// </summary>
         public static string TransactionType {
             get {
@@ -8750,7 +8734,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transaction Unit 的本地化字符串。
+        ///   查找类似 交易单位 的本地化字符串。
         /// </summary>
         public static string TransactionUnit {
             get {
@@ -8759,7 +8743,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Transaction Unit should not be empty 的本地化字符串。
+        ///   查找类似 交易单位不应为空 的本地化字符串。
         /// </summary>
         public static string TransactionUnitError {
             get {
@@ -8768,7 +8752,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Trigger 的本地化字符串。
+        ///   查找类似 触发器 的本地化字符串。
         /// </summary>
         public static string Trigger {
             get {
@@ -8777,7 +8761,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Trigger Executed 的本地化字符串。
+        ///   查找类似 触发器已执行 的本地化字符串。
         /// </summary>
         public static string TriggerExecuted {
             get {
@@ -8786,7 +8770,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Trigger Name 的本地化字符串。
+        ///   查找类似 触发器名称 的本地化字符串。
         /// </summary>
         public static string TriggerName {
             get {
@@ -8795,8 +8779,8 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Next Trigger:{0}
-        ///Will Trigger after {1} days, {2} hours, {3} minutes 的本地化字符串。
+        ///   查找类似 下一个触发器:{0}
+        ///将每隔{1}天，{2}小时，{3}分钟触发一次 的本地化字符串。
         /// </summary>
         public static string TriggerTestResultMessage_f {
             get {
@@ -8805,7 +8789,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Tues, Thurs 的本地化字符串。
+        ///   查找类似 周二，周四 的本地化字符串。
         /// </summary>
         public static string TuesAndThurs {
             get {
@@ -8814,7 +8798,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Twelve 的本地化字符串。
+        ///   查找类似 十二 的本地化字符串。
         /// </summary>
         public static string Twelve {
             get {
@@ -8823,7 +8807,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 12 a.m. midnight 的本地化字符串。
+        ///   查找类似 午夜12点 的本地化字符串。
         /// </summary>
         public static string TwelveAmMidnight {
             get {
@@ -8832,7 +8816,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Twenty 的本地化字符串。
+        ///   查找类似 二十 的本地化字符串。
         /// </summary>
         public static string Twenty {
             get {
@@ -8841,7 +8825,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Twice a day 的本地化字符串。
+        ///   查找类似 一天两次 的本地化字符串。
         /// </summary>
         public static string TwiceADay {
             get {
@@ -8850,7 +8834,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Twice an hour 的本地化字符串。
+        ///   查找类似 一小时两次 的本地化字符串。
         /// </summary>
         public static string TwiceAnHour {
             get {
@@ -8859,7 +8843,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Two 的本地化字符串。
+        ///   查找类似 二 的本地化字符串。
         /// </summary>
         public static string Two {
             get {
@@ -8868,7 +8852,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 UI Language 的本地化字符串。
+        ///   查找类似 界面语言 的本地化字符串。
         /// </summary>
         public static string UiLanguage {
             get {
@@ -8877,7 +8861,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 [Undefined] 的本地化字符串。
+        ///   查找类似 [未定义] 的本地化字符串。
         /// </summary>
         public static string UndefinedWithBrackets {
             get {
@@ -8895,7 +8879,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Unique Ticket Id 的本地化字符串。
+        ///   查找类似 唯一的票据ID 的本地化字符串。
         /// </summary>
         public static string UniqueTicketId {
             get {
@@ -8904,7 +8888,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Unit 的本地化字符串。
+        ///   查找类似 单位 的本地化字符串。
         /// </summary>
         public static string Unit {
             get {
@@ -8913,7 +8897,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Unit Price 的本地化字符串。
+        ///   查找类似 单价 的本地化字符串。
         /// </summary>
         public static string UnitPrice {
             get {
@@ -8922,7 +8906,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Unlocks Order 的本地化字符串。
+        ///   查找类似 解锁订单 的本地化字符串。
         /// </summary>
         public static string UnlocksOrder {
             get {
@@ -8931,7 +8915,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Unlock Ticket 的本地化字符串。
+        ///   查找类似 解锁票据 的本地化字符串。
         /// </summary>
         public static string UnlockTicket {
             get {
@@ -8940,7 +8924,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Unpaid 的本地化字符串。
+        ///   查找类似 未付 的本地化字符串。
         /// </summary>
         public static string Unpaid {
             get {
@@ -8958,7 +8942,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update 的本地化字符串。
+        ///   查找类似 更新 的本地化字符串。
         /// </summary>
         public static string Update {
             get {
@@ -8994,7 +8978,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Entity State 的本地化字符串。
+        ///   查找类似 更新实体状态 的本地化字符串。
         /// </summary>
         public static string UpdateEntityState {
             get {
@@ -9003,7 +8987,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Merged Tickets State 的本地化字符串。
+        ///   查找类似 更新合并票据状态 的本地化字符串。
         /// </summary>
         public static string UpdateMergedTicketsState {
             get {
@@ -9030,7 +9014,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Order 的本地化字符串。
+        ///   查找类似 更新订单 的本地化字符串。
         /// </summary>
         public static string UpdateOrder {
             get {
@@ -9048,7 +9032,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Order State 的本地化字符串。
+        ///   查找类似 更新订单状态 的本地化字符串。
         /// </summary>
         public static string UpdateOrderState {
             get {
@@ -9057,7 +9041,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Change Price List 的本地化字符串。
+        ///   查找类似 修改价格列表 的本地化字符串。
         /// </summary>
         public static string UpdatePriceTag {
             get {
@@ -9066,7 +9050,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Program Setting 的本地化字符串。
+        ///   查找类似 更新程序设置 的本地化字符串。
         /// </summary>
         public static string UpdateProgramSetting {
             get {
@@ -9084,7 +9068,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Ticket State 的本地化字符串。
+        ///   查找类似 更新票据状态 的本地化字符串。
         /// </summary>
         public static string UpdateTicketState {
             get {
@@ -9093,7 +9077,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Ticket Status 的本地化字符串。
+        ///   查找类似 更新票据状态 的本地化字符串。
         /// </summary>
         public static string UpdateTicketStatus {
             get {
@@ -9102,7 +9086,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Ticket Tag 的本地化字符串。
+        ///   查找类似 更新票据标签 的本地化字符串。
         /// </summary>
         public static string UpdateTicketTag {
             get {
@@ -9111,7 +9095,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Update Type 的本地化字符串。
+        ///   查找类似 更新类型 的本地化字符串。
         /// </summary>
         public static string UpdateType {
             get {
@@ -9120,7 +9104,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Only for Old Tickets 的本地化字符串。
+        ///   查找类似 仅适用于旧票据 的本地化字符串。
         /// </summary>
         public static string UseAtOldTickets {
             get {
@@ -9138,7 +9122,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 User 的本地化字符串。
+        ///   查找类似 用户 的本地化字符串。
         /// </summary>
         public static string User {
             get {
@@ -9156,7 +9140,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 User List 的本地化字符串。
+        ///   查找类似 用户列表 的本地化字符串。
         /// </summary>
         public static string UserList {
             get {
@@ -9165,7 +9149,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 User Login 的本地化字符串。
+        ///   查找类似 用户登录 的本地化字符串。
         /// </summary>
         public static string UserLogin {
             get {
@@ -9174,7 +9158,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 User Logout 的本地化字符串。
+        ///   查找类似 用户登出 的本地化字符串。
         /// </summary>
         public static string UserLogout {
             get {
@@ -9183,7 +9167,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 User Name 的本地化字符串。
+        ///   查找类似 用户名 的本地化字符串。
         /// </summary>
         public static string UserName {
             get {
@@ -9192,7 +9176,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 User Role 的本地化字符串。
+        ///   查找类似 用户角色 的本地化字符串。
         /// </summary>
         public static string UserRole {
             get {
@@ -9201,7 +9185,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Role List 的本地化字符串。
+        ///   查找类似 角色列表 的本地化字符串。
         /// </summary>
         public static string UserRoleList {
             get {
@@ -9210,7 +9194,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Role Name 的本地化字符串。
+        ///   查找类似 角色名称 的本地化字符串。
         /// </summary>
         public static string UserRoleName {
             get {
@@ -9219,7 +9203,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Users 的本地化字符串。
+        ///   查找类似 用户 的本地化字符串。
         /// </summary>
         public static string Users {
             get {
@@ -9228,7 +9212,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 User Sales 的本地化字符串。
+        ///   查找类似 用户销售 的本地化字符串。
         /// </summary>
         public static string UserSales {
             get {
@@ -9246,7 +9230,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Values 的本地化字符串。
+        ///   查找类似 值 的本地化字符串。
         /// </summary>
         public static string Values {
             get {
@@ -9255,7 +9239,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 View Mode 的本地化字符串。
+        ///   查找类似 查看模式 的本地化字符串。
         /// </summary>
         public static string ViewMode {
             get {
@@ -9264,7 +9248,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Void 的本地化字符串。
+        ///   查找类似 作废 的本地化字符串。
         /// </summary>
         public static string Void {
             get {
@@ -9273,7 +9257,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Void Orders 的本地化字符串。
+        ///   查找类似 作废订单 的本地化字符串。
         /// </summary>
         public static string VoidOrders {
             get {
@@ -9282,7 +9266,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Voucher 的本地化字符串。
+        ///   查找类似 凭证 的本地化字符串。
         /// </summary>
         public static string Voucher {
             get {
@@ -9291,7 +9275,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Warehouse 的本地化字符串。
+        ///   查找类似 仓库 的本地化字符串。
         /// </summary>
         public static string Warehouse {
             get {
@@ -9300,7 +9284,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Warehouses 的本地化字符串。
+        ///   查找类似 仓库 的本地化字符串。
         /// </summary>
         public static string Warehouses {
             get {
@@ -9309,7 +9293,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Warehouse Type 的本地化字符串。
+        ///   查找类似 仓库类型 的本地化字符串。
         /// </summary>
         public static string WarehouseType {
             get {
@@ -9318,7 +9302,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Warning 的本地化字符串。
+        ///   查找类似 警告 的本地化字符串。
         /// </summary>
         public static string Warning {
             get {
@@ -9336,7 +9320,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Week 的本地化字符串。
+        ///   查找类似 周 的本地化字符串。
         /// </summary>
         public static string Week {
             get {
@@ -9345,7 +9329,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Weekday 的本地化字符串。
+        ///   查找类似 工作日 的本地化字符串。
         /// </summary>
         public static string Weekday {
             get {
@@ -9363,7 +9347,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Weight Barcode Item Id Length 的本地化字符串。
+        ///   查找类似 重量条码项目ID的长度 的本地化字符串。
         /// </summary>
         public static string WeightBarcodeItemIdLength {
             get {
@@ -9372,7 +9356,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Weight Barcode Prefix 的本地化字符串。
+        ///   查找类似 重量条码前缀 的本地化字符串。
         /// </summary>
         public static string WeightBarcodePefix {
             get {
@@ -9381,7 +9365,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Weight Barcode Quantity Length 的本地化字符串。
+        ///   查找类似 重量条码数量长度 的本地化字符串。
         /// </summary>
         public static string WeightBarcodeQuantityLength {
             get {
@@ -9390,7 +9374,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Weight Barcodes 的本地化字符串。
+        ///   查找类似 重量条码 的本地化字符串。
         /// </summary>
         public static string WeightBarcodes {
             get {
@@ -9399,7 +9383,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 When Untagged 的本地化字符串。
+        ///   查找类似 无标签时 的本地化字符串。
         /// </summary>
         public static string WhenTagNotSelected {
             get {
@@ -9408,7 +9392,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 When Tagged 的本地化字符串。
+        ///   查找类似 有标签时 的本地化字符串。
         /// </summary>
         public static string WhenTagSelected {
             get {
@@ -9417,7 +9401,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Width 的本地化字符串。
+        ///   查找类似 长度 的本地化字符串。
         /// </summary>
         public static string Width {
             get {
@@ -9444,7 +9428,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Windows Printer 的本地化字符串。
+        ///   查找类似 Windows打印机 的本地化字符串。
         /// </summary>
         public static string WindowsPrinter {
             get {
@@ -9453,7 +9437,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Work Period 的本地化字符串。
+        ///   查找类似 工作期间 的本地化字符串。
         /// </summary>
         public static string WorkPeriod {
             get {
@@ -9462,7 +9446,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Work Period Ended 的本地化字符串。
+        ///   查找类似 工作期间结束 的本地化字符串。
         /// </summary>
         public static string WorkPeriodEnded {
             get {
@@ -9471,8 +9455,8 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Work Period ends.
-        ///Visit Reports section and create Work Period Reports 的本地化字符串。
+        ///   查找类似 工作期间已结束。
+        ///访问报表模块，生成工作期间报表。 的本地化字符串。
         /// </summary>
         public static string WorkPeriodEndsMessage {
             get {
@@ -9481,7 +9465,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Work Period Report 的本地化字符串。
+        ///   查找类似 工作期间报表 的本地化字符串。
         /// </summary>
         public static string WorkPeriodReport {
             get {
@@ -9490,7 +9474,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Date of Work Period: {0} 的本地化字符串。
+        ///   查找类似 工作期间的日期:{0} 的本地化字符串。
         /// </summary>
         public static string WorkPeriodStartDate_f {
             get {
@@ -9499,7 +9483,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Work Period Started 的本地化字符串。
+        ///   查找类似 工作期间开始 的本地化字符串。
         /// </summary>
         public static string WorkPeriodStarted {
             get {
@@ -9508,7 +9492,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Time of Work Period: {0} 的本地化字符串。
+        ///   查找类似 工作期间的时间:{0} 的本地化字符串。
         /// </summary>
         public static string WorkPeriodStartTime {
             get {
@@ -9517,7 +9501,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Wrap Text 的本地化字符串。
+        ///   查找类似 自动换行 的本地化字符串。
         /// </summary>
         public static string WrapText {
             get {
@@ -9526,7 +9510,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Yes 的本地化字符串。
+        ///   查找类似 是 的本地化字符串。
         /// </summary>
         public static string Yes {
             get {
@@ -9535,7 +9519,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Yesterday 的本地化字符串。
+        ///   查找类似 昨天 的本地化字符串。
         /// </summary>
         public static string Yesterday {
             get {
@@ -9544,7 +9528,7 @@ namespace SamplePrism.Localization.Properties {
         }
         
         /// <summary>
-        ///   查找类似 Zero 的本地化字符串。
+        ///   查找类似 零 的本地化字符串。
         /// </summary>
         public static string Zero {
             get {
