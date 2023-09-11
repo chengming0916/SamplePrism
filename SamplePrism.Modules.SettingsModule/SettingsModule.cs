@@ -21,11 +21,11 @@ namespace SamplePrism.Modules.SettingsModule
             AddDashboardCommand<EntityCollectionViewModelBase<ForeignCurrencyViewModel, ForeignCurrency>>(string.Format(Resources.List_f, Resources.Currency), Resources.Settings, 21);
             AddDashboardCommand<EntityCollectionViewModelBase<StateViewModel, State>>(Resources.State.ToPlural(), Resources.Settings, 21);
             AddDashboardCommand<ProgramSettingsViewModel>(Resources.ProgramSettings, Resources.Settings, 22);
-            AddDashboardCommand<SambaPosWebsite>(Resources.SambaPosWebsite, Resources.SambaNetwork, 90);
-            AddDashboardCommand<SambaPosDocumentation>(string.Format("SambaPOS {0}", Resources.Documentation), Resources.SambaNetwork, 91);
-            AddDashboardCommand<SambaPosForum>(string.Format("SambaPOS {0}", Resources.Forum), Resources.SambaNetwork, 92);
-            AddDashboardCommand<SambaPosDevelopment>(string.Format("SambaPOS {0}", Resources.Development), Resources.SambaNetwork, 93);
-            AddDashboardCommand<SambaPosWiki>(string.Format("SambaPOS {0}", Resources.Wiki), Resources.SambaNetwork, 94);
+            AddDashboardCommand<SambaPosWebsite>("WebSite", "网络", 90);
+            AddDashboardCommand<SambaPosDocumentation>(string.Format("SambaPOS {0}", Resources.Documentation), "网络", 91);
+            AddDashboardCommand<SambaPosForum>(string.Format("SambaPOS {0}", Resources.Forum), "网络", 92);
+            AddDashboardCommand<SambaPosDevelopment>(string.Format("SambaPOS {0}", Resources.Development), "网络", 93);
+            AddDashboardCommand<SambaPosWiki>(string.Format("SambaPOS {0}", Resources.Wiki), "网络", 94);
         }
     }
 }

@@ -1,4 +1,5 @@
-﻿using System.Collections.ObjectModel;
+﻿using System.Collections;
+using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
 using SamplePrism.Presentation.Common.Commands;
@@ -17,6 +18,24 @@ namespace SamplePrism.Modules.ManagementModule
                 var result = new ObservableCollection<DashboardCommandCategory>(
                      PresentationServices.DashboardCommandCategories.OrderBy(x => x.Order));
                 return result;
+            }
+        }
+
+        private DashboardCommandCategory m_selectedCategory;
+        public DashboardCommandCategory SelectedCategory
+        {
+            get { return m_selectedCategory; }
+            set
+            {
+                m_selectedCategory = value;
+                if (m_selectedCategory != null)
+                {
+                    if (Views.Count > 0) { Views.Clear(); }
+                    foreach (var item in m_selectedCategory.Commands)
+                    {
+                        item.Execute(null);
+                    }
+                }
             }
         }
 
