@@ -201,8 +201,8 @@ html
         public static string AppPath { get; set; }
         public static string DocumentPath { get { return Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments) + "\\" + AppName; } }
 
-        public static string DataPath { get { return Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData) + "\\Ozgu Tech\\" + AppName; } }
-        public static string UserPath { get { return Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData) + "\\Ozgu Tech\\" + AppName; } }
+        public static string DataPath { get { return Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData) + "\\SamplePrism Tech\\" + AppName; } }
+        public static string UserPath { get { return Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData) + "\\SamplePrism Tech\\" + AppName; } }
 
         public static string CommonSettingsFileName { get { return DataPath + "\\SamplePrismSettings.txt"; } }
         public static string UserSettingsFileName { get { return UserPath + "\\SamplePrismSettings.txt"; } }
