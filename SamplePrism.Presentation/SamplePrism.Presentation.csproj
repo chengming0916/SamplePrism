@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
@@ -10,8 +10,9 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>SamplePrism.Presentation</RootNamespace>
     <AssemblyName>SamplePrism.Presentation</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
-    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
     <FileAlignment>512</FileAlignment>
     <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
     <WarningLevel>4</WarningLevel>
@@ -199,8 +200,16 @@
       <Project>{7519cb8c-3c25-4f74-8946-93ecb7450c31}</Project>
       <Name>FastButton</Name>
     </ProjectReference>
+    <ProjectReference Include="..\SamplePrism.Domain\SamplePrism.Domain.csproj">
+      <Project>{2386F6A0-91B2-4D1A-8DBC-92109924AFFE}</Project>
+      <Name>SamplePrism.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SamplePrism.Infrastructure\SamplePrism.Infrastructure.csproj">
+      <Project>{B184E8F8-A507-4C3D-B580-184E3776A95C}</Project>
+      <Name>SamplePrism.Infrastructure</Name>
+    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Localization\SamplePrism.Localization.csproj">
-      <Project>{406B96A6-C886-4149-AD88-A2402EDB2B90}</Project>
+      <Project>{406b96a6-c886-4149-ad88-a2402edb2b90}</Project>
       <Name>SamplePrism.Localization</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Modules.AccountModule\SamplePrism.Modules.AccountModule.csproj">
@@ -267,18 +276,6 @@
       <Project>{1AE61C89-EBFD-498D-9F53-6319B302CDBF}</Project>
       <Name>SamplePrism.Modules.UserModule</Name>
     </ProjectReference>
-    <ProjectReference Include="..\SamplePrism.Domain\SamplePrism.Domain.csproj">
-      <Project>{2386F6A0-91B2-4D1A-8DBC-92109924AFFE}</Project>
-      <Name>SamplePrism.Domain</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\SamplePrism.Infrastructure.Data\SamplePrism.Infrastructure.Data.csproj">
-      <Project>{2D64F506-D566-4CA5-A19C-BCB5F9A2E7F4}</Project>
-      <Name>SamplePrism.Infrastructure.Data</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\SamplePrism.Infrastructure\SamplePrism.Infrastructure.csproj">
-      <Project>{B184E8F8-A507-4C3D-B580-184E3776A95C}</Project>
-      <Name>SamplePrism.Infrastructure</Name>
-    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Modules.MenuModule\SamplePrism.Modules.MenuModule.csproj">
       <Project>{8DA03815-ED56-40C5-83CA-6DFBB1F19C4F}</Project>
       <Name>SamplePrism.Modules.MenuModule</Name>
@@ -295,14 +292,6 @@
       <Project>{19D333D1-D336-41C3-9B1E-55E760E6B026}</Project>
       <Name>SamplePrism.Modules.WorkperiodModule</Name>
     </ProjectReference>
-    <ProjectReference Include="..\SamplePrism.Persistance.DBMigration\SamplePrism.Persistance.DBMigration.csproj">
-      <Project>{3AED3A4C-F3D7-4D29-BF58-85743E4F7AFD}</Project>
-      <Name>SamplePrism.Persistance.DBMigration</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\SamplePrism.Persistance\SamplePrism.Persistance.csproj">
-      <Project>{9aca7797-5c2a-4435-b991-e59462acdaf6}</Project>
-      <Name>SamplePrism.Persistance</Name>
-    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Presentation.Common\SamplePrism.Presentation.Common.csproj">
       <Project>{FE1A894E-D55E-4CEA-980A-1C678A2453FC}</Project>
       <Name>SamplePrism.Presentation.Common</Name>
@@ -311,21 +300,17 @@
       <Project>{3C52B602-3CB1-45EE-B9A7-93B24C760A88}</Project>
       <Name>SamplePrism.Presentation.Controls</Name>
     </ProjectReference>
+    <ProjectReference Include="..\SamplePrism.Modules.BasicReports\SamplePrism.Modules.BasicReports.csproj">
+      <Project>{4F2C080C-FF9C-4604-8DAF-C5732BC17A05}</Project>
+      <Name>SamplePrism.Modules.BasicReports</Name>
+    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Presentation.Services\SamplePrism.Presentation.Services.csproj">
       <Project>{7DD8848C-3ADB-45B3-BD49-10AF3AEE2521}</Project>
       <Name>SamplePrism.Presentation.Services</Name>
     </ProjectReference>
-    <ProjectReference Include="..\SamplePrism.Presentation.ViewModels\SamplePrism.Presentation.ViewModels.csproj">
-      <Project>{04ED7BE0-8768-4A8D-B1ED-C92CB60789EF}</Project>
-      <Name>SamplePrism.Presentation.ViewModels</Name>
-    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Services\SamplePrism.Services.csproj">
       <Project>{413B698C-0D7D-4FCD-9F16-AF51AED4E647}</Project>
       <Name>SamplePrism.Services</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\SamplePrism.Modules.BasicReports\SamplePrism.Modules.BasicReports.csproj">
-      <Project>{4F2C080C-FF9C-4604-8DAF-C5732BC17A05}</Project>
-      <Name>SamplePrism.Modules.BasicReports</Name>
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
@@ -10,9 +10,10 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>SamplePrism.Modules.BasicReports</RootNamespace>
     <AssemblyName>SamplePrism.Modules.BasicReports</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
-    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -22,6 +23,7 @@
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <DebugType>pdbonly</DebugType>
@@ -30,6 +32,7 @@
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Microsoft.Practices.Prism">
@@ -105,11 +108,11 @@
       <Name>FlexButton</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Domain\SamplePrism.Domain.csproj">
-      <Project>{2386F6A0-91B2-4D1A-8DBC-92109924AFFE}</Project>
+      <Project>{2386f6a0-91b2-4d1a-8dbc-92109924affe}</Project>
       <Name>SamplePrism.Domain</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Infrastructure.Data\SamplePrism.Infrastructure.Data.csproj">
-      <Project>{2D64F506-D566-4CA5-A19C-BCB5F9A2E7F4}</Project>
+      <Project>{2d64f506-d566-4ca5-a19c-bcb5f9a2e7f4}</Project>
       <Name>SamplePrism.Infrastructure.Data</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Infrastructure\SamplePrism.Infrastructure.csproj">
@@ -117,7 +120,7 @@
       <Name>SamplePrism.Infrastructure</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Localization\SamplePrism.Localization.csproj">
-      <Project>{406B96A6-C886-4149-AD88-A2402EDB2B90}</Project>
+      <Project>{406b96a6-c886-4149-ad88-a2402edb2b90}</Project>
       <Name>SamplePrism.Localization</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Persistance\SamplePrism.Persistance.csproj">
