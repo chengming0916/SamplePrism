@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
@@ -10,8 +10,9 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>SamplePrism.MessagingServerServiceTool</RootNamespace>
     <AssemblyName>SamplePrism.MessagingServerServiceTool</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
-    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
     <FileAlignment>512</FileAlignment>
     <IsWebBootstrapper>false</IsWebBootstrapper>
     <PublishUrl>ver�ffentlichen\</PublishUrl>
@@ -38,6 +39,7 @@
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
     <PlatformTarget>x86</PlatformTarget>
@@ -47,6 +49,7 @@
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup />
   <PropertyGroup>
@@ -103,13 +106,13 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\SamplePrism.Infrastructure\SamplePrism.Infrastructure.csproj">
-      <Project>{B184E8F8-A507-4C3D-B580-184E3776A95C}</Project>
-      <Name>SamplePrism.Infrastructure</Name>
-    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.MessagingServer.WindowsService\SamplePrism.MessagingServer.WindowsService.csproj">
-      <Project>{2f0d5c7a-0972-45a4-841f-043b71f9c87f}</Project>
+      <Project>{2F0D5C7A-0972-45A4-841F-043B71F9C87F}</Project>
       <Name>SamplePrism.MessagingServer.WindowsService</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SamplePrism.MessagingServer\SamplePrism.MessagingServer.csproj">
+      <Project>{e8eb13b7-ceaa-45d4-9b4f-0728d4fb3bf0}</Project>
+      <Name>SamplePrism.MessagingServer</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

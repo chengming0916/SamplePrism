@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -9,9 +9,10 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>SamplePrism.Services.Tests</RootNamespace>
     <AssemblyName>SamplePrism.Services.Tests</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
-    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -21,6 +22,7 @@
     <DefineConstants>DEBUG;TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <DebugType>pdbonly</DebugType>
@@ -29,6 +31,7 @@
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="nunit.framework">
@@ -56,10 +59,6 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Lib\Stateless\Stateless.csproj">
-      <Project>{FFFDB2DE-6D0E-4C1E-B14D-B64057EEAF6D}</Project>
-      <Name>Stateless</Name>
-    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Domain\SamplePrism.Domain.csproj">
       <Project>{2386F6A0-91B2-4D1A-8DBC-92109924AFFE}</Project>
       <Name>SamplePrism.Domain</Name>
@@ -73,11 +72,11 @@
       <Name>SamplePrism.Infrastructure</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Persistance\SamplePrism.Persistance.csproj">
-      <Project>{9aca7797-5c2a-4435-b991-e59462acdaf6}</Project>
+      <Project>{9ACA7797-5C2A-4435-B991-E59462ACDAF6}</Project>
       <Name>SamplePrism.Persistance</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Services\SamplePrism.Services.csproj">
-      <Project>{413B698C-0D7D-4FCD-9F16-AF51AED4E647}</Project>
+      <Project>{413b698c-0d7d-4fcd-9f16-af51aed4e647}</Project>
       <Name>SamplePrism.Services</Name>
     </ProjectReference>
   </ItemGroup>

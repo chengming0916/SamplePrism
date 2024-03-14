@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
@@ -10,12 +10,13 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>SamplePrism.Modules.TicketModule</RootNamespace>
     <AssemblyName>SamplePrism.Modules.TicketModule</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <Utf8Output>true</Utf8Output>
     <ExpressionBlendVersion>4.0.20525.0</ExpressionBlendVersion>
     <CodeContractsAssemblyMode>0</CodeContractsAssemblyMode>
-    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugSymbols>true</DebugSymbols>
@@ -48,6 +49,7 @@
     <CodeContractsCacheAnalysisResults>False</CodeContractsCacheAnalysisResults>
     <CodeContractsRuntimeCheckingLevel>Full</CodeContractsRuntimeCheckingLevel>
     <CodeContractsReferenceAssembly>%28none%29</CodeContractsReferenceAssembly>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <DebugType>pdbonly</DebugType>
@@ -56,6 +58,7 @@
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="FluentValidation, Version=3.4.0.0, Culture=neutral, processorArchitecture=MSIL">
@@ -213,7 +216,7 @@
       <Name>SamplePrism.Infrastructure</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Localization\SamplePrism.Localization.csproj">
-      <Project>{406B96A6-C886-4149-AD88-A2402EDB2B90}</Project>
+      <Project>{406b96a6-c886-4149-ad88-a2402edb2b90}</Project>
       <Name>SamplePrism.Localization</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Persistance\SamplePrism.Persistance.csproj">
@@ -233,7 +236,7 @@
       <Name>SamplePrism.Presentation.Services</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Presentation.ViewModels\SamplePrism.Presentation.ViewModels.csproj">
-      <Project>{04ed7be0-8768-4a8d-b1ed-c92cb60789ef}</Project>
+      <Project>{04ED7BE0-8768-4A8D-B1ED-C92CB60789EF}</Project>
       <Name>SamplePrism.Presentation.ViewModels</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Services\SamplePrism.Services.csproj">
