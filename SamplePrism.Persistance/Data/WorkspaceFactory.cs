@@ -5,9 +5,6 @@ using System.Data.Entity.Infrastructure;
 using System.Globalization;
 using System.IO;
 using System.Linq;
-using FluentMigrator.Runner;
-using FluentMigrator.Runner.Announcers;
-using FluentMigrator.Runner.Initialization;
 using SamplePrism.Infrastructure.Data;
 using SamplePrism.Infrastructure.Data.SQL;
 using SamplePrism.Infrastructure.Data.Text;
@@ -42,10 +39,6 @@ namespace SamplePrism.Persistance.Data
                     _connectionString = string.Format("data source={0}\\{1}", LocalSettings.DocumentPath, _connectionString);
 
                 Database.DefaultConnectionFactory = new SqlCeConnectionFactory("System.Data.SqlServerCe.4.0", "", _connectionString);
-            }
-            else if (_connectionString.EndsWith(".txt"))
-            {
-                _textFileWorkspace = GetTextFileWorkspace();
             }
             else if (!string.IsNullOrEmpty(_connectionString))
             {
@@ -88,13 +81,6 @@ namespace SamplePrism.Persistance.Data
                 ? _connectionString
                 : string.Format("{0}\\{1}.txt", LocalSettings.DocumentPath, LocalSettings.AppName);
         }
-
-        public static void SetDefaultConnectionString(string cTestdataTxt)
-        {
-            _connectionString = cTestdataTxt;
-            if (string.IsNullOrEmpty(_connectionString) || _connectionString.EndsWith(".txt"))
-                _textFileWorkspace = GetTextFileWorkspace();
-        }
     }
 
     public class Initializer : IDatabaseInitializer<DataContext>
@@ -115,7 +101,7 @@ namespace SamplePrism.Persistance.Data
             //#else
             else
             {
-                Migrate(context);
+                //Migrate(context);
             }
             //#endif
             var version = context.ObjContext().ExecuteStoreQuery<long>("select top(1) Version from VersionInfo order by version desc").FirstOrDefault();
@@ -139,30 +125,6 @@ namespace SamplePrism.Persistance.Data
             {
                 context.ObjContext().ExecuteStoreCommand("Insert into VersionInfo (Version) Values (" + (i + 1) + ")");
             }
-        }
-
-        private static void Migrate(CommonDbContext context)
-        {
-            if (!File.Exists(LocalSettings.UserPath + "\\migrate.txt")) return;
-
-            var preVersion = context.ObjContext().ExecuteStoreQuery<long>("select top(1) Version from VersionInfo order by version desc").FirstOrDefault();
-            var db = context.Database.Connection.ConnectionString.Contains(".sdf") ? "sqlserverce" : "sqlserver";
-            if (preVersion < 18 && db == "sqlserverce") ApplyV16Fix(context);
-
-            IAnnouncer announcer = new TextWriterAnnouncer(Console.Out);
-
-            IRunnerContext migrationContext =
-                new RunnerContext(announcer)
-                {
-                    ApplicationContext = context,
-                    Connection = context.Database.Connection.ConnectionString,
-                    Database = db,
-                    Target = LocalSettings.AppPath + "\\SamplePrism.Persistance.DbMigration.dll"
-                };
-
-            new TaskExecutor(migrationContext).Execute();
-
-            File.Delete(LocalSettings.UserPath + "\\migrate.txt");
         }
 
         private static void ApplyV16Fix(CommonDbContext context)

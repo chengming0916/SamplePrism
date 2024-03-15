@@ -164,6 +164,10 @@
       <Project>{406b96a6-c886-4149-ad88-a2402edb2b90}</Project>
       <Name>SamplePrism.Localization</Name>
     </ProjectReference>
+    <ProjectReference Include="..\SamplePrism.Persistance\SamplePrism.Persistance.csproj">
+      <Project>{19ed8275-b20d-40b3-bcb8-909a4ad87858}</Project>
+      <Name>SamplePrism.Persistance</Name>
+    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Presentation.Common\SamplePrism.Presentation.Common.csproj">
       <Project>{fe1a894e-d55e-4cea-980a-1c678a2453fc}</Project>
       <Name>SamplePrism.Presentation.Common</Name>

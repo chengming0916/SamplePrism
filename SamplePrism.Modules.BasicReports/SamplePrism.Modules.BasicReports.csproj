@@ -124,7 +124,7 @@
       <Name>SamplePrism.Localization</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Persistance\SamplePrism.Persistance.csproj">
-      <Project>{9ACA7797-5C2A-4435-B991-E59462ACDAF6}</Project>
+      <Project>{19ED8275-B20D-40B3-BCB8-909A4AD87858}</Project>
       <Name>SamplePrism.Persistance</Name>
     </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Presentation.Common\SamplePrism.Presentation.Common.csproj">
@@ -140,7 +140,6 @@
       <Name>SamplePrism.Services</Name>
     </ProjectReference>
   </ItemGroup>
-  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
     <PostBuildEvent>IF NOT "$(ConfigurationName)"=="Release" GOTO End

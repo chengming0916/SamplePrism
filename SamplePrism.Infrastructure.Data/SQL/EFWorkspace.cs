@@ -30,7 +30,7 @@ namespace SamplePrism.Infrastructure.Data.SQL
 
         public void MarkUnchanged2(IEntityClass item)
         {
-            _context.Entry(item).State = EntityState.Unchanged;
+            _context.Entry(item).State = System.Data.Entity.EntityState.Unchanged;
         }
 
         public void MarkUnchanged<T>(T item) where T : class, IEntityClass
@@ -72,7 +72,7 @@ namespace SamplePrism.Infrastructure.Data.SQL
             return result.SingleOrDefault();
         }
 
-        public T Last<T>() where T : class,IValueClass
+        public T Last<T>() where T : class, IValueClass
         {
             return _context.Set<T>().OrderByDescending(x => x.Id).Take(1).FirstOrDefault();
         }
@@ -94,7 +94,7 @@ namespace SamplePrism.Infrastructure.Data.SQL
             return includes.Aggregate(_context.Trackable<T>(), (current, include) => current.Include(include)).Where(expression);
         }
 
-        public IEnumerable<T> Query<T>(int limit = 0, bool orderByDesc = false) where T : class,IValueClass
+        public IEnumerable<T> Query<T>(int limit = 0, bool orderByDesc = false) where T : class, IValueClass
         {
             var result = All<T>();
             if (orderByDesc) result = result.OrderByDescending(x => x.Id);
@@ -102,7 +102,7 @@ namespace SamplePrism.Infrastructure.Data.SQL
             return result;
         }
 
-        public IEnumerable<T> Query<T>(Expression<Func<T, bool>> expression, int limit = 0, bool orderByDesc = false) where T : class,IValueClass
+        public IEnumerable<T> Query<T>(Expression<Func<T, bool>> expression, int limit = 0, bool orderByDesc = false) where T : class, IValueClass
         {
             var result = All(expression);
             if (orderByDesc) result = result.OrderByDescending(x => x.Id);

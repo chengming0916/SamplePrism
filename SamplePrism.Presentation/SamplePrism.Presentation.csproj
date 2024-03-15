@@ -292,6 +292,10 @@
       <Project>{19D333D1-D336-41C3-9B1E-55E760E6B026}</Project>
       <Name>SamplePrism.Modules.WorkperiodModule</Name>
     </ProjectReference>
+    <ProjectReference Include="..\SamplePrism.Persistance\SamplePrism.Persistance.csproj">
+      <Project>{9aca7797-5c2a-4435-b991-e59462acdaf6}</Project>
+      <Name>SamplePrism.Persistance</Name>
+    </ProjectReference>
     <ProjectReference Include="..\SamplePrism.Presentation.Common\SamplePrism.Presentation.Common.csproj">
       <Project>{FE1A894E-D55E-4CEA-980A-1C678A2453FC}</Project>
       <Name>SamplePrism.Presentation.Common</Name>

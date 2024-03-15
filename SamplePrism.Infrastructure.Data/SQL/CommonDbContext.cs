@@ -1,7 +1,7 @@
 ﻿using System.Collections;
 using System.Data.Entity;
+using System.Data.Entity.Core.Objects;
 using System.Data.Entity.Infrastructure;
-using System.Data.Objects;
 using System.Linq;
 
 namespace SamplePrism.Infrastructure.Data.SQL
@@ -50,7 +50,7 @@ namespace SamplePrism.Infrastructure.Data.SQL
             ObjContext().Connection.Close();
         }
 
-        public ObjectContext ObjContext()
+        public System.Data.Entity.Core.Objects.ObjectContext ObjContext()
         {
             return ((IObjectContextAdapter)this).ObjectContext;
         }
