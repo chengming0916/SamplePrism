@@ -38,7 +38,7 @@ namespace SamplePrism.Modules.AutomationModule
             {
                 Model.ActionType = value;
                 ParameterValues = CreateParameterValues(value);
-                RaisePropertyChanged(() => IsParameterLabelVisible);
+                RaisePropertyChanged(nameof(IsParameterLabelVisible));
             }
         }
 
@@ -65,7 +65,7 @@ namespace SamplePrism.Modules.AutomationModule
             set
             {
                 _parameterValues = value;
-                RaisePropertyChanged(() => ParameterValues);
+                RaisePropertyChanged(nameof(ParameterValues));
             }
         }
 

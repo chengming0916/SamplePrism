@@ -33,7 +33,7 @@ namespace SamplePrism.Modules.AccountModule.Dashboard
             {
                 Model.AccountTypeId = value.Id;
                 _accountType = null;
-                RaisePropertyChanged(() => AccountType);
+                RaisePropertyChanged(nameof(AccountType));
             }
         }
 
@@ -54,7 +54,7 @@ namespace SamplePrism.Modules.AccountModule.Dashboard
             set
             {
                 Model.ForeignCurrencyId = value != null ? value.Id : 0;
-                RaisePropertyChanged(() => ForeignCurrency);
+                RaisePropertyChanged(nameof(ForeignCurrency));
             }
         }
 

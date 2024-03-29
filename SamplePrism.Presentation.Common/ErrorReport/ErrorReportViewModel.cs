@@ -20,7 +20,7 @@ namespace SamplePrism.Presentation.Common.ErrorReport
             set
             {
                 _dialogResult = value;
-                RaisePropertyChanged(() => DialogResult);
+                RaisePropertyChanged(nameof(DialogResult));
             }
         }
 
@@ -94,7 +94,7 @@ namespace SamplePrism.Presentation.Common.ErrorReport
             {
                 Model.UserExplanation = value;
                 _errorReportAsText = null;
-                RaisePropertyChanged(() => ErrorReportAsText);
+                RaisePropertyChanged(nameof(ErrorReportAsText));
             }
         }
 

@@ -1,5 +1,5 @@
 ﻿using System.ComponentModel.Composition;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Users;
 using SamplePrism.Presentation.Common;
 using SamplePrism.Presentation.Services;
@@ -51,13 +51,13 @@ namespace SamplePrism.Modules.UserModule
         private void UserLoggedIn(User user)
         {
             LoggedInUser = user;
-            RaisePropertyChanged(() => LoggedInUserName);
+            RaisePropertyChanged(nameof(LoggedInUserName));
         }
 
         private void UserLoggedOut(User user)
         {
             LoggedInUser = User.Nobody;
-            RaisePropertyChanged(() => LoggedInUserName);
+            RaisePropertyChanged(nameof(LoggedInUserName));
         }
     }
 }

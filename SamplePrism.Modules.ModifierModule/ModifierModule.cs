@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.MefExtensions.Modularity;
-using Microsoft.Practices.Prism.Regions;
+using Prism.Mef.Modularity;
+using Prism.Regions;
 using SamplePrism.Domain.Models.Automation;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Presentation.Common;

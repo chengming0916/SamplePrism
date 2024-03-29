@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.ComponentModel.Composition;
-using Microsoft.Practices.Prism.Commands;
-using Microsoft.Practices.Prism.Events;
+using Prism.Commands;
+using Prism.Events;
 using SamplePrism.Domain.Models.Users;
 using SamplePrism.Presentation.Common;
 using SamplePrism.Presentation.Services.Common;
@@ -21,8 +21,8 @@ namespace SamplePrism.Modules.BasicReports
             set
             {
                 _activeReport = value;
-                RaisePropertyChanged(()=>ActiveReport);
-                RaisePropertyChanged(()=>IsReportVisible);
+                RaisePropertyChanged(nameof(ActiveReport));
+                RaisePropertyChanged(nameof(IsReportVisible));
             }
         }
 

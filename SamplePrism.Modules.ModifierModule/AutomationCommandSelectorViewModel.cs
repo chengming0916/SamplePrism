@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Localization.Properties;
 using SamplePrism.Presentation.Common;
@@ -64,8 +64,8 @@ namespace SamplePrism.Modules.ModifierModule
         private void UpdateAutomationCommands()
         {
             AutomationCommands = _applicationState.GetAutomationCommands().Where(x => x.DisplayOnCommandSelector && x.CanDisplay(_selectedTicket));
-            RaisePropertyChanged(() => AutomationCommands);
-            RaisePropertyChanged(() => ColumnCount);
+            RaisePropertyChanged(nameof(AutomationCommands));
+            RaisePropertyChanged(nameof(ColumnCount));
         }
     }
 }

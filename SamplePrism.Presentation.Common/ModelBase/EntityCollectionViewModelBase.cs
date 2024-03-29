@@ -6,7 +6,7 @@ using System.ComponentModel.Composition;
 using System.Text;
 using System.Windows;
 using System.Linq;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using Microsoft.Practices.ServiceLocation;
 using SamplePrism.Infrastructure.Data;
 using SamplePrism.Infrastructure.Data.Serializer;
@@ -86,8 +86,8 @@ namespace SamplePrism.Presentation.Common.ModelBase
         {
             Limit = 0;
             _items = null;
-            RaisePropertyChanged(() => Items);
-            RaisePropertyChanged(() => DisplayLimitWarning);
+            RaisePropertyChanged(nameof(Items));
+            RaisePropertyChanged(nameof(DisplayLimitWarning));
         }
 
         private void OnSortItems(TModel obj)
@@ -96,7 +96,7 @@ namespace SamplePrism.Presentation.Common.ModelBase
             InteractionService.UserIntraction.SortItems(list.Cast<IOrderable>(), string.Format(Resources.Sort_f, PluralModelTitle), Resources.ChangeSortOrderHint);
             Workspace.CommitChanges();
             _items = null;
-            RaisePropertyChanged(() => Items);
+            RaisePropertyChanged(nameof(Items));
         }
 
         private static bool CanBatchCreateItems(TModel arg)
@@ -115,7 +115,7 @@ namespace SamplePrism.Presentation.Common.ModelBase
                 foreach (var item in items) Workspace.Add(item);
                 Workspace.CommitChanges();
                 _items = null;
-                RaisePropertyChanged(() => Items);
+                RaisePropertyChanged(nameof(Items));
             }
         }
 
@@ -143,7 +143,7 @@ namespace SamplePrism.Presentation.Common.ModelBase
                 if (_items == null)
                 {
                     _items = GetItemsList();
-                    RaisePropertyChanged(() => DisplayLimitWarning);
+                    RaisePropertyChanged(nameof(DisplayLimitWarning));
                 }
                 return _items;
             }
@@ -160,7 +160,7 @@ namespace SamplePrism.Presentation.Common.ModelBase
         public override void RefreshItems()
         {
             _items = null;
-            RaisePropertyChanged(() => Items);
+            RaisePropertyChanged(nameof(Items));
         }
 
         protected virtual ObservableCollection<TViewModel> GetItemsList()
@@ -199,7 +199,7 @@ namespace SamplePrism.Presentation.Common.ModelBase
             set
             {
                 _selectedItem = value;
-                RaisePropertyChanged(() => SelectedItem);
+                RaisePropertyChanged(nameof(SelectedItem));
             }
         }
 
@@ -364,7 +364,7 @@ namespace SamplePrism.Presentation.Common.ModelBase
         {
             OrderByDescending = !OrderByDescending;
             _items = null;
-            RaisePropertyChanged(() => Items);
+            RaisePropertyChanged(nameof(Items));
         }
 
         public int GetCount()

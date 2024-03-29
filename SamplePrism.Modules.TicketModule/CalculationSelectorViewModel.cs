@@ -61,7 +61,7 @@ namespace SamplePrism.Modules.TicketModule
             }
 
             _calculationTypes = null;
-            RaisePropertyChanged(() => CalculationTypes);
+            RaisePropertyChanged(nameof(CalculationTypes));
         }
 
         public override Type GetViewType()

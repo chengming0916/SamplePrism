@@ -49,7 +49,7 @@ namespace SamplePrism.Modules.InventoryModule
             {
                 _selectedWarehouseConsumption = value;
                 _selectedWarehouseConsumption.Refresh();
-                RaisePropertyChanged(() => SelectedWarehouseConsumption);
+                RaisePropertyChanged(nameof(SelectedWarehouseConsumption));
             }
         }
 

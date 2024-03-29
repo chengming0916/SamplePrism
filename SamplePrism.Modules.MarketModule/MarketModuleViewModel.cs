@@ -13,7 +13,7 @@ namespace SamplePrism.Modules.MarketModule
         public string ActiveUrl
         {
             get { return _activeUrl; }
-            set { _activeUrl = value; RaisePropertyChanged(() => ActiveUrl); }
+            set { _activeUrl = value; RaisePropertyChanged(nameof(ActiveUrl)); }
         }
     }
 }

@@ -31,9 +31,9 @@ namespace SamplePrism.Modules.TicketModule
             {
                 Model.MenuItemGroupCode = value;
                 MenuItemId = 0;
-                RaisePropertyChanged(() => MenuItemGroupCode);
-                RaisePropertyChanged(() => MenuItemGroupCodeLabel);
-                RaisePropertyChanged(() => MenuItems);
+                RaisePropertyChanged(nameof(MenuItemGroupCode));
+                RaisePropertyChanged(nameof(MenuItemGroupCodeLabel));
+                RaisePropertyChanged(nameof(MenuItems));
             }
         }
 
@@ -45,8 +45,8 @@ namespace SamplePrism.Modules.TicketModule
             set
             {
                 Model.MenuItemId = value;
-                RaisePropertyChanged(() => MenuItemId);
-                RaisePropertyChanged(() => MenuItemLabel);
+                RaisePropertyChanged(nameof(MenuItemId));
+                RaisePropertyChanged(nameof(MenuItemLabel));
             }
         }
 

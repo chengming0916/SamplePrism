@@ -1,6 +1,6 @@
 ﻿using System.Windows.Controls;
 using System.ComponentModel.Composition;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 
 namespace SamplePrism.Modules.UserModule
 {

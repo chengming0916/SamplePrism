@@ -51,7 +51,7 @@ namespace SamplePrism.Modules.TicketModule
         {
             _userInteraction.SortItems(Model.TicketTags, string.Format(Resources.Sort_f, Resources.TicketTag), "");
             _ticketTags = null;
-            RaisePropertyChanged(() => TicketTags);
+            RaisePropertyChanged(nameof(TicketTags));
         }
 
         private bool CanSortTicketTags(string arg)

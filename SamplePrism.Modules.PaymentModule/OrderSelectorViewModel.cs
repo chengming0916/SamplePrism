@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Presentation.Common;
 using SamplePrism.Presentation.Services;

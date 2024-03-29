@@ -22,7 +22,7 @@ namespace SamplePrism.Modules.PaymentModule
             set
             {
                 _tenderedAmount = value;
-                RaisePropertyChanged(() => TenderedAmount);
+                RaisePropertyChanged(nameof(TenderedAmount));
             }
         }
 
@@ -35,7 +35,7 @@ namespace SamplePrism.Modules.PaymentModule
                 if (_paymentDueAmount != value)
                 {
                     _paymentDueAmount = value;
-                    RaisePropertyChanged(() => PaymentDueAmount);
+                    RaisePropertyChanged(nameof(PaymentDueAmount));
                     OnPaymentDueChanged();
                 }
             }

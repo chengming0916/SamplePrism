@@ -39,7 +39,7 @@ namespace SamplePrism.Modules.InventoryModule
             _warehouses = null;
             _warehouseButtons = null;
             UpdateSelectedWarehouse(warehouseId);
-            RaisePropertyChanged(() => WarehouseButtons);
+            RaisePropertyChanged(nameof(WarehouseButtons));
         }
 
         private void UpdateSelectedWarehouse(int warehouseId)
@@ -50,9 +50,9 @@ namespace SamplePrism.Modules.InventoryModule
             SelectedWarehouseConsumption = pc.WarehouseConsumptions.Single(x => x.WarehouseId == SelectedWarehouse.Id);
             _periodicConsumptionItems = null;
             _costItems = null;
-            RaisePropertyChanged(() => PeriodicConsumptionItems);
-            RaisePropertyChanged(() => CostItems);
-            RaisePropertyChanged(() => SelectedWarehouse);
+            RaisePropertyChanged(nameof(PeriodicConsumptionItems));
+            RaisePropertyChanged(nameof(CostItems));
+            RaisePropertyChanged(nameof(SelectedWarehouse));
         }
 
         private IEnumerable<Warehouse> _warehouses;
@@ -117,7 +117,7 @@ namespace SamplePrism.Modules.InventoryModule
 
         public void Refresh()
         {
-            RaisePropertyChanged(() => ButtonColor);
+            RaisePropertyChanged(nameof(ButtonColor));
         }
     }
 }

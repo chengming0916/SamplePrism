@@ -57,7 +57,7 @@ namespace SamplePrism.Modules.TicketModule
         {
             InteractionService.UserIntraction.SortItems(Model.OrderTags, string.Format(Resources.Sort_f, Resources.OrderTag.ToPlural()), "");
             _orderTags = null;
-            RaisePropertyChanged(() => OrderTags);
+            RaisePropertyChanged(nameof(OrderTags));
         }
 
         private void OnDeletePropertyExecuted(string obj)

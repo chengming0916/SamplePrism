@@ -1,7 +1,7 @@
 ﻿using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Localization.Properties;
 using SamplePrism.Presentation.Common;
@@ -52,7 +52,7 @@ namespace SamplePrism.Modules.PosModule
             var tags = _applicationState.GetTicketTagGroups().Where(x => x.AskBeforeCreatingTicket).ToList();
             TicketTagValueViewModels.Clear();
             TicketTagValueViewModels.AddRange(tags.Select(x => new TicketTagValueViewModel(x, selectedTicket)));
-            RaisePropertyChanged(() => RowCount);
+            RaisePropertyChanged(nameof(RowCount));
             OnSelectTicketTagGroup(TicketTagValueViewModels.First().Model);
         }
 

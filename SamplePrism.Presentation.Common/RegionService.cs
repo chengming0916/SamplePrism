@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using Microsoft.Practices.Prism.Regions;
+using Prism.Regions;
 using SamplePrism.Presentation.Services.Common;
 
 namespace SamplePrism.Presentation.Common

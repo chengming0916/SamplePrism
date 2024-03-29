@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Tasks;
 using SamplePrism.Infrastructure.Messaging;
 using SamplePrism.Presentation.Common;
@@ -38,8 +38,8 @@ namespace SamplePrism.Modules.TaskModule.Widgets.TaskEditor
             {
                 Model.SetCompleted(value);
                 Persist();
-                RaisePropertyChanged(() => IsCompleted);
-                RaisePropertyChanged(() => IsCompletedCaption);
+                RaisePropertyChanged(nameof(IsCompleted));
+                RaisePropertyChanged(nameof(IsCompletedCaption));
             }
         }
         public string Content { get { return Model.Content ?? ""; } set { Model.Content = value; Persist(); } }

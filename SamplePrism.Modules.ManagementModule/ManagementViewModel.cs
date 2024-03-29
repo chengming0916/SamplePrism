@@ -46,7 +46,7 @@ namespace SamplePrism.Modules.ManagementModule
 
         public void Refresh()
         {
-            RaisePropertyChanged(() => CategoryView);
+            RaisePropertyChanged(nameof(CategoryView));
         }
     }
 }

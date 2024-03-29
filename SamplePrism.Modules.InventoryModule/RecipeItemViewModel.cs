@@ -37,8 +37,8 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 UpdateInventoryItem(value);
-                RaisePropertyChanged(() => Name);
-                RaisePropertyChanged(() => UnitName);
+                RaisePropertyChanged(nameof(Name));
+                RaisePropertyChanged(nameof(UnitName));
             }
         }
 
@@ -56,7 +56,7 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 Model.Quantity = value;
-                RaisePropertyChanged(() => Quantity);
+                RaisePropertyChanged(nameof(Quantity));
             }
         }
 

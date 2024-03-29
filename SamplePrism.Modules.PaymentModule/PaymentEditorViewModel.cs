@@ -156,7 +156,7 @@ namespace SamplePrism.Modules.PaymentModule
                 if (paymentDueAmount <= paidAmount)
                     _orderSelectorViewModel.PersistSelectedItems();
                 _numberPadViewModel.ResetValues();
-                RaisePropertyChanged(() => SelectedTicketTitle);
+                RaisePropertyChanged(nameof(SelectedTicketTitle));
             }
         }
 
@@ -179,7 +179,7 @@ namespace SamplePrism.Modules.PaymentModule
             _commandButtonsViewModel.Update();
             _foreignCurrencyButtonsViewModel.UpdateCurrencyButtons();
 
-            RaisePropertyChanged(() => SelectedTicketTitle);
+            RaisePropertyChanged(nameof(SelectedTicketTitle));
         }
     }
 }

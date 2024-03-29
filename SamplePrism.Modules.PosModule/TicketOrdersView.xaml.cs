@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.Composition;
 using System.Linq;
 using System.Windows.Controls;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Presentation.Services.Common;
 

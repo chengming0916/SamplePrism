@@ -23,7 +23,7 @@ namespace SamplePrism.Modules.PaymentModule
         public void Update(ForeignCurrency foreignCurrency)
         {
             PaymentButtonGroup.Update(_applicationState.GetPaymentScreenPaymentTypes(), foreignCurrency);
-            RaisePropertyChanged(() => PaymentButtonGroup);
+            RaisePropertyChanged(nameof(PaymentButtonGroup));
         }
 
         public void SetButtonCommands(ICaptionCommand makePaymentCommand, ICaptionCommand settleCommand, ICaptionCommand closeCommand)

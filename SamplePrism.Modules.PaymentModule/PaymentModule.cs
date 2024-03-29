@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.Composition;
-using Microsoft.Practices.Prism.MefExtensions.Modularity;
-using Microsoft.Practices.Prism.Regions;
+using Prism.Mef.Modularity;
+using Prism.Regions;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Presentation.Common;
 using SamplePrism.Presentation.Services.Common;

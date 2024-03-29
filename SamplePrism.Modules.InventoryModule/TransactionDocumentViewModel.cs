@@ -61,7 +61,7 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 _selectedTransactionItem = value;
-                RaisePropertyChanged(() => SelectedTransactionItem);
+                RaisePropertyChanged(nameof(SelectedTransactionItem));
             }
         }
 
@@ -99,7 +99,7 @@ namespace SamplePrism.Modules.InventoryModule
             var tiv = new TransactionViewModel(ti, Workspace, _inventoryService, _cacheService);
             TransactionItems.Add(tiv);
             SelectedTransactionItem = tiv;
-            RaisePropertyChanged(() => TransactionItems);
+            RaisePropertyChanged(nameof(TransactionItems));
             OnRowInserted();
         }
 

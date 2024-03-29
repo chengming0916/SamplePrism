@@ -49,7 +49,7 @@ namespace SamplePrism.Modules.TaskModule
                 Workspace.Delete(SelectedCustomField.Model);
             Model.TaskCustomFields.Remove(SelectedCustomField.Model);
             _taskCustomFields = null;
-            RaisePropertyChanged(() => TaskCustomFields);
+            RaisePropertyChanged(nameof(TaskCustomFields));
         }
 
         private bool CanDeleteCustomField(string arg)
@@ -62,7 +62,7 @@ namespace SamplePrism.Modules.TaskModule
             var cf = new TaskCustomField();
             Model.TaskCustomFields.Add(cf);
             _taskCustomFields = null;
-            RaisePropertyChanged(() => TaskCustomFields);
+            RaisePropertyChanged(nameof(TaskCustomFields));
         }
     }
 

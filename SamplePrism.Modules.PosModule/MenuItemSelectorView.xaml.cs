@@ -2,7 +2,7 @@
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using SamplePrism.Presentation.Services.Common;
 
 namespace SamplePrism.Modules.PosModule

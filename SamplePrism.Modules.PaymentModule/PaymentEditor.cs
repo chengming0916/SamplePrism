@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Localization.Properties;
 using SamplePrism.Presentation.Common.Services;

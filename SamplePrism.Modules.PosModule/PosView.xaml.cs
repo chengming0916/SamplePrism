@@ -1,7 +1,7 @@
 ﻿using System.Windows;
 using System.Windows.Controls;
 using System.ComponentModel.Composition;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using SamplePrism.Presentation.Common;
 using SamplePrism.Presentation.Services.Common;
 

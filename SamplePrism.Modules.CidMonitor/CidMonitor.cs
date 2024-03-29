@@ -1,4 +1,4 @@
-﻿using Microsoft.Practices.Prism.MefExtensions.Modularity;
+﻿using Prism.Mef.Modularity;
 using SamplePrism.Presentation.Common;
 
 namespace SamplePrism.Modules.CidMonitor

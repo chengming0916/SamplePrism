@@ -3,7 +3,7 @@ using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Diagnostics;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Menus;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Localization.Properties;
@@ -64,8 +64,8 @@ namespace SamplePrism.Modules.ModifierModule
             set
             {
                 _removeMode = value;
-                RaisePropertyChanged(() => RemoveMode);
-                RaisePropertyChanged(() => RemoveModeButtonColor);
+                RaisePropertyChanged(nameof(RemoveMode));
+                RaisePropertyChanged(nameof(RemoveModeButtonColor));
             }
         }
 
@@ -177,10 +177,10 @@ namespace SamplePrism.Modules.ModifierModule
         {
             SelectedTicket = ticket;
             _automationCommandSelectorViewModel.SelectedTicket = ticket;
-            RaisePropertyChanged(() => SelectedTicket);
-            RaisePropertyChanged(() => SelectedOrder);
-            RaisePropertyChanged(() => IsPortionsVisible);
-            RaisePropertyChanged(() => AutomationCommandSelectorViewModel);
+            RaisePropertyChanged(nameof(SelectedTicket));
+            RaisePropertyChanged(nameof(SelectedOrder));
+            RaisePropertyChanged(nameof(IsPortionsVisible)  );
+            RaisePropertyChanged(nameof(AutomationCommandSelectorViewModel));
         }
 
         public bool ShouldDisplay(Ticket value, IEnumerable<Order> selectedOrders)
@@ -200,7 +200,7 @@ namespace SamplePrism.Modules.ModifierModule
                     SelectedItemPortions.AddRange(portions);
                 }
 
-                RaisePropertyChanged(() => IsPortionsVisible);
+                RaisePropertyChanged(nameof(IsPortionsVisible));
 
                 var orderTagGroups = _applicationState.GetOrderTagGroups(SelectedOrder.MenuItemId).Where(x => !x.Hidden).ToList();
 

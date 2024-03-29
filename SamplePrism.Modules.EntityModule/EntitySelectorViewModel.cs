@@ -3,7 +3,7 @@ using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
 using System.Windows;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Entities;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Infrastructure.Messaging;
@@ -137,10 +137,10 @@ namespace SamplePrism.Modules.EntityModule
 
             UpdateEntityButtons(entityData);
 
-            RaisePropertyChanged(() => EntityScreenItems);
-            RaisePropertyChanged(() => SelectedEntityScreen);
-            RaisePropertyChanged(() => IsPageNavigatorVisible);
-            RaisePropertyChanged(() => ScreenVerticalAlignment);
+            RaisePropertyChanged(nameof(EntityScreenItems));
+            RaisePropertyChanged(nameof(SelectedEntityScreen));
+            RaisePropertyChanged(nameof(IsPageNavigatorVisible));
+            RaisePropertyChanged(nameof(ScreenVerticalAlignment));
         }
 
         private List<EntityScreenItem> GetEntityScreenItems(EntityScreen entityScreen, string stateFilter)

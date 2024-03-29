@@ -105,7 +105,7 @@ namespace SamplePrism.Modules.PaymentModule
                 var pm = _tenderedValueViewModel.GetPaymentDueValue() / commandButtonViewModel.Parameter.ExchangeRate;
                 commandButtonViewModel.Caption = string.Format(format, pm);
             }
-            RaisePropertyChanged(() => ForeignCurrencyButtons);
+            RaisePropertyChanged(nameof(ForeignCurrencyButtons));
         }
 
         public void UpdatePaymentAmount(decimal value)

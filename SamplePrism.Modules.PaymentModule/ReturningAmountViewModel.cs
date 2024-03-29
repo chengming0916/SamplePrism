@@ -29,7 +29,7 @@ namespace SamplePrism.Modules.PaymentModule
         public string ReturningAmount
         {
             get { return _returningAmount; }
-            set { _returningAmount = value; RaisePropertyChanged(() => ReturningAmount); }
+            set { _returningAmount = value; RaisePropertyChanged(nameof(ReturningAmount)); }
         }
 
         public decimal GetReturningAmount(decimal tenderedAmount, decimal paymentDueAmount, ChangePaymentType changeTemplate)

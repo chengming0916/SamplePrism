@@ -48,7 +48,7 @@ namespace SamplePrism.Modules.TicketModule
                 Model.AccountTransactionType = value;
                 Account = null;
                 _accounts = null;
-                RaisePropertyChanged(() => Accounts);
+                RaisePropertyChanged(nameof(Accounts));
             }
         }
 
@@ -58,7 +58,7 @@ namespace SamplePrism.Modules.TicketModule
             set
             {
                 Model.Account = value;
-                RaisePropertyChanged(() => Account);
+                RaisePropertyChanged(nameof(Account));
             }
         }
 

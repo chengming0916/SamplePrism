@@ -60,21 +60,21 @@ namespace SamplePrism.Modules.WorkperiodModule
         public int OpenTicketCount
         {
             get { return _openTicketCount; }
-            set { _openTicketCount = value; RaisePropertyChanged(() => OpenTicketCount); }
+            set { _openTicketCount = value; RaisePropertyChanged(nameof(OpenTicketCount)); }
         }
 
         private string _openTicketLabel;
         public string OpenTicketLabel
         {
             get { return _openTicketLabel; }
-            set { _openTicketLabel = value; RaisePropertyChanged(() => OpenTicketLabel); }
+            set { _openTicketLabel = value; RaisePropertyChanged(nameof(OpenTicketLabel)); }
         }
 
         private int _activeScreen;
         public int ActiveScreen
         {
             get { return _activeScreen; }
-            set { _activeScreen = value; RaisePropertyChanged(() => ActiveScreen); }
+            set { _activeScreen = value; RaisePropertyChanged(nameof(ActiveScreen)); }
         }
 
         public string StartDescription { get; set; }
@@ -176,9 +176,9 @@ namespace SamplePrism.Modules.WorkperiodModule
             }
             else OpenTicketLabel = "";
 
-            RaisePropertyChanged(() => WorkPeriods);
-            RaisePropertyChanged(() => LastEndOfDayLabel);
-            RaisePropertyChanged(() => WorkPeriods);
+            RaisePropertyChanged(nameof(WorkPeriods));
+            RaisePropertyChanged(nameof(LastEndOfDayLabel));
+            RaisePropertyChanged(nameof(WorkPeriods));
 
             StartDescription = "";
             EndDescription = "";

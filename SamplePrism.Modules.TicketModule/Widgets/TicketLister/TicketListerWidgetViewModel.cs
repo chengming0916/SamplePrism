@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Entities;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Infrastructure.Helpers;
@@ -235,7 +235,7 @@ namespace SamplePrism.Modules.TicketModule.Widgets.TicketLister
                 worker.RunWorkerCompleted += (sender, eventArgs) =>
                 {
                     IsRefreshing = false;
-                    RaisePropertyChanged(() => TicketList);
+                    RaisePropertyChanged(nameof(TicketList));
                 };
 
                 worker.RunWorkerAsync();
@@ -252,8 +252,8 @@ namespace SamplePrism.Modules.TicketModule.Widgets.TicketLister
             set
             {
                 _isSelected = value;
-                RaisePropertyChanged(() => BackgroundValue);
-                RaisePropertyChanged(() => ForegroundValue);
+                RaisePropertyChanged(nameof(BackgroundValue));
+                RaisePropertyChanged(nameof(ForegroundValue));
             }
         }
 

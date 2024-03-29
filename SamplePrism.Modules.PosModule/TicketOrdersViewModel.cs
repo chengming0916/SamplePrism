@@ -65,7 +65,7 @@ namespace SamplePrism.Modules.PosModule
                 _selectedTicket = value;
                 _orders.Clear();
                 _orders.AddRange(_selectedTicket.Orders.Select(x => new OrderViewModel(x, _cacheService, _applicationState)).OrderBy(x => x.Model.CreatedDateTime.Ticks).ThenBy(x => x.OrderNumber).ThenBy(x => x.OrderKey).ThenBy(x => x.Model.Id));
-                RaisePropertyChanged(() => SelectedTicket);
+                RaisePropertyChanged(nameof(SelectedTicket));
                 Refresh();
             }
         }
@@ -95,7 +95,7 @@ namespace SamplePrism.Modules.PosModule
 
         public void Refresh()
         {
-            RaisePropertyChanged(() => TicketBackground);
+            RaisePropertyChanged(nameof(TicketBackground));
         }
 
         public void RefreshSelectedOrders()

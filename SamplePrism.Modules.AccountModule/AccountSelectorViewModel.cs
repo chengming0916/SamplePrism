@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using SamplePrism.Domain.Models;
 using SamplePrism.Domain.Models.Accounts;
 using SamplePrism.Localization.Properties;
@@ -166,9 +166,9 @@ namespace SamplePrism.Modules.AccountModule
             _accounts.Clear();
             _accounts.AddRange(_accountService.GetAccountScreenRows(accountScreen, _applicationState.CurrentWorkPeriod));
 
-            RaisePropertyChanged(() => BatchDocumentButtons);
-            RaisePropertyChanged(() => AccountButtons);
-            RaisePropertyChanged(() => AutomationCommands);
+            RaisePropertyChanged(nameof(BatchDocumentButtons));
+            RaisePropertyChanged(nameof(AccountButtons));
+            RaisePropertyChanged(nameof(AutomationCommands));
 
             OnRefreshed();
         }

@@ -74,7 +74,7 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 Model.SourceWarehouseId = value != null ? value.Id : 0;
-                RaisePropertyChanged(() => SourceWarehouse);
+                RaisePropertyChanged(nameof(SourceWarehouse));
             }
         }
 
@@ -84,7 +84,7 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 Model.TargetWarehouseId = value != null ? value.Id : 0;
-                RaisePropertyChanged(() => TargetWarehouse);
+                RaisePropertyChanged(nameof(TargetWarehouse));
             }
         }
 
@@ -112,9 +112,9 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 UpdateInventoryItem(value);
-                RaisePropertyChanged(() => Name);
-                RaisePropertyChanged(() => UnitName);
-                RaisePropertyChanged(() => UnitNames);
+                RaisePropertyChanged(nameof(Name));
+                RaisePropertyChanged(nameof(UnitName));
+                RaisePropertyChanged(nameof(UnitNames));
             }
         }
 
@@ -125,7 +125,7 @@ namespace SamplePrism.Modules.InventoryModule
             {
                 Model.Unit = value;
                 Model.Multiplier = value == InventoryItem.TransactionUnit ? InventoryItem.TransactionUnitMultiplier : 1;
-                RaisePropertyChanged(() => UnitName);
+                RaisePropertyChanged(nameof(UnitName));
             }
         }
 
@@ -156,8 +156,8 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 Model.Quantity = value;
-                RaisePropertyChanged(() => Quantity);
-                RaisePropertyChanged(() => TotalPrice);
+                RaisePropertyChanged(nameof(Quantity));
+                RaisePropertyChanged(nameof(TotalPrice));
             }
         }
 
@@ -167,8 +167,8 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 Model.Price = value;
-                RaisePropertyChanged(() => Price);
-                RaisePropertyChanged(() => TotalPrice);
+                RaisePropertyChanged(nameof(Price));
+                RaisePropertyChanged(nameof(TotalPrice));
             }
         }
 
@@ -178,8 +178,8 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 Model.Price = (value / Model.Quantity);
-                RaisePropertyChanged(() => Price);
-                RaisePropertyChanged(() => TotalPrice);
+                RaisePropertyChanged(nameof(Price));
+                RaisePropertyChanged(nameof(TotalPrice));
             }
         }
 

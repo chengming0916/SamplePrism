@@ -1,4 +1,4 @@
-﻿using Microsoft.Practices.Prism.Commands;
+﻿using Prism.Commands;
 using SamplePrism.Domain.Models.Accounts;
 using SamplePrism.Presentation.Common;
 using SamplePrism.Presentation.Services.Common;

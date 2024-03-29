@@ -1,6 +1,6 @@
 using System;
 using System.Collections.Generic;
-using Microsoft.Practices.Prism.Modularity;
+using Prism.Modularity;
 using Microsoft.Practices.ServiceLocation;
 using SamplePrism.Presentation.Common.Commands;
 using SamplePrism.Presentation.Common.ModelBase;

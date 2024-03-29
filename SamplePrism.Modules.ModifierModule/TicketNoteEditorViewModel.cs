@@ -17,7 +17,7 @@ namespace SamplePrism.Modules.ModifierModule
             set
             {
                 _selectedTicket = value;
-                RaisePropertyChanged(() => SelectedTicket);
+                RaisePropertyChanged(nameof(SelectedTicket));
             }
         }
 

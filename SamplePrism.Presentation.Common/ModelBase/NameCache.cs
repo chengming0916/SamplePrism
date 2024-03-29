@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using SamplePrism.Infrastructure.Data;
 using SamplePrism.Persistance.Data;
 using SamplePrism.Presentation.Services.Common;

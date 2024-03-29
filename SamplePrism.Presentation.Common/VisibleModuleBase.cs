@@ -1,4 +1,4 @@
-﻿using Microsoft.Practices.Prism.Regions;
+﻿using Prism.Regions;
 using Microsoft.Practices.ServiceLocation;
 using SamplePrism.Presentation.Common.Commands;
 using SamplePrism.Presentation.Services;

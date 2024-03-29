@@ -5,7 +5,7 @@
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
              xmlns:FxButton="clr-namespace:FlexButton;assembly=FlexButton" 
              xmlns:Common="clr-namespace:SamplePrism.Presentation.Common;assembly=SamplePrism.Presentation.Common" 
-             xmlns:cal="clr-namespace:Microsoft.Practices.Prism.Regions;assembly=Microsoft.Practices.Prism" 
+             xmlns:cal="http://prismlibrary.com/" 
              mc:Ignorable="d" 
              d:DesignHeight="300" d:DesignWidth="300">
     <Grid>

@@ -61,9 +61,9 @@ namespace SamplePrism.Modules.AccountModule
             {
                 if (Equals(value, _selectedDocumentType)) return;
                 _selectedDocumentType = value;
-                RaisePropertyChanged(() => SelectedDocumentType);
-                RaisePropertyChanged(() => Title);
-                RaisePropertyChanged(() => IsPrintButtonVisible);
+                RaisePropertyChanged(nameof(SelectedDocumentType));
+                RaisePropertyChanged(nameof(Title));
+                RaisePropertyChanged(nameof(IsPrintButtonVisible));
             }
         }
 

@@ -13,7 +13,8 @@ namespace SamplePrism.Modules.BasicReports.Reports.CSVBuilder
 {
     class CsvBuilderViewModel : ReportViewModelBase
     {
-        public CsvBuilderViewModel(IUserService userService, IApplicationState applicationState, ILogService logService, ISettingService settingService)
+        public CsvBuilderViewModel(IUserService userService, IApplicationState applicationState,
+            ILogService logService, ISettingService settingService)
             : base(userService, applicationState, logService, settingService)
         {
         }
@@ -57,25 +58,25 @@ namespace SamplePrism.Modules.BasicReports.Reports.CSVBuilder
             var lines = ReportContext.Tickets.SelectMany(x => x.Orders, (t, ti) => new { Ticket = t, Order = ti });
             var data = lines.Select(x =>
                 new
-                    {
-                        DateTime = x.Order.CreatedDateTime,
-                        Date = x.Order.CreatedDateTime.ToShortDateString(),
-                        Time = x.Order.CreatedDateTime.ToShortTimeString(),
-                        x.Ticket.TicketNumber,
-                        UserName = x.Order.CreatingUserName,
-                        //TargetAccount = x.Ticket.TargetAccountName,
-                        x.Order.OrderNumber,
-                        x.Order.CalculatePrice,
-                        DecreaseFromInventory = x.Order.DecreaseInventory,
-                        Name = x.Order.MenuItemName,
-                        Portion = x.Order.PortionName,
-                        x.Order.Quantity,
-                        Price = x.Order.GetPrice(),
-                        Value = x.Order.GetValue(),
-                        //Discount = x.Ticket.GetPlainSum() > 0 ? x.Ticket.GetDiscountTotal() / x.Ticket.GetPlainSum() : 0,
-                        //Rounding = x.Ticket.GetRoundingTotal(),
-                        Total = MenuGroupBuilder.CalculateOrderTotal(x.Ticket, x.Order),
-                    }
+                {
+                    DateTime = x.Order.CreatedDateTime,
+                    Date = x.Order.CreatedDateTime.ToShortDateString(),
+                    Time = x.Order.CreatedDateTime.ToShortTimeString(),
+                    x.Ticket.TicketNumber,
+                    UserName = x.Order.CreatingUserName,
+                    //TargetAccount = x.Ticket.TargetAccountName,
+                    x.Order.OrderNumber,
+                    x.Order.CalculatePrice,
+                    DecreaseFromInventory = x.Order.DecreaseInventory,
+                    Name = x.Order.MenuItemName,
+                    Portion = x.Order.PortionName,
+                    x.Order.Quantity,
+                    Price = x.Order.GetPrice(),
+                    Value = x.Order.GetValue(),
+                    //Discount = x.Ticket.GetPlainSum() > 0 ? x.Ticket.GetDiscountTotal() / x.Ticket.GetPlainSum() : 0,
+                    //Rounding = x.Ticket.GetRoundingTotal(),
+                    Total = MenuGroupBuilder.CalculateOrderTotal(x.Ticket, x.Order),
+                }
                 );
             var csv = data.AsCsv();
             File.WriteAllText(fileName, csv);

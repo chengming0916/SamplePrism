@@ -1,9 +1,9 @@
 ﻿using System.Collections.Generic;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
-using Microsoft.Practices.Prism.Events;
-using Microsoft.Practices.Prism.Regions;
+using Prism.Commands;
+using Prism.Events;
+using Prism.Regions;
 using SamplePrism.Domain.Models.Entities;
 using SamplePrism.Presentation.Common;
 using SamplePrism.Presentation.Services;
@@ -55,7 +55,7 @@ namespace SamplePrism.Modules.EntityModule
                 {
                     _entityScreens = null;
                     _entitySwitcherButtons = null;
-                    RaisePropertyChanged(() => EntitySwitcherButtons);
+                    RaisePropertyChanged(nameof(EntitySwitcherButtons));
                 }
             });
 
@@ -145,7 +145,7 @@ namespace SamplePrism.Modules.EntityModule
                     ActivateDashboard(entityScreen);
                 else ActivateButtonSelector(entityScreen);
             }
-            RaisePropertyChanged(() => EntitySwitcherButtons);
+            RaisePropertyChanged(nameof(EntitySwitcherButtons));
             EntitySwitcherButtons.ForEach(x => x.Refresh());
         }
 

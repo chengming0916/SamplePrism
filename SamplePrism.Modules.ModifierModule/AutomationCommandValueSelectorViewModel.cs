@@ -1,7 +1,7 @@
 ﻿using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Automation;
 using SamplePrism.Localization.Properties;
 using SamplePrism.Presentation.Common;
@@ -35,7 +35,7 @@ namespace SamplePrism.Modules.ModifierModule
                     OnAutomationCommandValueSelected(CommandValues.ElementAt(0));
                     return;
                 }
-                RaisePropertyChanged(() => ColumnCount);
+                RaisePropertyChanged(nameof(ColumnCount));
             }
         }
 
@@ -65,7 +65,7 @@ namespace SamplePrism.Modules.ModifierModule
         private void SetSelectedAutomationCommand(AutomationCommand command)
         {
             SelectedAutomationCommand = command;
-            RaisePropertyChanged(() => SelectedAutomationCommand);
+            RaisePropertyChanged(nameof(SelectedAutomationCommand));
         }
     }
 }

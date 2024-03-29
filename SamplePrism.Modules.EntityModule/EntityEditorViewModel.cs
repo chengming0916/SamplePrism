@@ -104,8 +104,8 @@ namespace SamplePrism.Modules.EntityModule
                 var entityType = _cacheService.GetEntityTypeById(obj.Value.SelectedItem.EntityTypeId);
                 SelectedEntity = new EntitySearchResultViewModel(obj.Value.SelectedItem, entityType);
                 CustomDataViewModel = new EntityCustomDataViewModel(obj.Value.SelectedItem, entityType);
-                RaisePropertyChanged(() => CustomDataViewModel);
-                RaisePropertyChanged(() => IsEntitySelectorVisible);
+                RaisePropertyChanged(nameof(CustomDataViewModel));
+                RaisePropertyChanged(nameof(IsEntitySelectorVisible));
             }
         }
 
@@ -124,8 +124,8 @@ namespace SamplePrism.Modules.EntityModule
             {
                 _selectedEntity = value;
                 SelectedEntity.AccountCustomDataViewModel.UpdateNewEntityQueryFields();
-                RaisePropertyChanged(() => SelectedEntity);
-                RaisePropertyChanged(() => SelectEntityCommandCaption);
+                RaisePropertyChanged(nameof(SelectedEntity));
+                RaisePropertyChanged(nameof(SelectEntityCommandCaption));
             }
         }
 

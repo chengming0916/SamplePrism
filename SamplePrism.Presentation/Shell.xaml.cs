@@ -10,7 +10,7 @@ using System.Windows.Interop;
 using System.Windows.Markup;
 using System.Windows.Media;
 using System.Windows.Threading;
-using Microsoft.Practices.Prism.Events;
+using Prism.Events;
 using SamplePrism.Domain.Models.Users;
 using SamplePrism.Infrastructure.Settings;
 using SamplePrism.Presentation.Common;

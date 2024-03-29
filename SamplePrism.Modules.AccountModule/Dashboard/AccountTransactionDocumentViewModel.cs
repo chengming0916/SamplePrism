@@ -55,7 +55,7 @@ namespace SamplePrism.Modules.AccountModule.Dashboard
         public AccountTransactionViewModel SelectedTransaction
         {
             get { return _selectedTransaction; }
-            set { _selectedTransaction = value; RaisePropertyChanged(() => SelectedTransaction); }
+            set { _selectedTransaction = value; RaisePropertyChanged(nameof(SelectedTransaction)); }
         }
 
         private ObservableCollection<AccountTransactionViewModel> _accountTransactions;

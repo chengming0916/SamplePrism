@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel.Composition;
 using System.Linq;
 using System.Text;
-using Microsoft.Practices.Prism.MefExtensions.Modularity;
+using Prism.Mef.Modularity;
 using SamplePrism.Presentation.Common.Widgets;
 
 namespace SamplePrism.Presentation.Common

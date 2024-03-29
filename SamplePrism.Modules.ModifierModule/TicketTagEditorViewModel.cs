@@ -4,7 +4,7 @@ using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
 using System.Windows.Input;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Infrastructure.Helpers;
 using SamplePrism.Localization.Properties;
@@ -45,7 +45,7 @@ namespace SamplePrism.Modules.ModifierModule
             set
             {
                 _selectedTicket = value;
-                RaisePropertyChanged(() => SelectedTicket);
+                RaisePropertyChanged(nameof(SelectedTicket));
                 SelectedTicketTagData = null;
                 TicketTags.Clear();
             }
@@ -65,7 +65,7 @@ namespace SamplePrism.Modules.ModifierModule
             set
             {
                 _freeTag = value;
-                RaisePropertyChanged(() => FreeTag);
+                RaisePropertyChanged(nameof(FreeTag));
             }
         }
 
@@ -157,9 +157,9 @@ namespace SamplePrism.Modules.ModifierModule
                 return true;
             }
 
-            RaisePropertyChanged(() => TagColumnCount);
-            RaisePropertyChanged(() => IsFreeTagEditorVisible);
-            RaisePropertyChanged(() => FilteredTextBoxType);
+            RaisePropertyChanged(nameof(TagColumnCount));
+            RaisePropertyChanged(nameof(IsFreeTagEditorVisible));
+            RaisePropertyChanged(nameof(FilteredTextBoxType));
             return false;
         }
     }

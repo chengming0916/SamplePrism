@@ -1,7 +1,7 @@
 ﻿using System;
 using System.ComponentModel;
 using System.Windows.Input;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Presentation.Common.Annotations;
 
 namespace SamplePrism.Presentation.Common.Commands

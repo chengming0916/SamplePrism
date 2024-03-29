@@ -113,7 +113,7 @@ namespace SamplePrism.Modules.SettingsModule
         public string CallerIdDeviceName
         {
             get { return LocalSettings.CallerIdDeviceName; }
-            set { LocalSettings.CallerIdDeviceName = value; RaisePropertyChanged(() => CanEditDeviceSettings); }
+            set { LocalSettings.CallerIdDeviceName = value; RaisePropertyChanged(nameof(CanEditDeviceSettings)); }
         }
 
         public string WindowScale
@@ -152,7 +152,7 @@ namespace SamplePrism.Modules.SettingsModule
             set
             {
                 LocalSettings.OverrideWindowsRegionalSettings = value;
-                RaisePropertyChanged(() => OverrideWindowsRegionalSettings);
+                RaisePropertyChanged(nameof(OverrideWindowsRegionalSettings));
             }
         }
 

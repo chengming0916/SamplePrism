@@ -96,7 +96,7 @@ namespace SamplePrism.Modules.EntityModule
                 Model.AddScreenItem(choosenValue);
             }
             _entityScreenItems = null;
-            RaisePropertyChanged(() => EntityScreenItems);
+            RaisePropertyChanged(nameof(EntityScreenItems));
         }
 
         public override Type GetViewType()

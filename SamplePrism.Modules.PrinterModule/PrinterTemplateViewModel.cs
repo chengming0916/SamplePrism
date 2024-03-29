@@ -40,7 +40,7 @@ namespace SamplePrism.Modules.PrinterModule
             set
             {
                 _templateText = value;
-                RaisePropertyChanged(() => TemplateText);
+                RaisePropertyChanged(nameof(TemplateText));
             }
         }
 

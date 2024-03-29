@@ -44,8 +44,8 @@ namespace SamplePrism.Modules.EntityModule
                 Model.EntityTypeId = value.Id;
                 _entityType = null;
                 _customDataViewModel = null;
-                RaisePropertyChanged(() => CustomDataViewModel);
-                RaisePropertyChanged(() => EntityType);
+                RaisePropertyChanged(nameof(CustomDataViewModel));
+                RaisePropertyChanged(nameof(EntityType));
             }
         }
 
@@ -64,9 +64,9 @@ namespace SamplePrism.Modules.EntityModule
                 _accountName = value;
                 Model.AccountId = _accountService.GetAccountIdByName(value);
                 if (Model.AccountId == 0)
-                    RaisePropertyChanged(() => AccountNames);
+                    RaisePropertyChanged(nameof(AccountNames));
                 _accountName = null;
-                RaisePropertyChanged(() => AccountName);
+                RaisePropertyChanged(nameof(AccountName));
             }
         }
 

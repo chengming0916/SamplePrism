@@ -47,10 +47,10 @@ namespace SamplePrism.Modules.AccountModule
             Amount = _accountService.GetDefaultAmount(obj.Value.DocumentType, obj.Value.Account);
             AccountSelectors = GetAccountSelectors().ToList();
 
-            RaisePropertyChanged(() => Description);
-            RaisePropertyChanged(() => Amount);
-            RaisePropertyChanged(() => AccountName);
-            RaisePropertyChanged(() => IsPrintCommandVisible);
+            RaisePropertyChanged(nameof(Description));
+            RaisePropertyChanged(nameof(Amount));
+            RaisePropertyChanged(nameof(AccountName));
+            RaisePropertyChanged(nameof(IsPrintCommandVisible));
         }
 
         private IEnumerable<AccountSelectViewModel> GetAccountSelectors()
@@ -96,7 +96,7 @@ namespace SamplePrism.Modules.AccountModule
             set
             {
                 _accountSelectors = value;
-                RaisePropertyChanged(() => AccountSelectors);
+                RaisePropertyChanged(nameof(AccountSelectors));
             }
         }
 

@@ -21,7 +21,7 @@ namespace SamplePrism.Modules.NavigationModule
 
         public void Refresh()
         {
-            RaisePropertyChanged(() => CategoryView);
+            RaisePropertyChanged(nameof(CategoryView));
         }
     }
 }

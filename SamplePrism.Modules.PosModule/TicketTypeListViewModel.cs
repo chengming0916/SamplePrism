@@ -1,7 +1,7 @@
 ﻿using System.Collections.ObjectModel;
 using System.ComponentModel.Composition;
 using System.Linq;
-using Microsoft.Practices.Prism.Commands;
+using Prism.Commands;
 using SamplePrism.Domain.Models.Entities;
 using SamplePrism.Domain.Models.Tickets;
 using SamplePrism.Localization.Properties;
@@ -44,8 +44,8 @@ namespace SamplePrism.Modules.PosModule
         {
             TicketTypeList.Clear();
             TicketTypeList.AddRange(_cacheService.GetTicketTypes());
-            RaisePropertyChanged(() => RowCount);
-            RaisePropertyChanged(() => ColumnCount);
+            RaisePropertyChanged(nameof(RowCount));
+            RaisePropertyChanged(nameof(ColumnCount));
         }
 
         public int ColumnCount { get { return TicketTypeList.Count % 7 == 0 ? TicketTypeList.Count / 7 : (TicketTypeList.Count / 7) + 1; } }

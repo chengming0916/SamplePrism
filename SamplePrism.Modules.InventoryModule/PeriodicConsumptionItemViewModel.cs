@@ -28,7 +28,7 @@ namespace SamplePrism.Modules.InventoryModule
             set
             {
                 Model.PhysicalInventory = value;
-                RaisePropertyChanged(() => PhysicalInventory);
+                RaisePropertyChanged(nameof(PhysicalInventory));
             }
         }
     }

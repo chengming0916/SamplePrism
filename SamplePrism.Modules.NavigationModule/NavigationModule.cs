@@ -1,8 +1,8 @@
 ﻿using System;
 using System.ComponentModel.Composition;
-using Microsoft.Practices.Prism.Events;
-using Microsoft.Practices.Prism.MefExtensions.Modularity;
-using Microsoft.Practices.Prism.Regions;
+using Prism.Events;
+using Prism.Mef.Modularity;
+using Prism.Regions;
 using SamplePrism.Domain.Models.Users;
 using SamplePrism.Localization.Properties;
 using SamplePrism.Presentation.Common;

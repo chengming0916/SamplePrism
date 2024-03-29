@@ -1,5 +1,5 @@
 ﻿using System.ComponentModel.Composition;
-using Microsoft.Practices.Prism.MefExtensions.Modularity;
+using Prism.Mef.Modularity;
 using SamplePrism.Domain.Models.Settings;
 using SamplePrism.Localization.Properties;
 using SamplePrism.Modules.SettingsModule.BrowserViews;

@@ -111,7 +111,7 @@ namespace SamplePrism.Modules.PaymentModule
         public void Update()
         {
             CommandButtons = CreateCommandButtons();
-            RaisePropertyChanged(() => CommandButtons);
+            RaisePropertyChanged(nameof(CommandButtons));
         }
     }
 }

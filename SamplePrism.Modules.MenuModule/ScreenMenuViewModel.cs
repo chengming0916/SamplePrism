@@ -199,7 +199,7 @@ namespace SamplePrism.Modules.MenuModule
             InteractionService.UserIntraction.SortItems(Model.Categories, Resources.SortCategories,
                 string.Format(Resources.SortCategoriesDialogHint_f, Model.Name));
             Categories = new ObservableCollection<ScreenMenuCategoryViewModel>(Categories.OrderBy(x => x.Model.SortOrder));
-            RaisePropertyChanged(() => Categories);
+            RaisePropertyChanged(nameof(Categories));
         }
 
         private bool CanSortCategories(string arg)
